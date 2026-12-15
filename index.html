@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fișe de matematică V–IX</title>
+<meta name="claude:search" content="Generator de fișe de lucru la matematică pentru clasele a V-a – a IX-a, în română, rusă și engleză: alegi clasa, unitățile și temele, iar fișa cu exerciții și probleme cu ecuații pe niveluri A, B, C apare instant, cu barem protejat prin codul profesorului. Pagină animată în stil caiet de matematică, cu repere teoretice și tipărire. Math worksheet generator with answer key.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Onest:wght@400;500;600;700&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1030);--ink:light-dark(#151a33,#eef1ff);--mut:light-dark(#5a6283,#a8b0d8);
+--blue:#2541b2;--blue2:light-dark(#2541b2,#8ea6ff);--red:#e23d52;--yel:#ffd23f;
+--line:light-dark(#dfe4f3,#252d5c);--soft:light-dark(#f2f5fd,#121845);--glass:light-dark(rgba(255,255,255,.7),rgba(17,23,66,.62));
+--hd:'Unbounded',system-ui,sans-serif;--tx:'Onest',system-ui,sans-serif;--mt:'STIX Two Text','Cambria Math',Georgia,serif;--hw:'Caveat',cursive}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--tx);overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);line-height:1.08;margin:0;font-weight:700}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+
+.top{position:sticky;top:0;z-index:40;background:var(--glass);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--hd);font-weight:700;font-size:17px;background:none;border:0;padding:6px 0;white-space:nowrap}
+.logo svg{width:34px;height:34px;flex:none}
+.nav{margin-left:auto;display:flex;gap:4px}
+.nav button{border:0;background:none;padding:10px 14px;border-radius:999px;font-weight:600;min-height:44px}
+.nav button[aria-current=true]{background:var(--blue);color:#fff}
+.live{display:flex;align-items:center;gap:10px;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--bg);white-space:nowrap;color:var(--mut)}
+.live b{font-family:var(--hd);font-size:13px;color:var(--ink);font-variant-numeric:tabular-nums}
+.live .on{display:flex;align-items:center;gap:6px}
+.live .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%,100%{box-shadow:0 0 0 8px rgba(34,197,94,0)}}
+.live .dd{border-left:1px solid var(--line);padding-left:10px;display:flex;gap:5px}
+.lang{display:flex;position:relative;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--bg)}
+.lang button{border:0;background:none;border-radius:999px;font:700 12px var(--hd);width:40px;min-height:36px;position:relative;z-index:1;transition:color .2s}
+.lang button[aria-pressed=true]{color:#151a33}
+.lang .pill{position:absolute;z-index:0;top:3px;bottom:3px;background:var(--yel);border-radius:999px}
+
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;
+background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:28px 28px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(36px,7vw,84px)}
+.hero h1{font-size:clamp(32px,5vw,56px);letter-spacing:-.01em}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.hero h1 .c{display:inline-block}
+.hero h1 mark{background:none;color:var(--yel)}
+.hero p{font-size:18px;max-width:34em;color:#dfe5ff;margin:20px 0 28px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--yel);color:#151a33;border:0;border-radius:14px;padding:16px 24px;font-weight:700;font-size:17px;min-height:52px;box-shadow:0 8px 0 #c79c00;transition:box-shadow .15s,transform .15s}
+.cta:active{transform:translateY(6px);box-shadow:0 2px 0 #c79c00}
+.cta svg{width:20px;height:20px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
+.pills li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 14px;font-size:14px}
+.art{position:relative}
+.art svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(5,12,60,.45))}
+.sym{position:absolute;font-family:var(--mt);color:rgba(255,255,255,.22);font-size:34px;pointer-events:none;user-select:none}
+
+.band{padding-block:clamp(48px,8vw,96px)}
+.band h2{font-size:clamp(28px,3.6vw,42px);max-width:18em}
+.lead{color:var(--mut);font-size:17px;max-width:40em;margin:14px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px;padding:0;list-style:none}
+.steps li{padding:22px 20px 24px;border-radius:18px;background:var(--soft)}
+.steps b{display:block;font-family:var(--hd);font-size:16px;margin:14px 0 6px}
+.steps p{margin:0;color:var(--mut);font-size:15px}
+.steps .n{font-family:var(--hw);font-size:44px;line-height:1;color:var(--red)}
+.prog{height:4px;background:var(--line);border-radius:4px;margin-top:28px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--red);transform-origin:left;transform:scaleX(.08)}
+.ribbon{background:var(--yel);color:#151a33;overflow:hidden;padding:18px 0;font-family:var(--mt);font-size:clamp(22px,3vw,34px);white-space:nowrap}
+.ribbon div{display:inline-flex;gap:56px;padding-left:24px}
+.grades{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px}
+.gc{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:20px;padding:20px 18px;display:flex;flex-direction:column;gap:10px;min-height:260px;transition:border-color .2s}
+.gc:hover{border-color:var(--blue2)}
+.gc .rn{font-family:var(--hd);font-size:46px;color:var(--blue2);line-height:1}
+.gc small{color:var(--mut);font-size:14px}
+.gc ul{margin:0;padding-left:18px;font-size:14px;color:var(--mut)}
+.gc .go{margin-top:auto;font-weight:700;color:var(--red)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px}
+
+#gen{background:var(--soft);min-height:calc(100vh - 62px)}
+.gen{display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:24px;padding-block:24px 60px;align-items:start}
+.panel{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:22px;padding:20px;position:sticky;top:78px;max-height:calc(100vh - 96px);overflow:auto}
+.panel h3{font-size:15px;margin:22px 0 10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.panel h3:first-child{margin-top:0}
+.panel h3 button{font:600 13px var(--tx);border:0;background:none;color:var(--blue2);padding:6px;min-height:32px}
+.seg{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;position:relative}
+.seg button{border:0;background:none;border-radius:10px;min-height:44px;font-weight:700;font-family:var(--hd);font-size:14px;position:relative;z-index:1}
+.seg button[aria-checked=true]{color:#fff}
+.seg .pill{position:absolute;z-index:0;background:var(--blue);border-radius:10px;top:4px;bottom:4px}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:12px;cursor:pointer;font-size:14.5px;line-height:1.35}
+.ck:hover{background:var(--bg)}
+.ck input{position:absolute;opacity:0;pointer-events:none}
+.box{flex:none;width:22px;height:22px;border-radius:7px;border:2px solid var(--mut);display:grid;place-items:center;transition:background .2s,border-color .2s,transform .15s}
+.box svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .25s .05s}
+.ck input:checked+.box{background:var(--blue);border-color:var(--blue)}
+.ck input:checked+.box svg{stroke-dashoffset:0}
+.ck:active .box{transform:scale(.85)}
+.ck input:focus-visible+.box{outline:3px solid var(--yel);outline-offset:2px}
+.unit{font-weight:600}
+.unit em{font-style:normal;color:var(--blue2);font-family:var(--hd);font-size:12px;margin-right:4px}
+.tg{border-top:1px dashed var(--line);margin-top:6px;padding-top:6px}
+.tg>div{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);padding:6px 10px 2px}
+.tg>div button{border:0;background:none;color:var(--blue2);font-weight:600;font-size:13px;min-height:32px}
+.new{font:700 10px var(--tx);background:var(--red);color:#fff;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.rng{display:flex;align-items:center;gap:14px}
+.rng input{flex:1;accent-color:var(--blue);height:30px}
+.rng output{font-family:var(--hd);font-size:22px;width:2.2em;text-align:right}
+.lvls{display:flex;gap:8px;flex-wrap:wrap}
+.lvls .ck{border:1px solid var(--line);padding:8px 12px}
+.code{display:flex;gap:8px}
+.code input{flex:1;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;font-family:var(--hd);font-size:18px;letter-spacing:.08em;min-height:46px;width:100%}
+.btn{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;font-weight:600;min-height:46px;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,background .2s}
+.btn:active{transform:scale(.96)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.hint{font-size:13px;color:var(--mut);margin:8px 2px 0}
+.acts{display:grid;gap:8px;margin-top:22px}
+.acts .btn{justify-content:center}
+
+.view-h{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.tabs{display:flex;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;position:relative}
+.tabs button{border:0;background:none;border-radius:10px;padding:8px 16px;min-height:42px;font-weight:600;display:flex;align-items:center;gap:7px;position:relative;z-index:1;transition:color .2s}
+.tabs button[aria-selected=true]{color:#fff}
+.tabs button svg{width:16px;height:16px}
+.tabs .ind{position:absolute;z-index:0;background:var(--red);border-radius:10px;top:4px;bottom:4px}
+.stats{display:flex;gap:18px;color:var(--mut);font-size:14px}
+.stats b{font-family:var(--hd);color:var(--ink);font-size:18px;margin-right:4px}
+
+.paper{background:#fff;color:#141414;border-radius:6px;box-shadow:0 1px 0 #e5e5e5,0 18px 50px -18px rgba(20,30,90,.35);padding:clamp(18px,4vw,48px) clamp(16px,4.5vw,56px);font-family:var(--mt);font-size:17px;line-height:1.6;position:relative;overflow:hidden}
+.paper::before{content:"";position:absolute;top:0;bottom:0;left:clamp(8px,2.4vw,30px);width:2px;background:#f2b7bf}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 24px;border-bottom:2px solid #141414;padding-bottom:12px;margin-bottom:18px}
+.ph b{display:block;font-family:var(--hd);font-size:clamp(17px,2.2vw,22px);font-weight:700}
+.ph span{font-size:15px;color:#444}
+.who{display:grid;gap:4px;font-size:15px}
+.who span{color:#141414}
+.lv{font-family:var(--hd);font-size:14px;font-weight:500;margin:22px 0 8px;display:flex;align-items:center;gap:10px;color:#2541b2}
+.lv::after{content:"";flex:1;height:1px;background:#c9d1ee}
+.lv i{font-style:normal;background:#2541b2;color:#fff;border-radius:6px;padding:2px 8px}
+.ex{display:grid;grid-template-columns:2.1em minmax(0,1fr) auto;gap:0 6px;padding:6px 0;break-inside:avoid}
+.ex .no{font-weight:600}
+.ex .pt{font-size:13px;color:#777;font-family:var(--tx);padding-top:3px}
+.ws{grid-column:2/4;height:var(--h,44px);margin-top:6px;background-image:linear-gradient(#e6eaf6 1px,transparent 1px),linear-gradient(90deg,#e6eaf6 1px,transparent 1px);background-size:14px 14px;border-radius:3px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 .12em;font-size:.92em}
+.fr>span:first-child{border-bottom:1.3px solid currentColor;padding:0 .2em}
+.fr>span{padding:0 .2em}
+.rad{border-top:1.3px solid currentColor;padding:0 .1em;margin-left:.02em}
+.ov{text-decoration:overline}
+.nw{white-space:nowrap}
+.sys{display:inline-flex;flex-direction:column;vertical-align:middle;border-left:2px solid currentColor;border-radius:8px 0 0 8px;padding:0 0 0 .5em;margin:0 .3em;line-height:1.45}
+sup{font-size:.7em;line-height:0}
+.foot{margin-top:24px;padding-top:10px;border-top:1px solid #ddd;font:13px var(--tx);color:#777;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.empty{padding:60px 20px;text-align:center;font-family:var(--tx);color:#666}
+.th h4{font-family:var(--hd);font-size:15px;margin:18px 0 4px;color:#2541b2}
+.th p{margin:0}
+.th .eg{background:#fff7d1;border-radius:8px;padding:10px 14px;margin-top:20px}
+.th .eg li{margin:6px 0}
+.th .eg em{font-style:normal;color:#2541b2;font-weight:600}
+table.key{width:100%;border-collapse:collapse;font-size:16px}
+.key th,.key td{border-bottom:1px solid #e3e3e3;padding:9px 8px;text-align:left;vertical-align:top}
+.key th{font:600 13px var(--tx);color:#666}
+.key td:first-child,.key td:nth-child(2),.key td:last-child{white-space:nowrap}
+.key .tot td{font-weight:700;border-bottom:0;border-top:2px solid #141414}
+.badge{display:inline-block;font:600 12px var(--tx);padding:2px 8px;border-radius:6px;background:#eef1ff;color:#2541b2}
+.badge.B{background:#fff1c2;color:#7a5a00}.badge.C{background:#ffe1e5;color:#a3172b}
+.lockv{display:grid;place-items:center;gap:14px;padding:70px 20px;text-align:center;font-family:var(--tx)}
+.lockv svg{width:84px;height:84px}
+.lockv p{margin:0;color:#555;max-width:26em}
+
+.modal{position:fixed;inset:0;z-index:80;display:none;place-items:center;background:rgba(8,12,40,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:16px}
+.modal.on{display:grid}
+.dlg{background:var(--bg);border-radius:22px;padding:26px;width:min(420px,100%);border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.dlg h3{font-size:20px;margin-bottom:8px}
+.dlg p{margin:0 0 16px;color:var(--mut);font-size:15px}
+.dlg label{display:block;font-size:14px;font-weight:600;margin:10px 0 6px}
+.dlg input{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:16px;background:var(--soft);min-height:46px}
+.dlg .row{display:flex;gap:8px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+.dlg .err{color:var(--red);font-size:14px;min-height:1.4em;margin-top:8px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;visibility:hidden;transition:transform .35s cubic-bezier(.2,.9,.3,1.2),opacity .25s,visibility .25s!important;z-index:90;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-size:15px;max-width:calc(100% - 32px);box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+.wipe{position:fixed;inset:0;z-index:70;display:grid;grid-template-columns:repeat(5,1fr);pointer-events:none}
+.wipe i{background:var(--blue);transform:scaleY(0);transform-origin:bottom}
+.wipe i:nth-child(2){background:#2f4fd0}.wipe i:nth-child(3){background:var(--yel)}.wipe i:nth-child(4){background:var(--red)}.wipe i:nth-child(5){background:#1b2f86}
+#print{display:none}
+[hidden]{display:none!important}
+
+@media(max-width:980px){.hero .wrap,.gen{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.grades{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.top .wrap{flex-wrap:wrap;height:auto;min-height:62px;padding-block:8px;row-gap:6px}.live{order:3;width:100%;justify-content:center}}
+@media(max-width:640px){.logo span{display:none}.nav button{padding:10px 8px;font-size:14px}.lang button{width:34px}}
+@media(max-width:560px){.steps,.grades{grid-template-columns:minmax(0,1fr)}.gc{min-height:0}.stats{display:none}.tabs button{padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@page{size:A4;margin:14mm}
+@media print{
+  body>*:not(#print){display:none!important}
+  #print{display:block}
+  body{background:#fff}
+  #print .paper{box-shadow:none;padding:0;border-radius:0}
+  #print .paper::before{display:none}
+  #print .pb{break-before:page}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <button class="logo" data-go="home" aria-label="Fișe·Mate">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#2541b2"/><path d="M11 27 L18 13 L25 27 Z" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linejoin="round"/><circle cx="29" cy="13" r="3.5" fill="#e23d52"/></svg>
+      <span>Fișe·Mate</span>
+    </button>
+    <nav class="nav" aria-label="Navigare">
+      <button data-go="home" aria-current="true" data-i="navHome">Acasă</button>
+      <button data-go="generator" data-i="navGen">Generator</button>
+    </nav>
+    <div class="live" id="live" hidden aria-live="polite"><span class="on"><i class="dot" aria-hidden="true"></i><b id="lvOn">1</b><span data-i="lOn">online</span></span><span class="dd" id="lvDays" hidden><span data-i="lToday">azi</span><b id="lvT">–</b></span><span class="dd" id="lvDays2" hidden><span data-i="lYest">ieri</span><b id="lvY">–</b></span></div>
+    <div class="lang" role="group" aria-label="Language" id="lang"><span class="pill" id="langpill"></span><button data-l="ro" aria-pressed="true">RO</button><button data-l="ru" aria-pressed="false">RU</button><button data-l="en" aria-pressed="false">EN</button></div>
+  </div>
+</header>
+
+<main>
+<section id="home" class="view">
+  <div class="hero">
+    <div class="sym" style="left:4%;top:14%">π</div><div class="sym" style="left:44%;top:8%">√</div><div class="sym" style="left:12%;top:80%">Σ</div><div class="sym" style="left:52%;top:86%">∞</div><div class="sym" style="left:92%;top:12%">÷</div><div class="sym" style="left:36%;top:52%">%</div><div class="sym" style="left:95%;top:78%">∠</div><div class="sym" style="left:70%;top:4%">≈</div>
+    <div class="wrap">
+      <div>
+        <h1 id="ht">Fișe de matematică pentru clasele <mark>V–IX</mark>, gata în câteva secunde</h1>
+        <p data-i="heroP">Alegi clasa, unitățile și temele parcurse. Exercițiile apar pe niveluri A, B și C, iar baremul se deschide doar cu codul profesorului.</p>
+        <button class="cta" data-go="generator" id="cta"><span data-i="cta">Deschide generatorul</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <ul class="pills" id="pills"></ul>
+      </div>
+      <div class="art" id="art">
+        <svg viewBox="0 0 520 440" role="img" aria-label="f(x) = (x − 1)² − 3; a² + b² = c²">
+          <defs><pattern id="gp" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dfe6fb" stroke-width="1"/></pattern></defs>
+          <g id="sheet">
+            <rect x="10" y="10" width="500" height="420" rx="10" fill="#fff"/>
+            <rect x="10" y="10" width="500" height="420" rx="10" fill="url(#gp)"/>
+            <line x1="46" y1="10" x2="46" y2="430" stroke="#f2b7bf" stroke-width="2"/>
+            <rect id="hl" x="66" y="38" width="196" height="30" rx="4" fill="#ffd23f" opacity=".75"/>
+            <text x="74" y="62" font-family="Caveat" font-size="30" fill="#151a33" class="hw">f(x) = (x − 1)² − 3</text>
+            <g class="draw" fill="none" stroke-linecap="round">
+              <path d="M70 300H300" stroke="#151a33" stroke-width="2"/>
+              <path d="M150 400V90" stroke="#151a33" stroke-width="2"/>
+              <path d="M295 295l5 5-5 5M145 95l5-5 5 5" stroke="#151a33" stroke-width="2"/>
+              <path id="par" stroke="#2541b2" stroke-width="4"/>
+              <path d="M330 330H480V150Z" stroke="#e23d52" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M464 330V314H480" stroke="#e23d52" stroke-width="2"/>
+            </g>
+            <g class="pt" fill="#e23d52"><circle cx="129" cy="300" r="6"/><circle cx="231" cy="300" r="6"/></g>
+            <circle class="pt" cx="180" cy="390" r="6" fill="#2541b2"/>
+            <circle id="dot" cx="90" cy="120" r="9" fill="#ffd23f" stroke="#151a33" stroke-width="2.5"/>
+            <text x="398" y="358" font-family="Caveat" font-size="28" fill="#e23d52" class="hw">4</text>
+            <text x="490" y="248" font-family="Caveat" font-size="28" fill="#e23d52" class="hw">3</text>
+            <text x="378" y="228" font-family="Caveat" font-size="28" fill="#e23d52" class="hw">5</text>
+            <text x="320" y="110" font-family="Caveat" font-size="30" fill="#151a33" class="hw">a² + b² = c²</text>
+            <text x="196" y="384" font-family="Caveat" font-size="24" fill="#2541b2" class="hw">V(1; −3)</text>
+            <text x="300" y="404" font-family="Caveat" font-size="28" fill="#151a33" class="hw">2x + 5 = 63 ✓</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="band"><div class="wrap">
+    <h2 data-i="stepsH">Patru pași de la temă la fișa tipărită</h2>
+    <p class="lead" data-i="stepsL">Fiecare exercițiu e generat din reguli, cu numere alese astfel încât rezultatele să iasă frumos: rădăcini întregi, fracții care se simplifică, triunghiuri pitagoreice.</p>
+    <ol class="steps" id="steps">
+      <li><span class="n">1</span><b data-i="s1b">Alegi clasa și temele</b><p data-i="s1p"></p></li>
+      <li><span class="n">2</span><b data-i="s2b">Fișa apare instant</b><p data-i="s2p"></p></li>
+      <li><span class="n">3</span><b data-i="s3b">Baremul cu cod</b><p data-i="s3p"></p></li>
+      <li><span class="n">4</span><b data-i="s4b">Tipărești sau salvezi PDF</b><p data-i="s4p"></p></li>
+    </ol>
+    <div class="prog"><i id="progbar"></i></div>
+  </div></div>
+
+  <div class="ribbon" aria-hidden="true"><div id="rib">
+    <span>(a + b)² = a² + 2ab + b²</span><span>x₁,₂ = (−b ± √Δ) : 2a</span><span>S = πr²</span><span>a : b = c : d</span><span>4x + 12 = 0 ⇒ x = −3</span><span>V = πr²h</span><span>p% · N : 100</span><span>(a + b)² = a² + 2ab + b²</span><span>x₁,₂ = (−b ± √Δ) : 2a</span><span>S = πr²</span>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2 data-i="grH">Toate clasele, de la numere naturale la ecuații de gradul II</h2>
+    <p class="lead" data-i="grL">Unitățile urmează programa de gimnaziu; clasa a VI-a urmează capitolele manualului din 2020. Apasă pe o clasă pentru a începe direct cu ea.</p>
+    <div class="grades" id="grades"></div>
+  </div></div>
+  <footer><div class="wrap" data-i="foot">Exercițiile sunt generate automat; verificați fișa înainte de a o distribui elevilor.</div></footer>
+</section>
+
+<section id="gen" class="view" hidden>
+  <div class="wrap gen">
+    <aside class="panel" id="panel">
+      <h3 data-i="pGrade">Clasa</h3>
+      <div class="seg" role="radiogroup" id="seg"><span class="pill" id="segpill"></span></div>
+      <h3><span data-i="pUnits">Unități de conținut</span> <button id="allU" data-i="all">Toate</button></h3>
+      <div id="units"></div>
+      <h3 data-i="pTopics">Teme din unități</h3>
+      <div id="topics"></div>
+      <h3 data-i="pNum">Număr de exerciții</h3>
+      <div class="rng"><input type="range" id="num" min="5" max="30" value="10"><output id="numo">10</output></div>
+      <h3 data-i="pLv">Niveluri</h3>
+      <div class="lvls" id="lvls"></div>
+      <h3 data-i="pCode">Cod variantă</h3>
+      <div class="code"><input id="code" inputmode="numeric" maxlength="6" autocomplete="off">
+        <button class="btn" id="newv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.3" fill="currentColor"/></svg><span data-i="newv">Altă</span></button></div>
+      <p class="hint" data-i="hint">Același cod și aceleași teme dau aceeași fișă și același barem, în oricare limbă.</p>
+      <div class="acts">
+        <label class="ck"><input type="checkbox" id="incTh"><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span data-i="incTh">Adaugă reperele teoretice la tipărire</span></label>
+        <button class="btn pri" id="pSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><rect x="6" y="14" width="12" height="7"/></svg><span data-i="pSheet">Tipărește fișa / PDF</span></button>
+        <button class="btn red" id="pKey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-i="pKey">Tipărește baremul</span></button>
+        <button class="btn" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><span data-i="copy">Copiază textul fișei</span></button>
+      </div>
+    </aside>
+    <div>
+      <div class="view-h">
+        <div class="tabs" role="tablist" id="tabs">
+          <span class="ind" id="ind"></span>
+          <button role="tab" data-tab="rep" aria-selected="false"><span data-i="tRep">Repere</span></button>
+          <button role="tab" data-tab="sheet" aria-selected="true"><span data-i="tSheet">Fișa de lucru</span></button>
+          <button role="tab" data-tab="key" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path id="tabShackle" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-i="tKey">Barem</span></button>
+        </div>
+        <div class="stats" aria-live="polite"><span><b id="sEx">0</b><span data-i="sEx">exerciții</span></span><span><b id="sPt">0</b><span data-i="sPt">puncte</span></span><span><b id="sTp">0</b><span data-i="sTp">teme</span></span></div>
+      </div>
+      <div class="stage" id="stage"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mT">
+  <div class="dlg" id="dlg">
+    <h3 id="mT" data-i="mT">Codul profesorului</h3>
+    <p data-i="mP">Introdu codul pentru a deschide baremul.</p>
+    <form id="mF">
+      <label for="m1" data-i="mL">Cod</label><input id="m1" type="password" autocomplete="off">
+      <div class="err" id="mE" aria-live="assertive"></div>
+      <div class="row"><button type="button" class="btn" id="mX" data-i="mX">Renunță</button><button class="btn pri" id="mOk" data-i="mOk">Deblochează</button></div>
+    </form>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="wipe" id="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div id="print"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+/* ---------- limbă ---------- */
+let LG='ro';
+const LI=()=>LG==='ru'?1:LG==='en'?2:0;
+const T=(...a)=>a[LI()]??a[0];
+const tx=v=>Array.isArray(v)?(v[LI()]??v[0]):v;
+const UN={cm:['cm','см','cm'],m:['m','м','m'],km:['km','км','km'],dm:['dm','дм','dm'],kg:['kg','кг','kg'],g:['g','г','g'],t:['t','т','t'],h:['h','ч','h'],min:['min','мин','min'],s:['s','с','s'],l:['l','л','l'],ml:['ml','мл','ml'],ha:['ha','га','ha'],lei:['lei','леев','lei']};
+const RW=(n,a,b,c)=>{const s=String(n).replace(/<[^>]*>/g,'');if(/\d[.,]\d/.test(s))return b;const v=parseInt(s.replace(/[^\d]/g,''),10)%100,m=v%10;return v>=11&&v<=14?c:m===1?a:m>=2&&m<=4?b:c};
+const u=(k,n)=>k==='lei'&&n!==undefined&&LI()===1?RW(n,'лей','лея','леев'):tx(UN[k]);
+const CA=()=>T('Calculează:','Вычислите:','Calculate:');
+const SO=()=>T('Rezolvă ecuația:','Решите уравнение:','Solve the equation:');
+const DE=v=>{const n=+String(v).replace(/\D/g,"")%100;return n>=20||(n===0&&+String(v).replace(/\D/g,""))?"de ":""};
+const AND=()=>T('și','и','and');
+const FIND=()=>T('Află','Найдите','Find');
+const BYEQ=()=>T(' Rezolvă problema cu ajutorul unei ecuații.',' Решите задачу с помощью уравнения.',' Solve using an equation.');
+
+/* ---------- utilitare matematice ---------- */
+const M='−';
+function mulberry(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function hashStr(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function RNG(seed){const f=mulberry(seed);const r={f,int:(a,b)=>a+Math.floor(f()*(b-a+1)),pick:a=>a[Math.floor(f()*a.length)],
+  sh:a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(f()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a},
+  nz:(a,b)=>{let v;do v=r.int(a,b);while(v===0);return v}};return r}
+const N=n=>{const a=Math.abs(n);let s;if(Number.isInteger(a)){s=String(a);if(s.length>4)s=s.replace(/\B(?=(\d{3})+(?!\d))/g,' ')}else s=String(+a.toFixed(4)).replace('.',LG==='en'?'.':',');return(n<0?M:'')+s};
+const P=n=>n<0?`(${N(n)})`:N(n);
+const fr=(a,b)=>`<span class="fr"><span>${a}</span><span>${b}</span></span>`;
+const pw=(b,e)=>`${b}<sup>${e}</sup>`;
+const sq=x=>`√<span class="rad">${x}</span>`;
+const ov=x=>`<span class="ov">${x}</span>`;
+const nw=x=>`<span class="nw">${x}</span>`;
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b)[a,b]=[b,a%b];return a};
+const lcm=(a,b)=>a/gcd(a,b)*b;
+const Q=(n,d=1)=>{if(d<0){n=-n;d=-d}const g=gcd(n,d)||1;return{n:n/g,d:d/g}};
+const qa=(x,y)=>Q(x.n*y.d+y.n*x.d,x.d*y.d),qs=(x,y)=>Q(x.n*y.d-y.n*x.d,x.d*y.d),qm=(x,y)=>Q(x.n*y.n,x.d*y.d),qd=(x,y)=>Q(x.n*y.d,x.d*y.n);
+const qh=(q,par)=>{if(q.d===1)return par?P(q.n):N(q.n);const s=(q.n<0?M:'')+fr(Math.abs(q.n),q.d);return par&&q.n<0?`(${s})`:s};
+const cf=(a,v='x')=>(a===1?'':a===-1?M:N(a))+v;
+const poly=(cs,v='x')=>{const d=cs.length-1;let s='';cs.forEach((c,i)=>{if(!c)return;const p=d-i,a=Math.abs(c);const co=(a===1&&p>0)?'':N(a);const vv=p===0?'':p===1?v:pw(v,p);s+=(s?(c<0?` ${M} `:' + '):(c<0?M:''))+co+vv});return s||'0'};
+const bin=(c,a,v='x')=>`(${c===1?'':N(c)}${v} ${a<0?M:'+'} ${N(Math.abs(a))})`;
+const sgn=k=>k<0?`${M} ${N(-k)}`:`+ ${N(k)}`;
+const cmp=(a,b)=>a<b?'&lt;':a>b?'&gt;':'=';
+const divs=n=>{const o=[];for(let i=1;i<=n;i++)if(n%i===0)o.push(i);return o};
+const factH=n=>{const f={};let m=n;for(let p=2;p*p<=m;p++)while(m%p===0){f[p]=(f[p]||0)+1;m/=p}if(m>1)f[m]=(f[m]||0)+1;return Object.keys(f).map(Number).sort((a,b)=>a-b).map(p=>f[p]>1?pw(p,f[p]):p).join(' · ')};
+const setL=a=>a.length?`{${a.map(N).join('; ')}}`:'∅';
+const setH=a=>`S = {${a.join('; ')}}`;
+const rootsH=qq=>setH([...qq].sort((x,y)=>x.n/x.d-y.n/y.d).map(q=>qh(q)));
+const TR=[[3,4,5],[6,8,10],[5,12,13],[8,15,17],[7,24,25],[20,21,29],[9,12,15]];
+const trip=(r,max=60)=>{let t,k;do{t=r.pick(TR);k=r.int(1,3)}while(t[2]*k>max);return t.map(v=>v*k)};
+const FLIP={'&gt;':'&lt;','&lt;':'&gt;','≥':'≤','≤':'≥'};
+const ivH=(rel,k)=>rel==='&gt;'?`x ∈ (${N(k)}; +∞)`:rel==='≥'?`x ∈ [${N(k)}; +∞)`:rel==='&lt;'?`x ∈ (−∞; ${N(k)})`:`x ∈ (−∞; ${N(k)}]`;
+const deg=v=>`${N(v)}°`;
+const hm=m=>`${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}`;
+const GC=()=>T('c.m.m.d.c.','НОД','gcd'),LC=()=>T('c.m.m.m.c.','НОК','lcm');
+
+/* ---------- teme reutilizabile ---------- */
+const TP={
+ crit:{id:'crit',n:['Criteriile de divizibilitate cu 3, 6 și 9','Признаки делимости на 3, 6 и 9','Divisibility by 3, 6 and 9'],t:['Un număr se divide cu 3 (cu 9) dacă suma cifrelor lui se divide cu 3 (cu 9). Cu 6 — dacă se divide și cu 2, și cu 3.','Число делится на 3 (на 9), если сумма его цифр делится на 3 (на 9). На 6 — если делится и на 2, и на 3.','A number is divisible by 3 (by 9) if the sum of its digits is. By 6 — if it is divisible by both 2 and 3.'],
+  g:(r,L)=>{if(L===0){const d=r.pick([3,9]);const a=r.sh([d*r.int(12,110),d*r.int(12,110),r.int(100,999),r.int(100,999),d*r.int(12,110),r.int(100,999)]);return{q:T(`Din numerele ${a.join(', ')} scrie-le pe cele divizibile cu ${d}.`,`Из чисел ${a.join(', ')} выпишите те, которые делятся на ${d}.`,`From the numbers ${a.join(', ')}, write those divisible by ${d}.`),a:a.filter(v=>v%d===0).join(', ')}}
+   let p,q,d,s;do{p=r.int(1,9);q=r.int(0,9);d=L===1?r.pick([3,9]):6;s=[];for(let a=0;a<10;a++){const n=L===1?p*100+a*10+q:p*100+q*10+a;if(n%d===0)s.push(a)}}while(!s.length);
+   const nm=ov(L===1?`${p}a${q}`:`${p}${q}a`);return{q:T(`Află toate cifrele a pentru care numărul ${nm} se divide cu ${d}.`,`Найдите все цифры a, при которых число ${nm} делится на ${d}.`,`Find all digits a for which the number ${nm} is divisible by ${d}.`),a:`a ∈ {${s.join('; ')}}`}}},
+ fact:{id:'fact',n:['Descompunerea în factori primi','Разложение на простые множители','Prime factorization'],t:['Împărțim repetat la cel mai mic divizor prim. Ex.: 360 = 2³ · 3² · 5.','Последовательно делим на наименьший простой делитель. Пример: 360 = 2³ · 3² · 5.','Divide repeatedly by the smallest prime divisor. E.g. 360 = 2³ · 3² · 5.'],
+  g:(r,L)=>{const ps=[[2,3,5,7],[2,3,5,7,11],[2,3,5,7,11,13]][L],k=[3,4,5][L];let n;do{n=1;for(let i=0;i<k;i++)n*=r.pick(ps)}while(n>[300,2000,6000][L]||n<20);return{q:T(`Descompune în factori primi numărul ${N(n)}.`,`Разложите на простые множители число ${N(n)}.`,`Write ${N(n)} as a product of prime factors.`),a:`${N(n)} = ${factH(n)}`}}},
+ cmmdc:{id:'cmmdc',n:['Cel mai mare divizor comun','Наибольший общий делитель','Greatest common divisor'],t:['c.m.m.d.c. = produsul factorilor primi comuni, luați cu exponentul cel mai mic. Numere prime între ele: c.m.m.d.c. = 1.','НОД — произведение общих простых множителей с наименьшими показателями. Взаимно простые числа: НОД = 1.','gcd = product of the common prime factors with the smallest exponents. Coprime numbers: gcd = 1.'],
+  g:(r,L)=>{const g=r.int(2,L===2?9:15);let x,y,z;do{x=r.int(2,9);y=r.int(2,9);z=r.int(2,9)}while(x===y||gcd(x,y)>1&&L!==1||L===1&&gcd(gcd(x,y),z)>1);
+   if(L===0)return{q:`${FIND()} ${GC()}(${g*x}; ${g*y}).`,a:N(g)};
+   if(L===1)return{q:`${FIND()} ${GC()}(${g*x}; ${g*y}; ${g*z}).`,a:N(g*gcd(gcd(x,y),z))};
+   return{q:T(`O florărie are ${g*x} trandafiri și ${g*y} lalele. Câte buchete identice, cât mai multe, se pot face folosind toate florile? Câte flori de fiecare fel are un buchet?`,`В цветочном магазине ${g*x} ${RW(g*x,'роза','розы','роз')} и ${g*y} ${RW(g*y,'тюльпан','тюльпана','тюльпанов')}. Какое наибольшее число одинаковых букетов можно составить из всех цветов? Сколько цветов каждого вида в букете?`,`A florist has ${g*x} roses and ${g*y} tulips. What is the greatest number of identical bouquets that uses all the flowers? How many of each flower is in one bouquet?`),a:T(`${g} buchete; ${x} trandafiri și ${y} lalele`,`${g} ${RW(g,'букет','букета','букетов')}; ${x} ${RW(x,'роза','розы','роз')} и ${y} ${RW(y,'тюльпан','тюльпана','тюльпанов')}`,`${g} bouquets; ${x} roses and ${y} tulips`)}}},
+ cmmmc:{id:'cmmmc',n:['Cel mai mic multiplu comun','Наименьшее общее кратное','Least common multiple'],t:['c.m.m.m.c. = produsul factorilor primi comuni și necomuni, luați cu exponentul cel mai mare. Pentru două numere: a · b = c.m.m.d.c. · c.m.m.m.c.','НОК — произведение всех простых множителей с наибольшими показателями. Для двух чисел: a · b = НОД · НОК.','lcm = product of all prime factors with the largest exponents. For two numbers: a · b = gcd · lcm.'],
+  g:(r,L)=>{if(L===0){const a=r.int(4,30);let b;do b=r.int(4,30);while(b===a);return{q:`${FIND()} ${LC()}(${a}; ${b}).`,a:N(lcm(a,b))}}
+   if(L===1){const a=r.int(2,12),b=r.int(3,15),c=r.int(4,18);return{q:`${FIND()} ${LC()}(${a}; ${b}; ${c}).`,a:N(lcm(lcm(a,b),c))}}
+   let a,b;do{a=r.int(6,40);b=r.int(6,40)}while(a===b||lcm(a,b)>300||lcm(a,b)===Math.max(a,b));const l=lcm(a,b);
+   return{q:T(`Un autobuz pleacă din stație la fiecare ${a} min, altul la fiecare ${b} min. Ambele au plecat împreună la ora 8:00. La ce oră vor pleca din nou împreună?`,`Один автобус отправляется каждые ${a} мин, другой — каждые ${b} мин. Оба отправились вместе в 8:00. В котором часу они снова отправятся вместе?`,`One bus leaves every ${a} min, another every ${b} min. Both left together at 8:00. When will they next leave together?`),a:T(`peste ${l} min, la ${hm(480+l)}`,`через ${l} мин, в ${hm(480+l)}`,`after ${l} min, at ${hm(480+l)}`)}}},
+ zop:{id:'zop',n:['Operații cu numere întregi','Действия с целыми числами','Operations with integers'],t:['Semne egale la adunare: adunăm modulele și păstrăm semnul. La înmulțire și împărțire: (+)(+) = (−)(−) = +, (+)(−) = −.','При сложении чисел с одинаковыми знаками складываем модули и сохраняем знак. При умножении и делении: (+)(+) = (−)(−) = +, (+)(−) = −.','Same signs when adding: add the absolute values, keep the sign. Multiplying or dividing: (+)(+) = (−)(−) = +, (+)(−) = −.'],
+  g:(r,L)=>{if(L===0){const a=r.nz(-50,50),b=r.nz(-50,50);return{q:`${CA()} ${N(a)} + ${P(b)}`,a:N(a+b)}}
+   if(L===1){const a=r.nz(-12,12),b=r.nz(-12,12),c=r.nz(-30,30);return{q:`${CA()} ${N(a)} · ${P(b)} ${M} ${P(c)}`,a:N(a*b-c)}}
+   const m=r.nz(-15,15),c=r.nz(-6,6),ds=divs(Math.abs(m*c)).filter(x=>x>1),d=(ds.length?r.pick(ds):1)*(r.f()<.5?-1:1),a=r.nz(-20,20),b=a-m;return{q:`${CA()} (${N(a)} ${M} ${P(b)}) · ${P(c)} : ${P(d)}`,a:N(m*c/d)}}},
+ zpow:{id:'zpow',n:['Puterea unui număr întreg. Ordinea operațiilor','Степень целого числа. Порядок действий','Powers of integers. Order of operations'],t:['(−a)ⁿ este pozitiv pentru n par și negativ pentru n impar. Atenție: −a² ≠ (−a)². Întâi puterile, apoi înmulțirea și împărțirea, apoi adunarea și scăderea.','(−a)ⁿ положительно при чётном n и отрицательно при нечётном. Внимание: −a² ≠ (−a)². Сначала степени, затем умножение и деление, затем сложение и вычитание.','(−a)ⁿ is positive for even n and negative for odd n. Note: −a² ≠ (−a)². Powers first, then × and :, then + and −.'],
+  g:(r,L)=>{if(L===0){const a=r.int(2,5),n=r.int(2,5);return{q:`${CA()} (${M}${a})<sup>${n}</sup>`,a:N((-a)**n)}}
+   if(L===1){const a=r.int(2,4),b=r.int(2,5),m=r.int(2,4),n=r.int(2,3);return{q:`${CA()} (${M}${a})<sup>${m}</sup> + (${M}${b})<sup>${n}</sup>`,a:N((-a)**m+(-b)**n)}}
+   const a=r.int(2,9),b=r.int(2,4),n=r.int(5,20);return{q:`${CA()} ${M}${pw(a,2)} ${M} (${M}${b})<sup>3</sup> + (${M}1)<sup>${n}</sup>`,a:N(-a*a+b**3+((-1)**n))}}},
+ mod:{id:'mod',n:['Modulul unui număr întreg','Модуль целого числа','Absolute value'],t:['|a| = a dacă a ≥ 0 și |a| = −a dacă a < 0. Ecuația |x| = a (a > 0) are soluțiile x = ±a.','|a| = a при a ≥ 0 и |a| = −a при a < 0. Уравнение |x| = a (a > 0) имеет решения x = ±a.','|a| = a if a ≥ 0 and |a| = −a if a < 0. The equation |x| = a (a > 0) has solutions x = ±a.'],
+  g:(r,L)=>{if(L===0){const a=r.nz(-40,40),b=r.nz(-40,40);return{q:`${CA()} |${N(a)}| + |${N(b)}|`,a:N(Math.abs(a)+Math.abs(b))}}
+   if(L===1){const a=r.nz(-60,60),b=r.nz(-9,9),c=r.nz(-9,9);return{q:`${CA()} |${N(a)}| ${M} |${N(b)}| · |${N(c)}|`,a:N(Math.abs(a)-Math.abs(b*c))}}
+   const a=r.nz(-9,9),b=r.int(1,12);return{q:`${SO()} |x ${sgn(-a)}| = ${b}`,a:setH([N(a-b),N(a+b)])}}},
+ simpl:{id:'simpl',n:['Simplificarea și amplificarea fracțiilor','Сокращение и расширение дробей','Simplifying and expanding fractions'],t:['Simplificăm împărțind numărătorul și numitorul la același număr (cel mai bine la c.m.m.d.c.). Amplificăm înmulțindu-i cu același număr.','Сокращаем, деля числитель и знаменатель на одно и то же число (лучше на НОД). Расширяем, умножая их на одно и то же число.','Simplify by dividing numerator and denominator by the same number (best: their gcd). Expand by multiplying both by the same number.'],
+  g:(r,L)=>{let a,b;do{a=r.int(1,L?14:8);b=r.int(a+1,L?15:9)}while(gcd(a,b)>1);if(L<2){const k=r.int(2,L?12:6);return{q:`${T('Simplifică fracția până la una ireductibilă:','Сократите дробь до несократимой:','Reduce to lowest terms:')} ${fr(a*k,b*k)}`,a:fr(a,b)}}
+   const m=r.int(2,9);return{q:T(`Amplifică fracția ${fr(a,b)} astfel încât numitorul să fie ${b*m}.`,`Приведите дробь ${fr(a,b)} к знаменателю ${b*m}.`,`Rewrite ${fr(a,b)} with denominator ${b*m}.`),a:fr(a*m,b*m)}}},
+ fadd:{id:'fadd',n:['Adunarea și scăderea fracțiilor','Сложение и вычитание дробей','Adding and subtracting fractions'],t:['Aducem fracțiile la numitorul comun (c.m.m.m.c. al numitorilor), apoi adunăm sau scădem numărătorii și simplificăm.','Приводим дроби к общему знаменателю (НОК знаменателей), затем складываем или вычитаем числители и сокращаем.','Bring fractions to a common denominator (lcm of the denominators), add or subtract the numerators, then simplify.'],
+  g:(r,L)=>{const f=()=>{const d=r.int(2,12);return Q(r.int(1,d-1),d)};let x=f(),y=f(),z=f();
+   if(L===0)return{q:`${CA()} ${qh(x)} + ${qh(y)}`,a:qh(qa(x,y))};
+   if(L===1){if(x.n/x.d<y.n/y.d)[x,y]=[y,x];if(x.n*y.d===y.n*x.d)y=Q(1,x.d*2);if(x.n/x.d<y.n/y.d)[x,y]=[y,x];return{q:`${CA()} ${qh(x)} ${M} ${qh(y)}`,a:qh(qs(x,y))}}
+   let v=qs(qa(x,y),z),op=M;if(v.n<=0){v=qa(qa(x,y),z);op='+'}return{q:`${CA()} ${qh(x)} + ${qh(y)} ${op} ${qh(z)}`,a:qh(v)}}},
+ fmul:{id:'fmul',n:['Înmulțirea și împărțirea fracțiilor','Умножение и деление дробей','Multiplying and dividing fractions'],t:['a/b · c/d = (a·c)/(b·d); a/b : c/d = a/b · d/c. Simplificăm înainte de a înmulți.','a/b · c/d = (a·c)/(b·d); a/b : c/d = a/b · d/c. Сокращаем до умножения.','a/b · c/d = (a·c)/(b·d); a/b : c/d = a/b · d/c. Cancel before multiplying.'],
+  g:(r,L)=>{const f=()=>{const d=r.int(2,12);return Q(r.int(1,15),d)};const x=f(),y=f(),z=f();
+   if(L===0)return{q:`${CA()} ${qh(x)} · ${qh(y)}`,a:qh(qm(x,y))};
+   if(L===1)return{q:`${CA()} ${qh(x)} : ${qh(y)}`,a:qh(qd(x,y))};
+   return{q:`${CA()} (${qh(x)} + ${qh(y)}) · ${qh(z)}`,a:qh(qm(qa(x,y),z))}}},
+ fprob:{id:'fprob',n:['Probleme cu fracții','Задачи на дроби','Word problems with fractions'],t:['a/b din N = N : b · a. Pentru „a/b din rest” calculăm întâi restul, apoi fracția din rest.','a/b от N = N : b · a. Для «a/b остатка» сначала находим остаток, затем часть от него.','a/b of N = N : b · a. For “a/b of the rest”, find the rest first, then the fraction of it.'],
+  g:(r,L)=>{const b=r.int(2,6),a=r.int(1,b-1),d=r.int(2,5),c=r.int(1,d-1),N0=b*d*r.int(2,8),d1=N0/b*a,rs=N0-d1;
+   const intro=T(`Un drum are ${N0} km. În prima zi s-au parcurs ${fr(a,b)} din drum`,`Дорога длиной ${N0} км. В первый день прошли ${fr(a,b)} пути`,`A road is ${N0} km long. On day one, ${fr(a,b)} of it was covered`);
+   const ask=T(' Câți kilometri au rămas?',' Сколько километров осталось?',' How many kilometres are left?');
+   if(L===0)return{q:intro+'.'+ask,a:`${rs} ${u('km')}`};
+   if(L===1){let cc=c,dd=d;if(N0*cc/dd>=rs){cc=1;dd=b*d}const d2=N0*cc/dd;return{q:intro+T(`, iar în a doua zi ${fr(cc,dd)} din drum.`,`, а во второй день — ${fr(cc,dd)} пути.`,`, and on day two ${fr(cc,dd)} of the road.`)+ask,a:`${N(rs-d2)} ${u('km')}`}}
+   const d2=rs/d*c;return{q:intro+T(`, iar în a doua zi ${fr(c,d)} din rest.`,`, а во второй день — ${fr(c,d)} остатка.`,`, and on day two ${fr(c,d)} of the rest.`)+ask,a:`${N(rs-d2)} ${u('km')}`}}},
+ prop:{id:'prop',n:['Proporții. Termen necunoscut','Пропорции. Неизвестный член','Proportions. Unknown term'],t:['În proporția a/b = c/d produsul mezilor este egal cu produsul extremilor: a · d = b · c.','В пропорции a/b = c/d произведение средних членов равно произведению крайних: a · d = b · c.','In the proportion a/b = c/d the product of the means equals the product of the extremes: a · d = b · c.'],
+  g:(r,L)=>{const fx=T('Află x din proporția:','Найдите x из пропорции:','Find x in the proportion:');
+   if(L===0){const b=r.int(2,12),c=b*r.int(2,8),a=r.int(1,15);return{q:`${fx} ${fr(a,b)} = ${fr('x',c)}`,a:`x = ${N(a*c/b)}`}}
+   if(L===1){const x=r.int(2,20),a=r.int(1,12),k=r.int(2,6);return{q:`${fx} ${fr(a,'x')} = ${fr(a*k,x*k)}`,a:`x = ${x}`}}
+   const d=r.int(2,7),c=r.int(1,12),m=r.int(1,5),a=r.int(1,m*c-1);return{q:`${fx} ${fr('x + '+a,d*m)} = ${fr(c,d)}`,a:`x = ${m*c-a}`}}},
+ proc:{id:'proc',n:['Procente. Probleme cu procente','Проценты. Задачи на проценты','Percentages'],t:['p% din N = p · N : 100. Dacă p% dintr-un număr este x, numărul este x · 100 : p.','p% от N = p · N : 100. Если p% числа равны x, то число равно x · 100 : p.','p% of N = p · N : 100. If p% of a number is x, the number is x · 100 : p.'],
+  g:(r,L)=>{const p=r.pick([5,10,15,20,25,30,40,50,60,75,80]),n=20*r.int(2,40);
+   if(L===0)return{q:T(`Calculează ${p}% din ${n}.`,`Найдите ${p}% от ${n}.`,`Find ${p}% of ${n}.`),a:N(p*n/100)};
+   if(L===1)return{q:T(`${N(p*n/100)} reprezintă ${p}% dintr-un număr. Află numărul.`,`${N(p*n/100)} составляет ${p}% числа. Найдите это число.`,`${N(p*n/100)} is ${p}% of a number. Find the number.`),a:N(n)};
+   const P0=50*r.int(2,40),a=r.pick([10,20,25,50]),b=r.pick([10,20,25,40]);return{q:T(`Prețul unui produs era de ${P0} lei. Mai întâi s-a scumpit cu ${a}%, apoi s-a ieftinit cu ${b}%. Care este prețul final?`,`Цена товара была ${P0} ${RW(P0,'лей','лея','леев')}. Сначала её повысили на ${a}%, затем снизили на ${b}%. Какова окончательная цена?`,`A product cost ${P0} lei. Its price rose by ${a}%, then fell by ${b}%. What is the final price?`),a:`${N(P0*(100+a)*(100-b)/10000)} ${u('lei',N(P0*(100+a)*(100-b)/10000))}`}}},
+ mar:{id:'mar',n:['Mărimi direct și invers proporționale','Прямо и обратно пропорциональные величины','Direct and inverse proportion'],t:['Direct proporționale: dacă una crește de k ori, și cealaltă crește de k ori (reducerea la unitate). Invers proporționale: produsul lor rămâne constant.','Прямо пропорциональные: если одна увеличивается в k раз, то и другая увеличивается в k раз. Обратно пропорциональные: их произведение постоянно.','Direct proportion: if one grows k times, so does the other. Inverse proportion: their product stays constant.'],
+  g:(r,L)=>{if(L===0){const v=r.int(5,30),k=r.int(2,9);let m;do m=r.int(2,15);while(m===k);return{q:T(`${k} kg de mere costă ${k*v} lei. Cât costă ${m} kg?`,`${k} кг яблок стоят ${k*v} ${RW(k*v,'лей','лея','леев')}. Сколько стоят ${m} кг?`,`${k} kg of apples cost ${k*v} lei. How much do ${m} kg cost?`),a:`${m*v} ${u('lei',m*v)}`}}
+   if(L===1){const a=r.int(2,12),d=r.int(4,30),t=a*d,ok=divs(t).filter(x=>x>1&&x<=40&&x!==a);const b=ok.length?r.pick(ok):2*a;return{q:T(`${a} muncitori termină o lucrare în ${d} zile. În câte zile termină aceeași lucrare ${b} muncitori?`,`${a} рабочих выполняют работу за ${d} ${RW(d,'день','дня','дней')}. За сколько дней выполнят ту же работу ${b} рабочих?`,`${a} workers finish a job in ${d} days. How many days would ${b} workers need?`),a:`${N(t/b)} ${T(t/b===1?'zi':DE(t/b)+'zile',RW(t/b,'день','дня','дней'),t/b===1?'day':'days')}`}}
+   const v=r.pick([40,50,60,70,80,90]),t=r.int(2,6),D=v*t,ok=divs(D).filter(x=>x>=2&&x<=10&&x!==t&&D/x<=130);const t2=ok.length?r.pick(ok):t*2;return{q:T(`Un automobil parcurge o distanță în ${t} ore cu viteza de ${v} km/h. Cu ce viteză trebuie să meargă pentru a parcurge aceeași distanță în ${t2} ore?`,`Автомобиль проезжает расстояние за ${t} ч со скоростью ${v} км/ч. С какой скоростью он должен ехать, чтобы проехать то же расстояние за ${t2} ч?`,`A car covers a distance in ${t} h at ${v} km/h. What speed is needed to cover it in ${t2} h?`),a:`${N(D/t2)} ${T('km/h','км/ч','km/h')}`}}},
+ ungh:{id:'ungh',n:['Unghiuri. Unghiuri complementare și suplementare','Углы. Смежные, дополнительные углы','Angles. Complementary and supplementary'],t:['Complementare: suma 90°. Suplementare: suma 180°. Unghiurile adiacente suplementare formează un unghi alungit.','Дополнительные до 90°: сумма 90°. Смежные: сумма 180°, вместе образуют развёрнутый угол.','Complementary: sum 90°. Supplementary: sum 180°. Adjacent supplementary angles form a straight angle.'],
+  g:(r,L)=>{if(L===0){const a=r.int(5,85);return{q:T(`Află complementul unui unghi de ${deg(a)}.`,`Найдите угол, дополняющий угол ${deg(a)} до 90°.`,`Find the complement of a ${deg(a)} angle.`),a:deg(90-a)}}
+   if(L===1){const a=r.int(5,175);return{q:T(`Află suplementul unui unghi de ${deg(a)}.`,`Найдите угол, смежный с углом ${deg(a)}.`,`Find the supplement of a ${deg(a)} angle.`),a:deg(180-a)}}
+   const k=r.pick([2,3,4,5,8,9]),x=180/(k+1);return{q:T(`Două unghiuri adiacente suplementare sunt astfel încât unul este de ${k} ori mai mare decât celălalt. Află măsurile lor.`,`Один из двух смежных углов в ${k} ${RW(k,'раз','раза','раз')} больше другого. Найдите эти углы.`,`Of two adjacent supplementary angles, one is ${k} times the other. Find them.`),a:`${deg(x)} ${AND()} ${deg(k*x)}`}}},
+ prob:{id:'prob',n:['Elemente de probabilități','Элементы теории вероятностей','Probability'],t:['P(A) = numărul cazurilor favorabile : numărul cazurilor posibile. 0 ≤ P(A) ≤ 1.','P(A) = число благоприятных исходов : число всех исходов. 0 ≤ P(A) ≤ 1.','P(A) = favourable outcomes : all possible outcomes. 0 ≤ P(A) ≤ 1.'],
+  g:(r,L)=>{if(L===0){const a=r.int(2,10),b=r.int(2,10),c=r.int(1,8);return{q:T(`Într-o cutie sunt ${a} bile roșii, ${b} albastre și ${c} verzi. Care este probabilitatea ca o bilă extrasă la întâmplare să fie roșie?`,`В коробке шары: красных — ${a}, синих — ${b}, зелёных — ${c}. Какова вероятность, что случайно вынутый шар окажется красным?`,`A box holds ${a} red, ${b} blue and ${c} green balls. What is the probability that a ball drawn at random is red?`),a:`P = ${qh(Q(a,a+b+c))}`}}
+   if(L===1){const k=r.int(2,4),e=r.pick([['un număr par','чётное число','an even number',3],['un număr prim','простое число','a prime number',3],['un multiplu al lui 3','число, кратное 3','a multiple of 3',2],[`un număr mai mare decât ${k}`,`число больше ${k}`,`a number greater than ${k}`,6-k],['un divizor al lui 6','делитель числа 6','a divisor of 6',4]]);
+    return{q:T(`Se aruncă un zar. Care este probabilitatea să apară ${e[0]}?`,`Бросают игральный кубик. Какова вероятность, что выпадет ${e[1]}?`,`A die is rolled. What is the probability of getting ${e[2]}?`),a:`P = ${qh(Q(e[3],6))}`}}
+   const n=r.pick([10,12,15,20,24,25,30]),k=r.int(2,6);return{q:T(`Pe ${n} cartonașe sunt scrise numerele de la 1 la ${n}. Care este probabilitatea ca numărul de pe un cartonaș extras la întâmplare să fie multiplu al lui ${k}?`,`На ${n} карточках написаны числа от 1 до ${n}. Какова вероятность, что на случайно вытянутой карточке число кратно ${k}?`,`Cards numbered 1 to ${n} are shuffled. What is the probability that a card drawn at random shows a multiple of ${k}?`),a:`P = ${Math.floor(n/k)}/${n} = ${qh(Q(Math.floor(n/k),n))}`}}}
+};
+
+/* ---------- programa: clase → unități → teme ---------- */
+const RO=['','','','','','a V-a','a VI-a','a VII-a','a VIII-a','a IX-a'];
+const G={
+5:{u:[
+ {id:'5.1',n:['Mulțimea numerelor naturale','Множество натуральных чисел','Natural numbers'],tp:[
+  {id:'rot',n:['Rotunjirea numerelor naturale','Округление натуральных чисел','Rounding natural numbers'],t:['Privim cifra din dreapta ordinului la care rotunjim: 0–4 — cifra rămâne, 5–9 — crește cu 1; cifrele următoare devin 0. Ex.: 3 482 ≈ 3 500 (la sute).','Смотрим на цифру справа от разряда округления: 0–4 — цифра не меняется, 5–9 — увеличивается на 1; следующие цифры заменяются нулями. Пример: 3 482 ≈ 3 500 (до сотен).','Look at the digit right of the rounding place: 0–4 — keep, 5–9 — add 1; the following digits become 0. E.g. 3 482 ≈ 3 500 (to hundreds).'],
+   g:(r,L)=>{const p=[10,100,1000][L],n=r.int([1000,10000,100000][L],[9999,99999,999999][L]);return{q:T(`Rotunjește numărul ${N(n)} la ${['zeci','sute','mii'][L]}.`,`Округлите число ${N(n)} до ${['десятков','сотен','тысяч'][L]}.`,`Round ${N(n)} to the nearest ${['ten','hundred','thousand'][L]}.`),a:N(Math.round(n/p)*p)}}},
+  {id:'ord',n:['Ordinea efectuării operațiilor','Порядок выполнения действий','Order of operations'],t:['Întâi parantezele (rotunde, pătrate, acolade), apoi puterile, apoi înmulțirea și împărțirea, la sfârșit adunarea și scăderea — de la stânga la dreapta.','Сначала скобки (круглые, квадратные, фигурные), затем степени, затем умножение и деление, в конце сложение и вычитание — слева направо.','Brackets first (round, square, curly), then powers, then × and :, finally + and − — from left to right.'],
+   g:(r,L)=>{if(L===0){const a=r.int(10,60),b=r.int(2,9),c=r.int(2,9),d=r.int(1,a);return{q:`${CA()} ${a} + ${b} · ${c} ${M} ${d}`,a:N(a+b*c-d)}}
+    if(L===1){const e=r.int(2,9),k=r.int(2,12),a=r.int(10,90),b=r.int(2,12),c=r.int(2,12);return{q:`${CA()} ${a} + ${b} · ${c} ${M} ${e*k} : ${e}`,a:N(a+b*c-k)}}
+    const a=r.int(2,15),b=r.int(2,15),c=r.int(2,9),i=(a+b)*c,e=r.int(2,9),q=r.int(1,Math.floor((i-1)/e));return{q:`${CA()} [(${a} + ${b}) · ${c} ${M} ${i-e*q}] : ${e}`,a:N(q)}}},
+  {id:'put',n:['Puterea cu exponent natural','Степень с натуральным показателем','Powers with natural exponents'],t:['aⁿ = a · a · … · a (n factori). aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ : aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐ·ⁿ; a¹ = a; a⁰ = 1.','aⁿ = a · a · … · a (n множителей). aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ : aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐ·ⁿ; a¹ = a; a⁰ = 1.','aⁿ = a · a · … · a (n factors). aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ : aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐ·ⁿ; a¹ = a; a⁰ = 1.'],
+   g:(r,L)=>{const one=T('Scrie ca o singură putere și calculează:','Запишите в виде одной степени и вычислите:','Write as a single power and calculate:');
+    if(L===0){const a=r.int(2,12),b=r.int(2,5);return{q:`${CA()} ${pw(a,2)} + ${pw(b,3)}`,a:N(a*a+b**3)}}
+    if(L===1){const a=r.pick([2,3]),k=r.int(1,a===2?8:5),m=r.int(2,7),n=r.int(Math.max(2,k-m+1),7),p=m+n-k;return{q:`${one} ${pw(a,m)} · ${pw(a,n)} : ${pw(a,p)}`,a:`${pw(a,k)} = ${N(a**k)}`}}
+    const m=r.int(2,4),n=r.int(2,3),p=r.int(1,5),k=r.int(2,Math.min(10,m*n+p-1)),q=m*n+p-k;return{q:`${one} (${pw(2,m)})<sup>${n}</sup> · ${pw(2,p)} : ${pw(2,q)}`,a:`${pw(2,k)} = ${N(2**k)}`}}},
+  {id:'rest',n:['Împărțirea cu rest','Деление с остатком','Division with remainder'],t:['a : b = q rest r, unde a = b · q + r și r < b. Ex.: 47 : 6 = 7 rest 5, deoarece 6 · 7 + 5 = 47.','a : b = q (остаток r), где a = b · q + r и r < b. Пример: 47 : 6 = 7 (ост. 5), так как 6 · 7 + 5 = 47.','a : b = q remainder r, where a = b · q + r and r < b. E.g. 47 : 6 = 7 r 5, since 6 · 7 + 5 = 47.'],
+   g:(r,L)=>{if(L<2){const b=L?r.int(11,49):r.int(3,9),q=L?r.int(4,25):r.int(3,12),x=r.int(1,b-1);return{q:`${T('Efectuează împărțirea cu rest și fă verificarea:','Выполните деление с остатком и проверку:','Divide with remainder and check:')} ${b*q+x} : ${b}`,a:`${q}, ${T('rest','остаток','remainder')} ${x}`}}
+    const b=r.int(6,25),q=r.int(5,40);return{q:T(`Află cel mai mare număr natural care, împărțit la ${b}, dă câtul ${q}.`,`Найдите наибольшее натуральное число, которое при делении на ${b} даёт неполное частное ${q}.`,`Find the greatest natural number that gives quotient ${q} when divided by ${b}.`),a:`${N(b*q+b-1)} (r = ${b-1})`}}},
+  {id:'ec',n:['Aflarea componentei necunoscute','Нахождение неизвестного компонента','Finding the unknown term'],t:['Necunoscuta se află prin operația inversă: x + a = b ⇒ x = b − a; a · x = b ⇒ x = b : a; x : a = b ⇒ x = a · b. Verificăm înlocuind x.','Неизвестное находим обратным действием: x + a = b ⇒ x = b − a; a · x = b ⇒ x = b : a; x : a = b ⇒ x = a · b. Проверяем подстановкой.','Use the inverse operation: x + a = b ⇒ x = b − a; a · x = b ⇒ x = b : a; x : a = b ⇒ x = a · b. Check by substituting.'],
+   g:(r,L)=>{if(L===0){const x=r.int(5,99),a=r.int(5,99);return r.f()<.5?{q:`${SO()} x + ${a} = ${x+a}`,a:`x = ${x}`}:{q:`${SO()} ${x+a} ${M} x = ${a}`,a:`x = ${x}`}}
+    if(L===1){const a=r.int(2,12),x=r.int(2,20),b=r.int(1,a*x-1);return{q:`${SO()} ${a} · x ${M} ${b} = ${a*x-b}`,a:`x = ${x}`}}
+    const a=r.int(2,9),k=r.int(2,12),b=r.int(1,15),c=r.int(2,9);return{q:`${SO()} (x : ${a} + ${b}) · ${c} = ${(k+b)*c}`,a:`x = ${a*k}`}}},
+  {id:'div',n:['Divizibilitatea cu 2, 5, 10','Делимость на 2, 5, 10','Divisibility by 2, 5, 10'],t:['Un număr se divide cu 2 dacă ultima cifră e pară, cu 5 dacă se termină în 0 sau 5, cu 10 dacă se termină în 0.','Число делится на 2, если последняя цифра чётная; на 5 — если оканчивается на 0 или 5; на 10 — если оканчивается на 0.','Divisible by 2 if the last digit is even, by 5 if it ends in 0 or 5, by 10 if it ends in 0.'],
+   g:(r,L)=>{if(L===0){const d=r.pick([2,5,10]);const a=r.sh([d*r.int(2,90),d*r.int(2,90),r.int(10,999),r.int(10,999),r.int(10,999),d*r.int(2,90)]);return{q:T(`Din numerele ${a.join(', ')} scrie-le pe cele divizibile cu ${d}.`,`Из чисел ${a.join(', ')} выпишите те, которые делятся на ${d}.`,`From the numbers ${a.join(', ')}, write those divisible by ${d}.`),a:a.filter(v=>v%d===0).join(', ')}}
+    if(L===1){const d=r.pick([2,5,10]),a=r.int(10,200),b=a+r.int(30,150);return{q:T(`Câte numere naturale divizibile cu ${d} sunt cuprinse între ${a} și ${b} (inclusiv)?`,`Сколько натуральных чисел, делящихся на ${d}, находится от ${a} до ${b} (включительно)?`,`How many natural numbers divisible by ${d} are there from ${a} to ${b} (inclusive)?`),a:N(Math.floor(b/d)-Math.floor((a-1)/d))}}
+    let ds;do ds=r.sh([0,1,2,3,4,5,6,7,8,9]).slice(0,3);while(!ds.some(x=>x%2===0)||ds.filter(x=>x).length<2);let c=0;for(const x of ds)for(const y of ds)for(const z of ds)if(x!==y&&y!==z&&x!==z&&x&&z%2===0)c++;
+    return{q:T(`Câte numere pare de trei cifre distincte se pot forma cu cifrele ${ds.join(', ')}?`,`Сколько чётных трёхзначных чисел с различными цифрами можно составить из цифр ${ds.join(', ')}?`,`How many even three-digit numbers with distinct digits can be formed from ${ds.join(', ')}?`),a:N(c)}}},
+  {id:'sd',n:['Probleme: suma și diferența','Задачи на сумму и разность','Sum and difference problems'],t:['Dacă suma a două numere este S, iar diferența D, atunci numărul mare = (S + D) : 2, iar cel mic = (S − D) : 2.','Если сумма двух чисел S, а разность D, то большее = (S + D) : 2, меньшее = (S − D) : 2.','If two numbers have sum S and difference D, the larger is (S + D) : 2 and the smaller (S − D) : 2.'],
+   g:(r,L)=>{if(L<2){const y=L?r.int(100,500):r.int(5,40),D=L?r.int(20,300):r.int(2,30),S=N(2*y+D);return{q:T(`Suma a două numere naturale este ${S}, iar diferența lor este ${D}. Află numerele.`,`Сумма двух натуральных чисел равна ${S}, а их разность — ${D}. Найдите эти числа.`,`Two natural numbers have sum ${S} and difference ${D}. Find them.`),a:`${N(y+D)} ${AND()} ${N(y)}`}}
+    const k=r.int(2,6),y=r.int(5,60);return{q:T(`Suma a două numere este ${(k+1)*y}, iar unul este de ${k} ori mai mare decât celălalt. Află numerele.`,`Сумма двух чисел равна ${(k+1)*y}, причём одно в ${k} ${RW(k,'раз','раза','раз')} больше другого. Найдите эти числа.`,`Two numbers add up to ${(k+1)*y} and one is ${k} times the other. Find them.`),a:`${k*y} ${AND()} ${y}`}}}]},
+ {id:'5.2',n:['Fracții ordinare. Numere zecimale','Обыкновенные дроби. Десятичные числа','Fractions. Decimals'],tp:[
+  {id:'fcmp',n:['Compararea fracțiilor','Сравнение дробей','Comparing fractions'],t:['Cu același numitor: mai mare e fracția cu numărătorul mai mare. Cu același numărător: mai mare e fracția cu numitorul mai mic.','При одинаковых знаменателях больше та дробь, у которой больше числитель. При одинаковых числителях больше та, у которой меньше знаменатель.','Same denominator: the larger numerator wins. Same numerator: the smaller denominator wins.'],
+   g:(r,L)=>{const c0=T('Compară fracțiile:','Сравните дроби:','Compare the fractions:');
+    if(L===0){const n=r.int(5,15),a=r.int(1,n-1);let b;do b=r.int(1,n-1);while(b===a);return{q:`${c0} ${fr(a,n)} ${AND()} ${fr(b,n)}`,a:`${fr(a,n)} ${cmp(a,b)} ${fr(b,n)}`}}
+    if(L===1){const a=r.int(1,6),b=r.int(a+1,15);let c;do c=r.int(a+1,15);while(c===b);return{q:`${c0} ${fr(a,b)} ${AND()} ${fr(a,c)}`,a:`${fr(a,b)} ${cmp(c,b)} ${fr(a,c)}`}}
+    const n=r.int(7,15),v=r.sh([...Array(n+3).keys()].slice(1)).slice(0,3),l=v.map(x=>fr(x,n)).join(', ');return{q:T(`Ordonează crescător: ${l}. Care dintre ele sunt supraunitare?`,`Расположите в порядке возрастания: ${l}. Какие из них неправильные?`,`Order from least to greatest: ${l}. Which are improper?`),a:`${[...v].sort((a,b)=>a-b).map(x=>fr(x,n)).join(' &lt; ')}; ${T('supraunitare','неправильные','improper')}: ${v.filter(x=>x>n).map(x=>fr(x,n)).join(', ')||T('niciuna','нет','none')}`}}},
+  {id:'fop',n:['Adunarea și scăderea fracțiilor cu același numitor','Сложение и вычитание дробей с одинаковыми знаменателями','Adding fractions with like denominators'],t:['a/n + b/n = (a + b)/n; a/n − b/n = (a − b)/n. Numitorul rămâne același.','a/n + b/n = (a + b)/n; a/n − b/n = (a − b)/n. Знаменатель не меняется.','a/n + b/n = (a + b)/n; a/n − b/n = (a − b)/n. The denominator stays the same.'],
+   g:(r,L)=>{const n=r.int(5,20);const fin=x=>fr(x,n)+(gcd(x,n)>1?` = ${qh(Q(x,n))}`:'');
+    if(L===0){const a=r.int(1,n-1),b=r.int(1,n-1);return{q:`${CA()} ${fr(a,n)} + ${fr(b,n)}`,a:fin(a+b)}}
+    if(L===1){const a=r.int(1,n-1),b=r.int(1,n-1),c=r.int(1,a+b-1);return{q:`${CA()} ${fr(a,n)} + ${fr(b,n)} ${M} ${fr(c,n)}`,a:fin(a+b-c)}}
+    const k=r.int(2,6),a=r.int(1,n-1);return{q:`${CA()} ${k} ${M} ${fr(a,n)}`,a:fin(k*n-a)}}},
+  {id:'fdin',n:['Fracție dintr-un număr','Дробь от числа','Fraction of a number'],t:['a/b din N = N : b · a. Dacă a/b dintr-un număr este M, numărul este M : a · b.','a/b от N = N : b · a. Если a/b числа равны M, то число равно M : a · b.','a/b of N = N : b · a. If a/b of a number is M, the number is M : a · b.'],
+   g:(r,L)=>{const b=r.int(2,9),a=r.int(1,b-1),k=r.int(2,15),f=fr(a,b);if(L===0)return{q:T(`Calculează ${f} din ${b*k}.`,`Найдите ${f} от ${b*k}.`,`Find ${f} of ${b*k}.`),a:N(a*k)};
+    if(L===1)return{q:T(`O carte are ${b*k*2} ${DE(b*k*2)}pagini. Elevul a citit ${f} din ea. Câte pagini mai are de citit?`,`В книге ${b*k*2} ${RW(b*k*2,'страница','страницы','страниц')}. Ученик прочитал ${f} книги. Сколько страниц ему осталось прочитать?`,`A book has ${b*k*2} pages. A student has read ${f} of it. How many pages are left?`),a:N(b*k*2-a*k*2)};
+    return{q:T(`${f} dintr-un număr este ${a*k}. Află numărul.`,`${f} числа равны ${a*k}. Найдите это число.`,`${f} of a number is ${a*k}. Find the number.`),a:N(b*k)}}},
+  {id:'zop5',n:['Operații cu numere zecimale','Действия с десятичными дробями','Operations with decimals'],t:['La adunare și scădere scriem virgulă sub virgulă. La înmulțire numărul de zecimale ale produsului = suma zecimalelor factorilor.','При сложении и вычитании пишем запятую под запятой. При умножении в произведении столько знаков после запятой, сколько их в обоих множителях вместе.','When adding or subtracting, line up the decimal points. When multiplying, the product has as many decimal places as both factors together.'],
+   g:(r,L)=>{if(L===0){let x=r.int(100,9999),y=r.int(10,999)*10;const pl=r.f()<.5;if(!pl&&x<y)[x,y]=[y,x];return{q:`${CA()} ${N(x/100)} ${pl?'+':M} ${N(y/100)}`,a:N((pl?x+y:x-y)/100)}}
+    if(L===1){const x=r.int(11,99),y=r.int(2,99);return{q:`${CA()} ${N(x/10)} · ${N(y/10)}`,a:N(x*y/100)}}
+    const a=r.int(10,99),b=r.int(10,99),c=r.int(2,9),s=(a+b)*c,d=r.int(1,s-1);return{q:`${CA()} (${N(a/10)} + ${N(b/10)}) · ${c} ${M} ${N(d/10)}`,a:N((s-d)/10)}}},
+  {id:'zrot',n:['Rotunjirea zecimalelor; fracții zecimale','Округление десятичных дробей','Rounding decimals'],t:['Rotunjirea la zecimi/sutimi urmează aceeași regulă ca la numere naturale. 0,25 = 25/100 = 1/4.','Округление до десятых/сотых — по тому же правилу, что и для натуральных чисел. 0,25 = 25/100 = 1/4.','Rounding to tenths/hundredths follows the same rule as for whole numbers. 0.25 = 25/100 = 1/4.'],
+   g:(r,L)=>{if(L<2){const x=r.int(1000,99999),dv=L?10:100,q=Math.floor(x/dv)+((x%dv)>=dv/2?1:0);return{q:T(`Rotunjește numărul ${N(x/1000)} la ${L?'sutimi':'zecimi'}.`,`Округлите число ${N(x/1000)} до ${L?'сотых':'десятых'}.`,`Round ${N(x/1000)} to the nearest ${L?'hundredth':'tenth'}.`),a:N(q/(L?100:10))}}
+    const [n,d]=r.pick([[1,2],[1,4],[3,4],[1,5],[2,5],[3,5],[4,5],[1,8],[3,8],[5,8],[7,8],[3,20],[7,20],[9,25],[3,50],[17,50]]),w=r.int(0,3);return{q:T(`Scrie numărul ${N(w+n/d)} ca fracție ordinară ireductibilă.`,`Запишите число ${N(w+n/d)} в виде несократимой обыкновенной дроби.`,`Write ${N(w+n/d)} as a fraction in lowest terms.`),a:qh(Q(w*d+n,d))}}}]},
+ {id:'5.3',n:['Elemente de geometrie și unități de măsură','Элементы геометрии и единицы измерения','Geometry and units of measure'],tp:[
+  {id:'per',n:['Perimetrul și aria dreptunghiului','Периметр и площадь прямоугольника','Perimeter and area of a rectangle'],t:['Dreptunghi: P = 2(a + b), A = a · b. Pătrat: P = 4a, A = a².','Прямоугольник: P = 2(a + b), S = a · b. Квадрат: P = 4a, S = a².','Rectangle: P = 2(a + b), A = a · b. Square: P = 4a, A = a².'],
+   g:(r,L)=>{const a=r.int(5,30),b=r.int(2,a-1);if(L===0)return{q:T(`Un dreptunghi are lungimea ${a} cm și lățimea ${b} cm. Află perimetrul.`,`Длина прямоугольника ${a} см, ширина ${b} см. Найдите периметр.`,`A rectangle is ${a} cm long and ${b} cm wide. Find its perimeter.`),a:`P = ${2*(a+b)} ${u('cm')}`};
+    if(L===1)return{q:T(`Un teren dreptunghiular are dimensiunile ${a} m și ${b} m. Află aria terenului.`,`Участок прямоугольной формы имеет размеры ${a} м и ${b} м. Найдите его площадь.`,`A rectangular plot measures ${a} m by ${b} m. Find its area.`),a:`${a*b} ${u('m')}²`};
+    return{q:T(`Perimetrul unui dreptunghi este ${2*(a+b)} cm, iar lungimea este ${a} cm. Află aria dreptunghiului.`,`Периметр прямоугольника ${2*(a+b)} см, длина ${a} см. Найдите его площадь.`,`A rectangle has perimeter ${2*(a+b)} cm and length ${a} cm. Find its area.`),a:`b = ${b} ${u('cm')}; ${a*b} ${u('cm')}²`}}},
+  {id:'vol',n:['Volumul cubului și paralelipipedului','Объём куба и параллелепипеда','Volume of a cube and a box'],t:['Cub: V = a³. Paralelipiped dreptunghic: V = a · b · c. 1 dm³ = 1 l.','Куб: V = a³. Прямоугольный параллелепипед: V = a · b · c. 1 дм³ = 1 л.','Cube: V = a³. Rectangular box: V = a · b · c. 1 dm³ = 1 l.'],
+   g:(r,L)=>{if(L===0){const a=r.int(2,12);return{q:T(`Află volumul unui cub cu muchia de ${a} cm.`,`Найдите объём куба с ребром ${a} см.`,`Find the volume of a cube with edge ${a} cm.`),a:`V = ${a**3} ${u('cm')}³`}}
+    const a=r.int(3,15),b=r.int(2,12),c=r.int(2,10);if(L===1)return{q:T(`Un paralelipiped dreptunghic are dimensiunile ${a} cm, ${b} cm și ${c} cm. Află volumul.`,`Прямоугольный параллелепипед имеет измерения ${a} см, ${b} см и ${c} см. Найдите объём.`,`A rectangular box measures ${a} cm, ${b} cm and ${c} cm. Find its volume.`),a:`V = ${a*b*c} ${u('cm')}³`};
+    return{q:T(`Un acvariu în formă de paralelipiped are volumul ${a*b*c} dm³, lungimea ${a} dm și lățimea ${b} dm. Află înălțimea. Câți litri de apă încap?`,`Аквариум в форме параллелепипеда имеет объём ${a*b*c} дм³, длину ${a} дм и ширину ${b} дм. Найдите высоту. Сколько литров воды в нём помещается?`,`A box-shaped aquarium has volume ${a*b*c} dm³, length ${a} dm and width ${b} dm. Find its height. How many litres does it hold?`),a:`h = ${c} ${u('dm')}; ${a*b*c} ${u('l')}`}}},
+  {id:'unit',n:['Transformarea unităților de măsură','Перевод единиц измерения','Converting units'],t:['1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 h = 60 min. 1 m² = 100 dm², 1 m³ = 1000 dm³, 1 ha = 10 000 m².','1 км = 1000 м, 1 м = 100 см, 1 кг = 1000 г, 1 ч = 60 мин. 1 м² = 100 дм², 1 м³ = 1000 дм³, 1 га = 10 000 м².','1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 h = 60 min. 1 m² = 100 dm², 1 m³ = 1000 dm³, 1 ha = 10 000 m².'],
+   g:(r,L)=>{const cv=T('Transformă:','Переведите:','Convert:'),U=(k,p)=>u(k)+(p||'');
+    if(L===0){const[a,b,f]=r.pick([['m','cm',100],['km','m',1000],['kg','g',1000],['t','kg',1000],['h','min',60],['min','s',60],['dm','cm',10],['l','ml',1000]]),x=r.int(2,90);return{q:`${cv} ${x} ${u(a)} = ? ${u(b)}`,a:`${N(x*f)} ${u(b)}`}}
+    if(L===1){const[a,b,f]=r.pick([['km','m',1000],['m','cm',100],['h','min',60],['kg','g',1000],['t','kg',1000]]),x=r.int(2,30),y=r.int(1,f-1);return{q:`${cv} ${x} ${u(a)} ${y} ${u(b)} = ? ${u(b)}`,a:`${N(x*f+y)} ${u(b)}`}}
+    const[a,pa,b,pb,f]=r.pick([['m','²','dm','²',100],['dm','²','cm','²',100],['m','³','dm','³',1000],['ha','','m','²',10000],['dm','³','cm','³',1000],['m','²','cm','²',10000]]),x=r.int(2,40);
+    return r.f()<.5?{q:`${cv} ${x} ${U(a,pa)} = ? ${U(b,pb)}`,a:`${N(x*f)} ${U(b,pb)}`}:{q:`${cv} ${N(x*f)} ${U(b,pb)} = ? ${U(a,pa)}`,a:`${x} ${U(a,pa)}`}}}]}]},
+6:{u:[
+ {id:'6.1',n:['Numere naturale. Recapitulare și completări','Натуральные числа. Повторение и дополнения','Natural numbers. Review'],tp:[TP.crit,TP.fact,TP.cmmdc,TP.cmmmc,
+  {id:'ecN',nw:1,n:['Rezolvarea ecuațiilor în mulțimea N','Решение уравнений в множестве N','Solving equations in N'],t:['Necunoscuta se află prin operația inversă: termenul = suma − celălalt termen; factorul = produsul : celălalt factor; descăzutul = diferența + scăzătorul. Dacă valoarea găsită nu este număr natural, ecuația nu are soluții în N: S = ∅.','Неизвестное находим обратным действием: слагаемое = сумма − другое слагаемое; множитель = произведение : другой множитель; уменьшаемое = разность + вычитаемое. Если найденное значение не натуральное, уравнение не имеет решений в N: S = ∅.','Find the unknown by the inverse operation: addend = sum − other addend; factor = product : other factor; minuend = difference + subtrahend. If the value is not a natural number, there is no solution in N: S = ∅.'],
+   g:(r,L)=>{const so=T('Rezolvă în mulțimea N ecuația:','Решите в множестве N уравнение:','Solve in N:');const x=r.int(2,40),a=r.int(2,30);
+    if(L===0){const t=r.int(0,3);const e=[[`x + ${a} = ${x+a}`,x],[`x ${M} ${a} = ${x}`,x+a],[`${a}x = ${a*x}`,x],[`x : ${a} = ${x}`,a*x]][t];return{q:`${so} ${nw(e[0])}`,a:`S = {${N(e[1])}}`}}
+    if(L===1){const t=r.int(0,3),k=r.int(2,9),y=r.int(1,25);let e;
+     if(t===0){const b=r.int(1,k*y-1);e=[`${k}x ${M} ${b} = ${k*y-b}`,y]}else if(t===1){const b=r.int(1,20);e=[`${k}(x + ${b}) = ${k*(y+b)}`,y]}else if(t===2){const z=r.int(1,8),d=r.int(2,9),m=r.int(2,5);e=[`${d*m*z} : (${m}x) = ${d}`,z]}else{const b=r.int(2,9);e=[`${k}x + ${b}x = ${(k+b)*y}`,y]}
+     return{q:`${so} ${nw(e[0])}`,a:`S = {${N(e[1])}}`}}
+    if(r.f()<.5){const p=r.int(4,15),q=r.int(2,9),c=r.int(1,p+q-2),y=r.int(2,30);return{q:`${so} ${nw(`${p}x + ${q}x ${M} ${c}x = ${(p+q-c)*y}`)}`,a:`S = {${y}}`}}
+    const k=r.int(2,9),b=r.int(1,40),y=r.int(1,20),rem=r.f()<.5?0:r.int(1,k-1),c=k*y+b+rem;return{q:`${so} ${nw(`${k}x + ${b} = ${c}`)}`,a:rem?`${k}x = ${c-b} ⇒ x ∉ N; S = ∅`:`S = {${y}}`}}},
+  {id:'pecN',nw:1,n:['Rezolvarea problemelor cu ajutorul ecuațiilor','Решение задач с помощью уравнений','Word problems solved with equations'],t:['Pașii: 1) notăm cu x ce se cere în problemă; 2) scriem condiția prin expresii matematice; 3) formăm și rezolvăm ecuația; 4) verificăm și scriem răspunsul.','Шаги: 1) обозначаем через x то, что требуется найти; 2) записываем условие математическими выражениями; 3) составляем и решаем уравнение; 4) проверяем и записываем ответ.','Steps: 1) let x be what the problem asks for; 2) write the conditions as expressions; 3) form and solve the equation; 4) check and write the answer.'],
+   g:(r,L)=>{const t=r.int(0,2);
+    if(L===0){if(t===0){const a=r.int(3,15),b=r.int(2,20),x=r.int(a+5,60),c=x-a+b;return{q:T(`Dintr-un autobuz au coborât ${a} pasageri și au urcat ${b}. Câți pasageri erau inițial, dacă acum sunt ${c}?`,`Из автобуса вышли ${a} ${RW(a,'пассажир','пассажира','пассажиров')} и вошли ${b}. Сколько пассажиров было сначала, если теперь их ${c}?`,`${a} passengers got off a bus and ${b} got on. How many were on board at first if there are now ${c}?`)+BYEQ(),a:`x ${M} ${a} + ${b} = ${c}; x = ${x}`}}
+     if(t===1){const x=r.int(10,18),d=r.int(1,5),n=2*x-d;return{q:T(`Într-o clasă sunt ${n} ${DE(n)}elevi. Băieții sunt cu ${d} mai puțini decât fetele. Câte fete sunt în clasă?`,`В классе ${n} ${RW(n,'ученик','ученика','учеников')}. Мальчиков на ${d} меньше, чем девочек. Сколько девочек в классе?`,`A class has ${n} students. There are ${d} fewer boys than girls. How many girls are there?`)+BYEQ(),a:`x + (x ${M} ${d}) = ${n}; x = ${x}`}}
+     const k=r.int(4,25),p=r.int(50,400);return{q:T(`${k} ghiozdane la același preț costă în total ${N(k*p)} ${DE(N(k*p))}lei. Cât costă un ghiozdan?`,`${k} ${RW(k,'одинаковый рюкзак стоит','одинаковых рюкзака стоят','одинаковых рюкзаков стоят')} ${N(k*p)} ${RW(N(k*p),'лей','лея','леев')}. Сколько стоит один рюкзак?`,`${k} identical backpacks cost ${N(k*p)} lei in total. How much is one?`)+BYEQ(),a:`${k}x = ${N(k*p)}; x = ${p} ${u('lei',p)}`}}
+    if(L===1){if(t===0){const a=r.int(2,6),b=a+r.int(2,6),p=r.int(3,15),D=(b-a)*p;return{q:T(`Ana a cumpărat ${a} pixuri, iar Dan – ${b} pixuri la același preț. Dan a cheltuit cu ${D} lei mai mult decât Ana. Cât costă un pix?`,`Аня купила ${a} ${RW(a,'ручку','ручки','ручек')}, а Дан — ${b} ${RW(b,'ручку','ручки','ручек')} по той же цене. Дан потратил на ${D} ${RW(D,'лей','лея','леев')} больше, чем Аня. Сколько стоит одна ручка?`,`Ana bought ${a} pens and Dan bought ${b} pens at the same price. Dan spent ${D} lei more. How much is one pen?`)+BYEQ(),a:`${b}x ${M} ${a}x = ${D}; x = ${p} ${u('lei',p)}`}}
+     if(t===1){const a=r.int(5,20),b=r.int(5,20),p=r.int(2,9),tot=(a+b)*p,B=[100,200,500,1000].find(v=>v>tot),R=B-tot;return{q:T(`Ion a cumpărat ${a} caiete de matematică și ${b} caiete de dictando la același preț. A plătit cu o bancnotă de ${B} ${DE(B)}lei și a primit rest ${R} lei. Cât costă un caiet?`,`Ион купил ${a} ${RW(a,'тетрадь','тетради','тетрадей')} в клетку и ${b} ${RW(b,'тетрадь','тетради','тетрадей')} в линейку по одной цене. Он заплатил купюрой ${B} ${RW(B,'лей','лея','леев')} и получил ${R} ${RW(R,'лей','лея','леев')} сдачи. Сколько стоит одна тетрадь?`,`Ion bought ${a} squared and ${b} lined notebooks at the same price. He paid with a ${B}-lei note and got ${R} lei change. How much is one notebook?`)+BYEQ(),a:`${a}x + ${b}x + ${R} = ${B}; x = ${p} ${u('lei',p)}`}}
+     const x=r.int(20,90),d=r.int(5,40),S=2*x+d;return{q:T(`Membrii unui club ecologist au meșterit în două săptămâni ${S} ${DE(S)}căsuțe pentru păsări. Câte au făcut în prima săptămână, dacă în a doua au făcut cu ${d} mai multe?`,`За две недели члены экологического кружка сделали ${S} ${RW(S,'кормушку','кормушки','кормушек')} для птиц. Сколько кормушек сделали в первую неделю, если во вторую сделали на ${d} больше?`,`In two weeks an eco club built ${S} bird feeders. How many in the first week, if they built ${d} more in the second?`)+BYEQ(),a:`x + (x + ${d}) = ${S}; x = ${x}`}}
+    if(t===0){const k=r.int(2,5),y=r.int(3,10),tot=y*(k+1);return{q:T(`Două echipe de handbal au marcat în total ${tot} ${DE(tot)}goluri. Prima echipă a marcat de ${k} ori mai multe goluri decât a doua. Care a fost scorul meciului?`,`Две гандбольные команды забили всего ${tot} ${RW(tot,'гол','гола','голов')}. Первая забила в ${k} ${k<5?"раза":"раз"} больше, чем вторая. Каким был счёт матча?`,`Two handball teams scored ${tot} goals in total. The first scored ${k} times as many as the second. What was the score?`)+BYEQ(),a:`x + ${k}x = ${tot}; x = ${y}; ${k*y} : ${y}`}}
+    if(t===1){const x=2*r.int(20,90),b=r.int(5,30),c=x/2+b;return{q:T(`La o stație dintr-un tren au coborât jumătate dintre pasageri, au urcat ${b} și acum în tren sunt ${c} ${DE(c)}pasageri. Câți pasageri erau în tren?`,`На станции из поезда вышла половина пассажиров, вошли ${b}, и теперь в поезде ${c} ${RW(c,'пассажир','пассажира','пассажиров')}. Сколько пассажиров было в поезде?`,`At a station half the passengers left a train, ${b} got on, and now there are ${c}. How many were on the train?`)+BYEQ(),a:`x : 2 + ${b} = ${c}; x = ${x}`}}
+    const x=r.int(5,60),a=r.int(2,20),S=4*x+a;return{q:T(`Suma a trei numere naturale este ${S}. Al doilea număr este cu ${a} mai mare decât primul, iar al treilea este de 2 ori mai mare decât primul. Află numerele.`,`Сумма трёх натуральных чисел равна ${S}. Второе число на ${a} больше первого, а третье в 2 раза больше первого. Найдите эти числа.`,`Three natural numbers add up to ${S}. The second is ${a} more than the first and the third is twice the first. Find them.`)+BYEQ(),a:`x + (x + ${a}) + 2x = ${S}; ${x}; ${x+a}; ${2*x}`}}}]},
+ {id:'6.2',n:['Numere întregi','Целые числа','Integers'],tp:[TP.zop,TP.zpow,TP.mod,
+  {id:'ecZ',nw:1,n:['Rezolvarea ecuațiilor în mulțimea Z','Решение уравнений в множестве Z','Solving equations in Z'],t:['Ecuația se rezolvă ca în N, dar soluția trebuie să aparțină lui Z. O ecuație fără soluție în N poate avea soluție în Z: 4x + 12 = 0 ⇒ x = −3.','Уравнение решается так же, как в N, но решение должно принадлежать Z. Уравнение без решений в N может иметь решение в Z: 4x + 12 = 0 ⇒ x = −3.','Solve as in N, but the solution must belong to Z. An equation with no solution in N may have one in Z: 4x + 12 = 0 ⇒ x = −3.'],
+   g:(r,L)=>{const so=T('Rezolvă în mulțimea Z ecuația:','Решите в множестве Z уравнение:','Solve in Z:');
+    if(L===0){const t=r.int(0,2),k=r.nz(-12,12);let d;do d=r.nz(-9,9);while(Math.abs(d)<2);const a=r.nz(-60,60),x=r.nz(-60,60);
+     const e=[[`${poly([1,-a])} = ${N(x-a)}`,x],[`x : ${P(d)} = ${N(k)}`,d*k],[`${N(d)} · x = ${N(d*k)}`,k]][t];return{q:`${so} ${nw(e[0])}`,a:`S = {${N(e[1])}}`}}
+    if(L===1){const x=r.nz(-12,12),b=r.nz(-20,20);let a;do a=r.nz(-9,9);while(Math.abs(a)<2);if(r.f()<.5)return{q:`${so} ${nw(`${poly([a,b])} = ${N(a*x+b)}`)}`,a:`S = {${N(x)}}`};const k=r.nz(-9,9);return{q:`${so} ${nw(`(x ${sgn(-b)}) : ${P(a)} = ${N(k)}`)}`,a:`S = {${N(a*k+b)}}`}}
+    if(r.f()<.5){const s=r.nz(-6,6),a=r.nz(-5,5),b=r.nz(-15,15),eq=nw(`${poly([a,b])} = ${N(a*s+b)}`);const o=new Set([s]);while(o.size<5)o.add(r.int(-10,10));const A=r.sh([...o]).map(N).join('; ');
+     return{q:T(`Verifică care dintre elementele mulțimii A = {${A}} este soluție a ecuației ${eq}.`,`Проверьте, какой из элементов множества A = {${A}} является решением уравнения ${eq}.`,`Check which element of A = {${A}} is a solution of ${eq}.`),a:`S = {${N(s)}}`}}
+    const a=r.int(2,9),s=-r.int(1,12),b=r.int(1,40),eq=nw(`${a}x + ${b} = ${N(a*s+b)}`);return{q:T(`Rezolvă ecuația ${eq} mai întâi în mulțimea N, apoi în mulțimea Z.`,`Решите уравнение ${eq} сначала в множестве N, затем в множестве Z.`,`Solve ${eq} first in N, then in Z.`),a:`N: S = ∅; Z: S = {${N(s)}}`}}},
+  {id:'multZ',nw:1,n:['Determinarea mulțimilor','Задание множеств перечислением','Listing the elements of a set'],t:['Scriem toate elementele care îndeplinesc condiția. {x | x ∈ Z, −4 ≤ x < 1} = {−4; −3; −2; −1; 0}. x | n înseamnă „x este divizor al lui n”: în N divizorii lui 50 sunt 1, 2, 5, 10, 25, 50; în Z se adaugă și opușii lor.','Выписываем все элементы, удовлетворяющие условию. {x | x ∈ Z, −4 ≤ x < 1} = {−4; −3; −2; −1; 0}. x | n означает «x — делитель n»: в N делители 50 — это 1, 2, 5, 10, 25, 50; в Z к ним добавляются противоположные числа.','Write every element that satisfies the condition. {x | x ∈ Z, −4 ≤ x < 1} = {−4; −3; −2; −1; 0}. x | n means “x divides n”: in N the divisors of 50 are 1, 2, 5, 10, 25, 50; in Z their opposites are added too.'],
+   g:(r,L)=>{const dl=T('Determină mulțimea','Задайте перечислением элементов множество','List the elements of');
+    const iv=()=>{const a=r.int(-8,2),b=a+r.int(3,7),e=[];if(r.f()<.5){for(let i=a;i<b;i++)e.push(i);return{s:`${N(a)} ≤ x &lt; ${N(b)}`,e}}for(let i=a+1;i<=b;i++)e.push(i);return{s:`${N(a)} &lt; x ≤ ${N(b)}`,e}};
+    const dv=(Z,ns)=>{const n=r.pick(ns),ds=divs(n);return{s:`x | ${n}`,e:Z?[...ds.map(x=>-x).reverse(),...ds]:ds}};
+    if(L===0){const A=iv();return{q:`${dl}: A = {x | x ∈ Z, ${A.s}}`,a:`A = ${setL(A.e)}`}}
+    if(L===1){const Z=r.f()<.5,B=dv(Z,Z?[6,8,10,12,15,18,20]:[12,18,20,24,28,30,36,40,45,50]);return{q:`${dl}: B = {x | x ∈ ${Z?'Z':'N'}, ${B.s}}`,a:`B = ${setL(B.e)}`}}
+    const A=iv(),B=dv(true,[4,6,8,9,10,12]),I=A.e.filter(x=>B.e.includes(x)),sA=`A = {x | x ∈ Z, ${A.s}}`,sB=`B = {x | x ∈ Z, ${B.s}}`;
+    return{q:T(`Determină mulțimile ${sA} și ${sB}, apoi află A ∩ B.`,`Задайте перечислением элементов множества ${sA} и ${sB}, затем найдите A ∩ B.`,`List the elements of ${sA} and ${sB}, then find A ∩ B.`),a:`A = ${setL(A.e)}; B = ${setL(B.e)}; A ∩ B = ${setL(I)}`}}},
+  {id:'pecZ',nw:1,n:['Probleme rezolvate cu ajutorul ecuațiilor','Задачи, решаемые с помощью уравнений','Word problems solved with equations'],t:['Notăm cu x cea mai mică mărime și le exprimăm pe celelalte prin x: „de k ori mai mult” → kx, „cu d mai mult” → kx + d. Adunăm expresiile, formăm ecuația, o rezolvăm și aflăm fiecare mărime. Ex.: x + 2x + (2x + 7) = 132 ⇒ 5x = 125 ⇒ x = 25.','Обозначаем через x наименьшую величину и выражаем остальные через x: «в k раз больше» → kx, «на d больше» → kx + d. Складываем выражения, составляем уравнение, решаем его и находим каждую величину. Пример: x + 2x + (2x + 7) = 132 ⇒ 5x = 125 ⇒ x = 25.','Let x be the smallest quantity and express the others through x: “k times as many” → kx, “d more” → kx + d. Add the expressions, form the equation, solve it and find each quantity. E.g. x + 2x + (2x + 7) = 132 ⇒ 5x = 125 ⇒ x = 25.'],
+   g:(r,L)=>{if(L===0){const k=r.int(2,5),x=r.int(5,40),S=(k+1)*x;
+     if(r.f()<.5)return{q:T(`Într-o livadă sunt ${S} ${DE(S)}meri și peri. Perii sunt de ${k} ori mai mulți decât merii. Câți meri și câți peri sunt în livadă?`,`В саду ${S} ${RW(S,'яблоня и груша','яблони и груши','яблонь и груш')}. Груш в ${k} ${k<5?'раза':'раз'} больше, чем яблонь. Сколько яблонь и сколько груш в саду?`,`An orchard has ${S} apple and pear trees. There are ${k} times as many pear trees as apple trees. How many of each are there?`)+BYEQ(),a:`x + ${k}x = ${S}; ${T('meri','яблонь','apple trees')}: ${x}, ${T('peri','груш','pear trees')}: ${k*x}`};
+     const d=r.int(3,25),S2=2*x+d;return{q:T(`Doi frați au împreună ${S2} ${DE(S2)}lei. Fratele mai mare are cu ${d} lei mai mult decât cel mic. Câți lei are fiecare?`,`У двух братьев вместе ${S2} ${RW(S2,'лей','лея','леев')}. У старшего на ${d} ${RW(d,'лей','лея','леев')} больше, чем у младшего. Сколько денег у каждого?`,`Two brothers have ${S2} lei together. The older one has ${d} lei more than the younger. How much does each have?`)+BYEQ(),a:`x + (x + ${d}) = ${S2}; ${x} ${u('lei',x)} ${AND()} ${x+d} ${u('lei',x+d)}`}}
+    if(L===1){const k=r.int(2,4),x=r.int(8,40),d=r.int(2,15),up=r.f()<.5,c=r.int(0,2),v=[x,k*x,up?k*x+d:k*x-d],S=v[0]+v[1]+v[2];
+     const mf=up?T('mai multe','больше','more'):T('mai puține','меньше','fewer'),mm=up?T('mai mulți','больше','more'):T('mai puțini','меньше','fewer');let q,nm;
+     if(c===0){q=T(`La o librărie s-au vândut ${S} ${DE(S)}cărți în limbile română, franceză și engleză. Cărțile în franceză sunt de ${k} ori mai multe decât cele în română, iar cele în engleză sunt cu ${d} ${mf} decât cele în franceză. Câte cărți de fiecare fel s-au vândut?`,`В книжном магазине продали ${S} ${RW(S,'книга','книги','книг')} на румынском, французском и английском языках. Книг на французском в ${k} раза больше, чем на румынском, а на английском — на ${d} ${mf}, чем на французском. Сколько книг каждого вида продали?`,`A bookshop sold ${S} books in Romanian, French and English. There were ${k} times as many French books as Romanian ones, and ${d} ${mf} English books than French ones. How many of each were sold?`);nm=[T('română','румынском','Romanian'),T('franceză','французском','French'),T('engleză','английском','English')]}
+     else if(c===1){q=T(`Elevii claselor a V-a, a VI-a și a VII-a au plantat în total ${S} ${DE(S)}copaci. Clasa a VI-a a plantat de ${k} ori mai mulți copaci decât clasa a V-a, iar clasa a VII-a — cu ${d} ${mm} decât clasa a VI-a. Câți copaci a plantat fiecare clasă?`,`Ученики 5, 6 и 7 классов посадили всего ${S} ${RW(S,'дерево','дерева','деревьев')}. 6 класс посадил в ${k} раза больше деревьев, чем 5 класс, а 7 класс — на ${d} ${mm}, чем 6 класс. Сколько деревьев посадил каждый класс?`,`Grades 5, 6 and 7 planted ${S} trees in total. Grade 6 planted ${k} times as many as grade 5, and grade 7 planted ${d} ${mm} than grade 6. How many trees did each grade plant?`);nm=[T('a V-a','5 кл.','grade 5'),T('a VI-a','6 кл.','grade 6'),T('a VII-a','7 кл.','grade 7')]}
+     else{q=T(`Pe trei rafturi sunt ${S} ${DE(S)}cărți. Pe al doilea raft sunt de ${k} ori mai multe cărți decât pe primul, iar pe al treilea — cu ${d} ${mf} decât pe al doilea. Câte cărți sunt pe fiecare raft?`,`На трёх полках ${S} ${RW(S,'книга','книги','книг')}. На второй полке в ${k} раза больше книг, чем на первой, а на третьей — на ${d} ${mf}, чем на второй. Сколько книг на каждой полке?`,`Three shelves hold ${S} books. The second shelf has ${k} times as many books as the first, and the third has ${d} ${mf} than the second. How many books are on each shelf?`);nm=['I','II','III']}
+     return{q:q+BYEQ(),a:`x + ${k}x + (${k}x ${up?'+':M} ${d}) = ${S}; ${2*k+1}x = ${up?S-d:S+d}; x = ${x}; ${nm.map((n,i)=>`${n}: ${v[i]}`).join(', ')}`}}
+    const k=r.int(2,4),d=r.int(1,12),x=r.f()<.7?-r.int(1,15):r.int(1,15),S=(2*k+1)*x-d;
+    return{q:T(`Suma a trei numere întregi este ${N(S)}. Al doilea număr este de ${k} ori mai mare decât primul, iar al treilea este cu ${d} mai mic decât al doilea. Află numerele.`,`Сумма трёх целых чисел равна ${N(S)}. Второе число в ${k} раза больше первого, а третье на ${d} меньше второго. Найдите эти числа.`,`Three integers add up to ${N(S)}. The second is ${k} times the first, and the third is ${d} less than the second. Find the numbers.`)+BYEQ(),a:`x + ${k}x + (${k}x ${M} ${d}) = ${N(S)}; ${2*k+1}x = ${N(S+d)}; x = ${N(x)}; ${N(x)}, ${N(k*x)}, ${N(k*x-d)}`}}}]},
+ {id:'6.3',n:['Numere raționale','Рациональные числа','Rational numbers'],tp:[TP.simpl,TP.fadd,TP.fmul,
+  {id:'ecQ',nw:1,n:['Ecuații în mulțimea numerelor raționale','Уравнения в множестве рациональных чисел','Equations with rational numbers'],t:['Aplicăm aceleași reguli: x + a = b ⇒ x = b − a; a · x = b ⇒ x = b : a. Lucrăm cu fracții ordinare sau zecimale și simplificăm rezultatul.','Применяем те же правила: x + a = b ⇒ x = b − a; a · x = b ⇒ x = b : a. Работаем с обыкновенными или десятичными дробями и сокращаем результат.','Same rules: x + a = b ⇒ x = b − a; a · x = b ⇒ x = b : a. Work with fractions or decimals and simplify the result.'],
+   g:(r,L)=>{if(L===0){let p,s;do{p=Q(r.int(1,8),r.int(2,9));s=Q(r.int(1,12),r.int(2,9))}while(p.d===1||s.d===1||(p.n===s.n&&p.d===s.d));return{q:`${SO()} ${nw(`x + ${qh(p)} = ${qh(s)}`)}`,a:`x = ${qh(qs(s,p))}`}}
+    if(L===1){if(r.f()<.5){const x=r.int(2,25),a=r.int(2,19);return{q:`${SO()} ${nw(`${N(a/10)} · x = ${N(a*x/10)}`)}`,a:`x = ${x}`}}const xi=r.int(100,2000),di=r.int(10,500);return{q:`${SO()} ${nw(`x ${M} ${N(di/100)} = ${N((xi-di)/100)}`)}`,a:`x = ${N(xi/100)}`}}
+    let a,b;do{a=r.int(2,9);b=r.int(2,9)}while(gcd(a,b)>1||a===b);const x=Q(r.nz(-12,12),r.int(1,5)),c=r.nz(-5,5),rhs=qa(qm(Q(a,b),x),Q(c));return{q:`${SO()} ${fr(a,b)}x ${sgn(c)} = ${qh(rhs)}`,a:`x = ${qh(x)}`}}},
+  TP.fprob,
+  {id:'mult',nw:1,n:['Mulțimi. Operații cu mulțimi','Множества. Операции над множествами','Sets. Set operations'],t:['A ∪ B — elementele care aparțin cel puțin uneia dintre mulțimi; A ∩ B — elementele comune; A \\ B — elementele lui A care nu aparțin lui B.','A ∪ B — элементы, принадлежащие хотя бы одному из множеств; A ∩ B — общие элементы; A \\ B — элементы A, не принадлежащие B.','A ∪ B — elements in at least one set; A ∩ B — common elements; A \\ B — elements of A not in B.'],
+   g:(r,L)=>{if(L<2){const A=r.sh([...Array(14).keys()].map(x=>x+1)).slice(0,r.int(4,5)).sort((a,b)=>a-b),B=[...new Set([r.pick(A),r.pick(A),...r.sh([...Array(14).keys()].map(x=>x+1)).slice(0,3)])].sort((a,b)=>a-b);
+     const lead=T(`Fie A = ${setL(A)} și B = ${setL(B)}.`,`Даны множества A = ${setL(A)} и B = ${setL(B)}.`,`Let A = ${setL(A)} and B = ${setL(B)}.`);
+     if(L===0)return{q:`${lead} ${FIND()} A ∪ B ${AND()} A ∩ B.`,a:`A ∪ B = ${setL([...new Set([...A,...B])].sort((a,b)=>a-b))}; A ∩ B = ${setL(A.filter(x=>B.includes(x)))}`};
+     return{q:`${lead} ${FIND()} A \\ B ${AND()} B \\ A.`,a:`A \\ B = ${setL(A.filter(x=>!B.includes(x)))}; B \\ A = ${setL(B.filter(x=>!A.includes(x)))}`}}
+    const n=r.pick([12,18,20,24,30,36]),k=r.int(2,5),m=r.int(16,32),A=divs(n),B=[];for(let i=k;i<m;i+=k)B.push(i);
+    return{q:T(`Fie A = {x ∈ N | x este divizor al lui ${n}} și B = {x ∈ N* | x este multiplu al lui ${k}, x < ${m}}. Scrie mulțimile prin enumerarea elementelor și află A ∩ B.`,`Даны A = {x ∈ N | x — делитель числа ${n}} и B = {x ∈ N* | x кратно ${k}, x < ${m}}. Запишите множества перечислением элементов и найдите A ∩ B.`,`Let A = {x ∈ N | x divides ${n}} and B = {x ∈ N* | x is a multiple of ${k}, x < ${m}}. List the elements and find A ∩ B.`),a:`A = ${setL(A)}; B = ${setL(B)}; A ∩ B = ${setL(A.filter(x=>B.includes(x)))}`}}}]},
+ {id:'6.4',n:['Rapoarte și proporții','Отношения и пропорции','Ratios and proportions'],tp:[
+  {id:'rap',n:['Rapoarte. Scara. Împărțirea în părți proporționale','Отношения. Масштаб. Деление на пропорциональные части','Ratios. Scale. Proportional parts'],t:['Raportul numerelor a și b (b ≠ 0) este a : b. Scara 1 : k arată că 1 cm pe hartă reprezintă k cm în realitate. Pentru a împărți N în părți proporționale cu a, b, c: o parte = N : (a + b + c).','Отношение чисел a и b (b ≠ 0) — это a : b. Масштаб 1 : k означает, что 1 см на карте соответствует k см на местности. Чтобы разделить N в отношении a : b : c, одна часть = N : (a + b + c).','The ratio of a to b (b ≠ 0) is a : b. Scale 1 : k means 1 cm on the map is k cm in reality. To split N in the ratio a : b : c, one part = N : (a + b + c).'],
+   g:(r,L)=>{if(L===0){const g=r.int(2,12);let x,y;do{x=r.int(1,9);y=r.int(1,9)}while(x===y||gcd(x,y)>1);return{q:T(`Află raportul numerelor ${g*x} și ${g*y} și simplifică-l.`,`Найдите отношение чисел ${g*x} и ${g*y} и сократите его.`,`Find the ratio of ${g*x} to ${g*y} in simplest form.`),a:`${g*x} : ${g*y} = ${x} : ${y}`}}
+    if(L===1){const k=r.pick([50000,100000,200000,500000,1000000]),d=r.int(2,15);return{q:T(`Pe o hartă la scara 1 : ${N(k)} distanța dintre două orașe este de ${d} cm. Care este distanța reală în kilometri?`,`На карте масштаба 1 : ${N(k)} расстояние между двумя городами ${d} см. Каково реальное расстояние в километрах?`,`On a map with scale 1 : ${N(k)} two towns are ${d} cm apart. What is the real distance in km?`),a:`${N(d*k/100000)} ${u('km')}`}}
+    const a=r.int(1,7),b=r.int(1,7),c=r.int(1,7),m=r.int(2,30),S=(a+b+c)*m;return{q:T(`Împarte numărul ${S} în părți direct proporționale cu numerele ${a}, ${b} și ${c}.`,`Разделите число ${S} на части, прямо пропорциональные числам ${a}, ${b} и ${c}.`,`Split ${S} into parts in the ratio ${a} : ${b} : ${c}.`),a:`${a*m}; ${b*m}; ${c*m}`}}},
+  TP.prop,TP.mar,TP.proc,TP.prob]},
+ {id:'6.5',n:['Elemente de geometrie','Элементы геометрии','Geometry'],tp:[TP.ungh,
+  {id:'polig',n:['Poligoane. Perimetrul și aria','Многоугольники. Периметр и площадь','Polygons. Perimeter and area'],t:['Perimetrul poligonului = suma lungimilor laturilor. Dreptunghi: A = a · b; pătrat: A = a². Un poligon cu n laturi are n(n − 3) : 2 diagonale.','Периметр многоугольника — сумма длин сторон. Прямоугольник: S = a · b; квадрат: S = a². У n-угольника n(n − 3) : 2 диагоналей.','Perimeter = sum of the side lengths. Rectangle: A = a · b; square: A = a². An n-gon has n(n − 3) : 2 diagonals.'],
+   g:(r,L)=>{if(L===0){const a=r.int(4,25),b=r.int(2,a-1);return{q:T(`Un dreptunghi are laturile de ${a} cm și ${b} cm. Află perimetrul și aria lui.`,`Стороны прямоугольника ${a} см и ${b} см. Найдите его периметр и площадь.`,`A rectangle has sides ${a} cm and ${b} cm. Find its perimeter and area.`),a:`P = ${2*(a+b)} ${u('cm')}; ${a*b} ${u('cm')}²`}}
+    if(L===1){const a=r.int(2,25);return{q:T(`Perimetrul unui pătrat este ${4*a} cm. Află aria pătratului.`,`Периметр квадрата ${4*a} см. Найдите его площадь.`,`A square has perimeter ${4*a} cm. Find its area.`),a:`a = ${a} ${u('cm')}; ${a*a} ${u('cm')}²`}}
+    const n=r.int(5,12),a=r.int(2,15);return{q:T(`Un poligon regulat are ${n} laturi, fiecare de ${a} cm. Află perimetrul și numărul diagonalelor.`,`Правильный многоугольник имеет ${n} сторон по ${a} см. Найдите периметр и число диагоналей.`,`A regular polygon has ${n} sides of ${a} cm. Find its perimeter and number of diagonals.`),a:`P = ${n*a} ${u('cm')}; ${n*(n-3)/2} ${T('diagonale','диагоналей','diagonals')}`}}},
+  {id:'cerc6',n:['Cercul. Discul','Окружность. Круг','Circle and disc'],t:['L = 2πR, A = πR² (R — raza, d = 2R). Răspunsul se lasă în funcție de π.','C = 2πR, S = πR² (R — радиус, d = 2R). Ответ оставляем через π.','C = 2πR, A = πR² (R — radius, d = 2R). Leave the answer in terms of π.'],
+   g:(r,L)=>{const R=r.int(2,20);if(L===0)return{q:T(`Află lungimea cercului cu raza de ${R} cm.`,`Найдите длину окружности радиусом ${R} см.`,`Find the circumference of a circle with radius ${R} cm.`),a:`${2*R}π ${u('cm')}`};
+    if(L===1)return{q:T(`Află aria discului cu diametrul de ${2*R} cm.`,`Найдите площадь круга диаметром ${2*R} см.`,`Find the area of a disc with diameter ${2*R} cm.`),a:`${R*R}π ${u('cm')}²`};
+    return{q:T(`Lungimea unui cerc este ${2*R}π cm. Află raza și aria discului.`,`Длина окружности ${2*R}π см. Найдите радиус и площадь круга.`,`A circle has circumference ${2*R}π cm. Find its radius and the area of the disc.`),a:`R = ${R} ${u('cm')}; ${R*R}π ${u('cm')}²`}}},
+  {id:'corp6',n:['Corpuri geometrice','Геометрические тела','Solids'],t:['Cub: V = a³, aria totală 6a². Paralelipiped dreptunghic: V = a · b · c, aria totală 2(ab + bc + ac).','Куб: V = a³, площадь поверхности 6a². Прямоугольный параллелепипед: V = a · b · c, площадь поверхности 2(ab + bc + ac).','Cube: V = a³, surface area 6a². Box: V = a · b · c, surface area 2(ab + bc + ac).'],
+   g:(r,L)=>{if(L===0){const a=r.int(2,12);return{q:T(`Află volumul și aria totală a cubului cu muchia de ${a} cm.`,`Найдите объём и площадь поверхности куба с ребром ${a} см.`,`Find the volume and surface area of a cube with edge ${a} cm.`),a:`V = ${a**3} ${u('cm')}³; ${6*a*a} ${u('cm')}²`}}
+    const a=r.int(3,15),b=r.int(2,12),c=r.int(2,10);if(L===1)return{q:T(`Un paralelipiped dreptunghic are dimensiunile ${a} cm, ${b} cm și ${c} cm. Află volumul și aria totală.`,`Прямоугольный параллелепипед имеет измерения ${a} см, ${b} см и ${c} см. Найдите объём и площадь поверхности.`,`A box measures ${a} cm, ${b} cm and ${c} cm. Find its volume and surface area.`),a:`V = ${a*b*c} ${u('cm')}³; ${2*(a*b+b*c+a*c)} ${u('cm')}²`};
+    return{q:T(`Un bazin în formă de paralelipiped are volumul ${a*b*c} m³, lungimea ${a} m și lățimea ${b} m. Află adâncimea bazinului.`,`Бассейн в форме параллелепипеда имеет объём ${a*b*c} м³, длину ${a} м и ширину ${b} м. Найдите глубину бассейна.`,`A box-shaped pool has volume ${a*b*c} m³, length ${a} m and width ${b} m. Find its depth.`),a:`h = ${c} ${u('m')}`}}}]}]},
+7:{u:[
+ {id:'7.1',n:['Numere raționale. Ecuații','Рациональные числа. Уравнения','Rational numbers. Equations'],tp:[
+  {id:'qop',n:['Operații cu numere raționale','Действия с рациональными числами','Operations with rational numbers'],t:['Aplicăm regulile semnelor ca la numere întregi și regulile operațiilor cu fracții.','Применяем правила знаков, как для целых чисел, и правила действий с дробями.','Apply the sign rules for integers and the rules for fractions.'],
+   g:(r,L)=>{const f=()=>{let q;do q=Q(r.nz(-9,9),r.int(2,9));while(q.d===1);return q};const x=f(),y=f(),z=f();
+    if(L===0)return{q:`${CA()} ${qh(x)} + ${qh(y,1)}`,a:qh(qa(x,y))};
+    if(L===1)return r.f()<.5?{q:`${CA()} ${qh(x)} · ${qh(y,1)}`,a:qh(qm(x,y))}:{q:`${CA()} ${qh(x)} : ${qh(y,1)}`,a:qh(qd(x,y))};
+    return{q:`${CA()} (${qh(x)} ${M} ${qh(y,1)}) · ${qh(z,1)}`,a:qh(qm(qs(x,y),z))}}},
+  {id:'ecq',n:['Ecuații de forma ax + b = c','Уравнения вида ax + b = c','Equations ax + b = c'],t:['Trecem termenii fără x în partea dreaptă (cu semn schimbat), apoi împărțim la coeficientul lui x.','Переносим члены без x в правую часть (с противоположным знаком), затем делим на коэффициент при x.','Move the terms without x to the right side (changing sign), then divide by the coefficient of x.'],
+   g:(r,L)=>{if(L===0){const a=r.nz(-9,9),x=r.nz(-10,10),b=r.nz(-20,20);return{q:`${SO()} ${nw(`${poly([a,b])} = ${N(a*x+b)}`)}`,a:`x = ${N(x)}`}}
+    if(L===1){const a=r.int(2,9)*(r.f()<.5?-1:1),x=r.nz(-10,10),b=r.nz(-9,9);return{q:`${SO()} ${nw(`${N(a)}(x ${sgn(-b)}) = ${N(a*(x-b))}`)}`,a:`x = ${N(x)}`}}
+    const a=r.int(2,6),b=r.nz(-5,5),c=r.nz(-9,9),d=r.int(2,6);return{q:`${SO()} ${fr('x',a)} ${sgn(b)} = ${qh(Q(c,d))}`,a:`x = ${qh(qm(Q(a),qs(Q(c,d),Q(b))))}`}}},
+  {id:'ec2',n:['Ecuații cu necunoscuta în ambii membri','Уравнения с неизвестным в обеих частях','Unknown on both sides'],t:['Grupăm termenii cu x într-un membru și numerele în celălalt: ax + b = cx + d ⇒ (a − c)x = d − b.','Собираем члены с x в одной части, числа — в другой: ax + b = cx + d ⇒ (a − c)x = d − b.','Collect x-terms on one side and numbers on the other: ax + b = cx + d ⇒ (a − c)x = d − b.'],
+   g:(r,L)=>{const x=r.nz(-10,10),a=r.nz(-9,9);let c;do c=r.nz(-9,9);while(c===a);const b=r.nz(-20,20),d=(a-c)*x+b;return{q:`${SO()} ${nw(`${poly([a,b])} = ${poly([c,d])}`)}`,a:`x = ${N(x)}`}}},
+  {id:'pec7',nw:1,n:['Probleme rezolvate cu ajutorul ecuațiilor','Задачи, решаемые с помощью уравнений','Word problems with equations'],t:['Notăm necunoscuta, exprimăm celelalte mărimi prin ea, formăm ecuația și o rezolvăm. Numere consecutive: x, x + 1, x + 2.','Обозначаем неизвестное, выражаем через него остальные величины, составляем и решаем уравнение. Последовательные числа: x, x + 1, x + 2.','Name the unknown, express the other quantities through it, form and solve the equation. Consecutive numbers: x, x + 1, x + 2.'],
+   g:(r,L)=>{if(L===0){const x=r.int(-20,60),S=3*x+3;return{q:T(`Suma a trei numere întregi consecutive este ${N(S)}. Află numerele.`,`Сумма трёх последовательных целых чисел равна ${N(S)}. Найдите эти числа.`,`The sum of three consecutive integers is ${N(S)}. Find them.`)+BYEQ(),a:`x + (x + 1) + (x + 2) = ${N(S)}; ${N(x)}; ${N(x+1)}; ${N(x+2)}`}}
+    if(L===1){const f=r.int(3,12),x=r.int(1,15),k=r.pick([2,3]),Tt=k*(f+x)-x;return{q:T(`Tatăl are ${Tt} ${DE(Tt)}ani, iar fiul ${f} ani. Peste câți ani tatăl va fi de ${k} ori mai în vârstă decât fiul?`,`Отцу ${Tt} ${RW(Tt,'год','года','лет')}, а сыну ${f} ${RW(f,'год','года','лет')}. Через сколько лет отец будет в ${k} раза старше сына?`,`A father is ${Tt} and his son is ${f}. In how many years will the father be ${k} times as old as the son?`)+BYEQ(),a:`${Tt} + x = ${k}(${f} + x); x = ${x}`}}
+    const b=r.int(3,5),a=r.int(1,b-1),d=r.int(3,5),c=r.int(1,d-1),x=b*d*r.int(2,10),rem=x*(b-a)/b*(d-c)/d;return{q:T(`Un elev a citit o carte în trei zile. În prima zi a citit ${fr(a,b)} din carte, în a doua zi ${fr(c,d)} din rest, iar în a treia zi ultimele ${rem} pagini. Câte pagini are cartea?`,`Ученик прочитал книгу за три дня. В первый день он прочитал ${fr(a,b)} книги, во второй — ${fr(c,d)} остатка, а в третий — последние ${rem} ${RW(rem,'страница','страницы','страниц')}. Сколько страниц в книге?`,`A student read a book in three days: ${fr(a,b)} of it on day one, ${fr(c,d)} of the rest on day two, and the last ${rem} pages on day three. How many pages does the book have?`),a:`x = ${x}`}}}]},
+ {id:'7.2',n:['Numere reale. Radicali','Действительные числа. Корни','Real numbers. Square roots'],tp:[
+  {id:'rad',n:['Rădăcina pătrată. Scoaterea factorului','Квадратный корень. Вынесение множителя','Square roots. Simplifying radicals'],t:['√(a²) = |a|. √(a²·b) = a√b pentru a ≥ 0. Termenii asemenea: m√b + n√b = (m + n)√b.','√(a²) = |a|. √(a²·b) = a√b при a ≥ 0. Подобные слагаемые: m√b + n√b = (m + n)√b.','√(a²) = |a|. √(a²·b) = a√b for a ≥ 0. Like terms: m√b + n√b = (m + n)√b.'],
+   g:(r,L)=>{if(L===0){const k=r.int(2,30);return{q:`${CA()} ${sq(k*k)}`,a:N(k)}}
+    const b=r.pick([2,3,5,6,7,10,11]);if(L===1){const a=r.int(2,9);return{q:`${T('Scoate factorul de sub radical:','Вынесите множитель из-под знака корня:','Simplify the radical:')} ${sq(a*a*b)}`,a:`${a}${sq(b)}`}}
+    const m=r.int(2,9),k=r.int(2,6),n=r.int(1,12),c=m+k-n;return{q:`${CA()} ${m}${sq(b)} + ${sq(k*k*b)} ${M} ${n}${sq(b)}`,a:c===0?'0':`${c===1?'':c===-1?M:N(c)}${sq(b)}`}}},
+  {id:'cmpr',n:['Compararea numerelor reale','Сравнение действительных чисел','Comparing real numbers'],t:['Pentru a compara a√b și c√d introducem factorii sub radical: a√b = √(a²b), apoi comparăm numerele de sub radical.','Чтобы сравнить a√b и c√d, вносим множители под корень: a√b = √(a²b), затем сравниваем подкоренные числа.','To compare a√b and c√d, move the factors under the root: a√b = √(a²b), then compare.'],
+   g:(r,L)=>{const c0=T('Compară:','Сравните:','Compare:');if(L===0){const k=r.int(2,12);let n;do n=r.int(3,150);while(n===k*k);return{q:`${c0} ${k} ${AND()} ${sq(n)}`,a:`${k} ${cmp(k*k,n)} ${sq(n)}`}}
+    let a,b,c,d;do{a=r.int(2,7);b=r.pick([2,3,5,6,7]);c=r.int(2,7);d=r.pick([2,3,5,6,7])}while(a*a*b===c*c*d||b===d);
+    if(L===1)return{q:`${c0} ${a}${sq(b)} ${AND()} ${c}${sq(d)}`,a:`${a}${sq(b)} ${cmp(a*a*b,c*c*d)} ${c}${sq(d)}`};
+    let e,f;do{e=r.int(2,7);f=r.pick([2,3,5,6,7])}while(e*e*f===a*a*b||e*e*f===c*c*d);const v=[[a,b],[c,d],[e,f]].sort((p,q)=>p[0]*p[0]*p[1]-q[0]*q[0]*q[1]);
+    return{q:`${T('Ordonează crescător:','Расположите в порядке возрастания:','Order from least to greatest:')} ${a}${sq(b)}, ${c}${sq(d)}, ${e}${sq(f)}`,a:v.map(([x,y])=>`${x}${sq(y)}`).join(' &lt; ')}}}]},
+ {id:'7.3',n:['Triunghiuri. Arii','Треугольники. Площади','Triangles. Areas'],tp:[
+  {id:'tri',n:['Suma unghiurilor triunghiului','Сумма углов треугольника','Angle sum of a triangle'],t:['Suma unghiurilor unui triunghi este 180°. În triunghiul isoscel unghiurile de la bază sunt congruente.','Сумма углов треугольника 180°. В равнобедренном треугольнике углы при основании равны.','The angles of a triangle add up to 180°. In an isosceles triangle the base angles are equal.'],
+   g:(r,L)=>{if(L===0){const a=r.int(20,100),b=r.int(15,160-a);return{q:T(`Două unghiuri ale unui triunghi au ${deg(a)} și ${deg(b)}. Află al treilea unghi.`,`Два угла треугольника равны ${deg(a)} и ${deg(b)}. Найдите третий угол.`,`Two angles of a triangle are ${deg(a)} and ${deg(b)}. Find the third.`),a:deg(180-a-b)}}
+    if(L===1){if(r.f()<.5){const v=2*r.int(10,80);return{q:T(`Unghiul opus bazei unui triunghi isoscel are ${deg(v)}. Află unghiurile de la bază.`,`Угол при вершине равнобедренного треугольника равен ${deg(v)}. Найдите углы при основании.`,`The apex angle of an isosceles triangle is ${deg(v)}. Find the base angles.`),a:`${deg((180-v)/2)}; ${deg((180-v)/2)}`}}const b=r.int(20,85);return{q:T(`Un unghi de la baza unui triunghi isoscel are ${deg(b)}. Află unghiul opus bazei.`,`Угол при основании равнобедренного треугольника равен ${deg(b)}. Найдите угол при вершине.`,`A base angle of an isosceles triangle is ${deg(b)}. Find the apex angle.`),a:deg(180-2*b)}}
+    let a,b,c;do{a=r.int(1,7);b=r.int(1,8);c=r.int(2,9)}while(180%(a+b+c)||a===b&&b===c);const k=180/(a+b+c);return{q:T(`Unghiurile unui triunghi sunt direct proporționale cu numerele ${a}, ${b} și ${c}. Află măsurile lor.`,`Углы треугольника пропорциональны числам ${a}, ${b} и ${c}. Найдите эти углы.`,`The angles of a triangle are in the ratio ${a} : ${b} : ${c}. Find them.`),a:`${deg(a*k)}, ${deg(b*k)}, ${deg(c*k)}`}}},
+  {id:'tper',n:['Perimetrul triunghiului','Периметр треугольника','Perimeter of a triangle'],t:['P = a + b + c. Triunghi echilateral: P = 3a. Triunghi isoscel cu baza b și laturile l: P = b + 2l.','P = a + b + c. Равносторонний: P = 3a. Равнобедренный с основанием b и боковыми сторонами l: P = b + 2l.','P = a + b + c. Equilateral: P = 3a. Isosceles with base b and legs l: P = b + 2l.'],
+   g:(r,L)=>{if(L===0){const a=r.int(3,40);return{q:T(`Află perimetrul triunghiului echilateral cu latura de ${a} cm.`,`Найдите периметр равностороннего треугольника со стороной ${a} см.`,`Find the perimeter of an equilateral triangle with side ${a} cm.`),a:`P = ${3*a} ${u('cm')}`}}
+    const l=r.int(5,30),b=r.int(2,2*l-1);if(L===1)return{q:T(`Un triunghi isoscel are baza de ${b} cm și laturile laterale de ${l} cm. Află perimetrul.`,`Основание равнобедренного треугольника ${b} см, боковые стороны по ${l} см. Найдите периметр.`,`An isosceles triangle has base ${b} cm and legs ${l} cm. Find its perimeter.`),a:`P = ${b+2*l} ${u('cm')}`};
+    return{q:T(`Perimetrul unui triunghi isoscel este ${b+2*l} cm, iar baza are ${b} cm. Află lungimea laturilor laterale.`,`Периметр равнобедренного треугольника ${b+2*l} см, основание ${b} см. Найдите боковые стороны.`,`An isosceles triangle has perimeter ${b+2*l} cm and base ${b} cm. Find the legs.`),a:`${l} ${u('cm')}`}}},
+  {id:'arii',n:['Aria triunghiului, paralelogramului, trapezului','Площадь треугольника, параллелограмма, трапеции','Areas of triangles, parallelograms, trapezoids'],t:['Triunghi: A = b · h : 2. Paralelogram: A = b · h. Trapez: A = (B + b) · h : 2.','Треугольник: S = b · h : 2. Параллелограмм: S = b · h. Трапеция: S = (B + b) · h : 2.','Triangle: A = b · h : 2. Parallelogram: A = b · h. Trapezoid: A = (B + b) · h : 2.'],
+   g:(r,L)=>{if(L===0){let b,h;do{b=r.int(3,20);h=r.int(2,16)}while(b*h%2);return{q:T(`Află aria triunghiului cu baza de ${b} cm și înălțimea de ${h} cm.`,`Найдите площадь треугольника с основанием ${b} см и высотой ${h} см.`,`Find the area of a triangle with base ${b} cm and height ${h} cm.`),a:`${b*h/2} ${u('cm')}²`}}
+    if(L===1){let B,b,h;do{B=r.int(8,25);b=r.int(3,B-2);h=r.int(2,14)}while((B+b)*h%2);return{q:T(`Un trapez are bazele de ${B} cm și ${b} cm, iar înălțimea de ${h} cm. Află aria.`,`Основания трапеции ${B} см и ${b} см, высота ${h} см. Найдите площадь.`,`A trapezoid has bases ${B} cm and ${b} cm and height ${h} cm. Find its area.`),a:`${(B+b)*h/2} ${u('cm')}²`}}
+    const b=r.int(3,20),h=r.int(2,20);return{q:T(`Aria unui paralelogram este ${b*h} cm², iar o latură are ${b} cm. Află înălțimea corespunzătoare acestei laturi.`,`Площадь параллелограмма ${b*h} см², одна сторона ${b} см. Найдите высоту, проведённую к этой стороне.`,`A parallelogram has area ${b*h} cm² and a side of ${b} cm. Find the height to that side.`),a:`h = ${h} ${u('cm')}`}}}]}]},
+8:{u:[
+ {id:'8.1',n:['Calcul algebric','Алгебраические выражения','Algebraic expressions'],tp:[
+  {id:'fsq',n:['Formulele de calcul prescurtat','Формулы сокращённого умножения','Special products'],t:['(a ± b)² = a² ± 2ab + b²; (a − b)(a + b) = a² − b².','(a ± b)² = a² ± 2ab + b²; (a − b)(a + b) = a² − b².','(a ± b)² = a² ± 2ab + b²; (a − b)(a + b) = a² − b².'],
+   g:(r,L)=>{const ex=T('Dezvoltă:','Раскройте скобки:','Expand:');if(L===0){const a=r.nz(-9,9);return{q:`${ex} ${bin(1,a)}<sup>2</sup>`,a:poly([1,2*a,a*a])}}
+    if(L===1){const b=r.int(2,5),a=r.nz(-9,9);return r.f()<.5?{q:`${ex} ${bin(b,a)}<sup>2</sup>`,a:poly([b*b,2*a*b,a*a])}:{q:`${CA()} ${bin(b,-Math.abs(a))}${bin(b,Math.abs(a))}`,a:poly([b*b,0,-a*a])}}
+    const a=r.nz(-7,7),b=r.int(1,7);return{q:`${T('Simplifică expresia:','Упростите выражение:','Simplify:')} ${bin(1,a)}<sup>2</sup> ${M} ${bin(1,-b)}${bin(1,b)}`,a:poly([2*a,a*a+b*b])}}},
+  {id:'desc',n:['Descompunerea în factori','Разложение на множители','Factoring'],t:['Metode: factor comun ab + ac = a(b + c); diferența pătratelor a² − b² = (a − b)(a + b); pătratul binomului.','Способы: вынесение общего множителя ab + ac = a(b + c); разность квадратов a² − b² = (a − b)(a + b); квадрат двучлена.','Methods: common factor ab + ac = a(b + c); difference of squares a² − b² = (a − b)(a + b); perfect square.'],
+   g:(r,L)=>{const fa=T('Descompune în factori:','Разложите на множители:','Factor:');if(L===0){const a=r.int(2,9),b=r.nz(-9,9);return{q:`${fa} ${poly([a,a*b])}`,a:`${a}${bin(1,b)}`}}
+    if(L===1){const a=r.int(1,12),b=r.int(1,4);return{q:`${fa} ${poly([b*b,0,-a*a])}`,a:`${bin(b,-a)}${bin(b,a)}`}}
+    if(r.f()<.5){const a=r.nz(-9,9);return{q:`${fa} ${poly([1,2*a,a*a])}`,a:`${bin(1,a)}<sup>2</sup>`}}
+    const k=r.int(2,5),a=r.int(1,6);return{q:`${fa} ${poly([k,0,-k*a*a])}`,a:`${k}${bin(1,-a)}${bin(1,a)}`}}},
+  {id:'val',n:['Valoarea numerică a unei expresii','Значение выражения','Evaluating expressions'],t:['Înlocuim variabila cu valoarea dată (numerele negative — în paranteze) și respectăm ordinea operațiilor.','Подставляем значение переменной (отрицательные числа — в скобках) и соблюдаем порядок действий.','Substitute the value (negative numbers in brackets) and follow the order of operations.'],
+   g:(r,L)=>{const k=r.nz(-4,4);let cs;if(L===0)cs=[r.nz(-9,9),r.nz(-20,20)];else if(L===1)cs=[r.nz(-4,4),r.nz(-9,9),r.nz(-9,9)];else cs=[r.nz(-3,3),r.nz(-5,5),0,r.nz(-9,9)];
+    const v=cs.reduce((s,c)=>s*k+c,0);return{q:T(`Află valoarea expresiei E(x) = ${poly(cs)} pentru x = ${N(k)}.`,`Найдите значение выражения E(x) = ${poly(cs)} при x = ${N(k)}.`,`Evaluate E(x) = ${poly(cs)} for x = ${N(k)}.`),a:`E(${N(k)}) = ${N(v)}`}}}]},
+ {id:'8.2',n:['Ecuații, inecuații, sisteme','Уравнения, неравенства, системы','Equations, inequalities, systems'],tp:[
+  {id:'ec1',n:['Ecuații de gradul I','Уравнения первой степени','Linear equations'],t:['Desfacem parantezele, reducem termenii asemenea, separăm termenii cu x de cei liberi și împărțim la coeficient.','Раскрываем скобки, приводим подобные, отделяем члены с x от свободных и делим на коэффициент.','Expand brackets, collect like terms, separate x-terms from numbers and divide by the coefficient.'],
+   g:(r,L)=>{const x=r.nz(-8,8);if(L===0){const a=r.nz(-9,9),b=r.nz(-20,20);return{q:`${SO()} ${nw(`${poly([a,b])} = ${N(a*x+b)}`)}`,a:`x = ${N(x)}`}}
+    let a=r.nz(-9,9),c;do c=r.nz(-9,9);while(c===a);const b=r.nz(-20,20);if(L===1)return{q:`${SO()} ${nw(`${poly([a,b])} = ${poly([c,(a-c)*x+b])}`)}`,a:`x = ${N(x)}`};
+    a=r.nz(-6,6);do c=r.nz(-6,6);while(c===a);const p=r.nz(-9,9),d=r.nz(-9,9),e=a*(x+p)-c*(x-d);const co=v=>Math.abs(v)===1?'':N(Math.abs(v));
+    return{q:`${SO()} ${a<0?M:''}${co(a)}(x ${sgn(p)}) ${c<0?'+':M} ${co(c)}(x ${sgn(-d)}) = ${N(e)}`,a:`x = ${N(x)}`}}},
+  {id:'ineq',n:['Inecuații de gradul I','Неравенства первой степени','Linear inequalities'],t:['Rezolvăm ca pe ecuații, dar la împărțirea (înmulțirea) cu un număr negativ semnul inegalității se schimbă. Soluția se scrie ca interval.','Решаем как уравнения, но при делении (умножении) на отрицательное число знак неравенства меняется. Ответ записываем промежутком.','Solve like equations, but dividing or multiplying by a negative number flips the inequality. Write the answer as an interval.'],
+   g:(r,L)=>{const so=T('Rezolvă inecuația:','Решите неравенство:','Solve the inequality:'),rel=r.pick(['&gt;','&lt;','≥','≤']),k=r.nz(-10,10),b=r.nz(-20,20);
+    if(L<2){const a=L===0?r.int(2,9):-r.int(2,9);return{q:`${so} ${nw(`${poly([a,b])} ${rel} ${N(a*k+b)}`)}`,a:ivH(a<0?FLIP[rel]:rel,k)}}
+    const a=r.nz(-9,9);let c;do c=r.nz(-9,9);while(c===a);const A=a-c;return{q:`${so} ${nw(`${poly([a,b])} ${rel} ${poly([c,b+A*k])}`)}`,a:ivH(A<0?FLIP[rel]:rel,k)}}},
+  {id:'sist',n:['Sisteme de două ecuații cu două necunoscute','Системы двух уравнений с двумя неизвестными','Systems of two linear equations'],t:['Metoda substituției: exprimăm o necunoscută și o înlocuim. Metoda reducerii: înmulțim ecuațiile astfel încât, adunându-le, să dispară o necunoscută.','Метод подстановки: выражаем одну неизвестную и подставляем. Метод сложения: умножаем уравнения так, чтобы при сложении одна неизвестная исчезла.','Substitution: express one unknown and substitute. Elimination: scale the equations so that adding them removes one unknown.'],
+   g:(r,L)=>{const so=T('Rezolvă sistemul:','Решите систему:','Solve the system:'),x=r.nz(-6,6),y=r.nz(-6,6);const e=(a,b)=>`${cf(a)} ${b<0?M:'+'} ${cf(Math.abs(b),'y')} = ${N(a*x+b*y)}`;
+    if(L===0)return{q:`${so} <span class="sys"><span>${e(1,1)}</span><span>${e(1,-1)}</span></span>`,a:`(${N(x)}; ${N(y)})`};
+    let a1,b1,a2,b2;const m=L===1?4:9;do{a1=r.nz(-m,m);b1=r.nz(-m,m);a2=r.nz(-m,m);b2=r.nz(-m,m)}while(a1*b2-a2*b1===0);
+    return{q:`${so} <span class="sys"><span>${e(a1,b1)}</span><span>${e(a2,b2)}</span></span>`,a:`(${N(x)}; ${N(y)})`}}},
+  {id:'psist',nw:1,n:['Probleme rezolvate cu ajutorul sistemelor','Задачи, решаемые с помощью систем','Word problems with systems'],t:['Notăm cele două mărimi necunoscute cu x și y, scriem din condiții două ecuații și rezolvăm sistemul prin substituție sau reducere.','Обозначаем две неизвестные величины через x и y, по условию составляем два уравнения и решаем систему подстановкой или сложением.','Let the two unknowns be x and y, write two equations from the conditions and solve the system by substitution or elimination.'],
+   g:(r,L)=>{const by=T(' Rezolvă problema cu ajutorul unui sistem de ecuații.',' Решите задачу с помощью системы уравнений.',' Solve using a system of equations.');
+    if(L===0){const g=r.int(3,30),i=r.int(2,20),h=g+i,p=2*g+4*i;return{q:T(`Într-o curte sunt găini și iepuri: în total ${h} capete și ${p} ${DE(p)}picioare. Câte găini și câți iepuri sunt?`,`Во дворе куры и кролики: всего ${h} ${RW(h,'голова','головы','голов')} и ${p} ${RW(p,'нога','ноги','ног')}. Сколько кур и сколько кроликов?`,`A yard has chickens and rabbits: ${h} heads and ${p} legs in total. How many of each?`)+by,a:`x + y = ${h}, 2x + 4y = ${p}; ${T('găini','кур','chickens')}: ${g}, ${T('iepuri','кроликов','rabbits')}: ${i}`}}
+    if(L===1){let a1,b1,a2,b2;do{a1=r.int(2,6);b1=r.int(2,6);a2=r.int(2,6);b2=r.int(2,6)}while(a1*b2-a2*b1===0);const x=r.int(3,15),y=r.int(2,10),A=a1*x+b1*y,B=a2*x+b2*y;
+     return{q:T(`${a1} caiete și ${b1} pixuri costă ${A} lei, iar ${a2} caiete și ${b2} pixuri costă ${B} lei. Cât costă un caiet și cât costă un pix?`,`${a1} ${RW(a1,'тетрадь','тетради','тетрадей')} и ${b1} ${RW(b1,'ручку','ручки','ручек')} стоят ${A} ${RW(A,'лей','лея','леев')}, а ${a2} ${RW(a2,'тетрадь','тетради','тетрадей')} и ${b2} ${RW(b2,'ручку','ручки','ручек')} — ${B} ${RW(B,'лей','лея','леев')}. Сколько стоит тетрадь и сколько ручка?`,`${a1} notebooks and ${b1} pens cost ${A} lei; ${a2} notebooks and ${b2} pens cost ${B} lei. Find the price of a notebook and of a pen.`)+by,a:`${a1}x + ${b1}y = ${A}, ${a2}x + ${b2}y = ${B}; x = ${x} ${u('lei',x)}, y = ${y} ${u('lei',y)}`}}
+    const a=5*r.int(6,14),c=5*r.int(2,a/5-1),na=r.int(10,80),nc=r.int(10,80),S=a*na+c*nc;return{q:T(`Un bilet la teatru costă ${a} lei pentru adulți și ${c} lei pentru copii. S-au vândut ${na+nc} ${DE(na+nc)}bilete pentru ${N(S)} lei. Câte bilete de fiecare fel s-au vândut?`,`Билет в театр стоит ${a} ${RW(a,'лей','лея','леев')} для взрослых и ${c} ${RW(c,'лей','лея','леев')} для детей. Продано ${na+nc} ${RW(na+nc,'билет','билета','билетов')} на ${N(S)} ${RW(N(S),'лей','лея','леев')}. Сколько билетов каждого вида продано?`,`A theatre ticket costs ${a} lei for adults and ${c} lei for children. ${na+nc} tickets were sold for ${N(S)} lei. How many of each were sold?`)+by,a:`x + y = ${na+nc}, ${a}x + ${c}y = ${N(S)}; ${T('adulți','взрослых','adults')}: ${na}, ${T('copii','детских','children')}: ${nc}`}}}]},
+ {id:'8.3',n:['Funcția de gradul I','Линейная функция','Linear functions'],tp:[
+  {id:'flin',n:['Funcția f(x) = ax + b','Функция f(x) = ax + b','The function f(x) = ax + b'],t:['Zeroul funcției: x = −b/a. Graficul intersectează Oy în (0; b) și Ox în (−b/a; 0). Dacă a > 0, funcția este crescătoare.','Нуль функции: x = −b/a. График пересекает Oy в точке (0; b), Ox — в точке (−b/a; 0). При a > 0 функция возрастает.','Zero of the function: x = −b/a. The graph meets Oy at (0; b) and Ox at (−b/a; 0). If a > 0, the function is increasing.'],
+   g:(r,L)=>{if(L===0){const a=r.nz(-6,6),b=r.nz(-10,10),k=r.nz(-6,6);return{q:T(`Fie f(x) = ${poly([a,b])}. Calculează f(${N(k)}).`,`Дана функция f(x) = ${poly([a,b])}. Вычислите f(${N(k)}).`,`Let f(x) = ${poly([a,b])}. Find f(${N(k)}).`),a:`f(${N(k)}) = ${N(a*k+b)}`}}
+    if(L===1){const a=r.nz(-6,6),x0=r.nz(-8,8),b=-a*x0;return{q:T(`Află punctele de intersecție ale graficului funcției f(x) = ${poly([a,b])} cu axele de coordonate.`,`Найдите точки пересечения графика функции f(x) = ${poly([a,b])} с осями координат.`,`Find where the graph of f(x) = ${poly([a,b])} meets the coordinate axes.`),a:`Ox: (${N(x0)}; 0); Oy: (0; ${N(b)})`}}
+    let p,q;do{p=r.nz(-9,9);q=r.nz(-9,9)}while(p===q);const a=q-p,b=p-a;return{q:T(`Determină funcția f(x) = ax + b, știind că f(1) = ${N(p)} și f(2) = ${N(q)}.`,`Найдите функцию f(x) = ax + b, если f(1) = ${N(p)} и f(2) = ${N(q)}.`,`Find f(x) = ax + b given f(1) = ${N(p)} and f(2) = ${N(q)}.`),a:`f(x) = ${poly([a,b])}`}}},
+  {id:'fap',n:['Puncte pe grafic. Intersecția a două drepte','Точки на графике. Пересечение прямых','Points on a graph. Intersecting lines'],t:['Punctul A(m; n) aparține graficului lui f dacă f(m) = n. Intersecția graficelor lui f și g: rezolvăm f(x) = g(x).','Точка A(m; n) принадлежит графику f, если f(m) = n. Пересечение графиков f и g: решаем f(x) = g(x).','A(m; n) lies on the graph of f if f(m) = n. To intersect the graphs of f and g, solve f(x) = g(x).'],
+   g:(r,L)=>{const a=r.nz(-5,5),b=r.nz(-10,10),m=r.nz(-5,5);
+    if(L===0){const ok=r.f()<.5,n=ok?a*m+b:a*m+b+r.nz(-3,3);return{q:T(`Aparține punctul A(${N(m)}; ${N(n)}) graficului funcției f(x) = ${poly([a,b])}?`,`Принадлежит ли точка A(${N(m)}; ${N(n)}) графику функции f(x) = ${poly([a,b])}?`,`Does A(${N(m)}; ${N(n)}) lie on the graph of f(x) = ${poly([a,b])}?`),a:`f(${N(m)}) = ${N(a*m+b)} ⇒ ${ok?T('Da','Да','Yes'):T('Nu','Нет','No')}`}}
+    if(L===1){const n=r.nz(-15,15);return{q:T(`Află b, dacă punctul A(${N(m)}; ${N(n)}) aparține graficului funcției f(x) = ${cf(a)} + b.`,`Найдите b, если точка A(${N(m)}; ${N(n)}) принадлежит графику функции f(x) = ${cf(a)} + b.`,`Find b if A(${N(m)}; ${N(n)}) lies on the graph of f(x) = ${cf(a)} + b.`),a:`b = ${N(n-a*m)}`}}
+    const x0=r.nz(-5,5),y0=r.nz(-9,9);let c;do c=r.nz(-5,5);while(c===a);return{q:T(`Află coordonatele punctului de intersecție a graficelor funcțiilor f(x) = ${poly([a,y0-a*x0])} și g(x) = ${poly([c,y0-c*x0])}.`,`Найдите координаты точки пересечения графиков функций f(x) = ${poly([a,y0-a*x0])} и g(x) = ${poly([c,y0-c*x0])}.`,`Find the intersection point of f(x) = ${poly([a,y0-a*x0])} and g(x) = ${poly([c,y0-c*x0])}.`),a:`(${N(x0)}; ${N(y0)})`}}}]},
+ {id:'8.4',n:['Teorema lui Pitagora. Arii','Теорема Пифагора. Площади','Pythagoras. Areas'],tp:[
+  {id:'pit',n:['Teorema lui Pitagora','Теорема Пифагора','Pythagorean theorem'],t:['În triunghiul dreptunghic: c² = a² + b² (c — ipotenuza). Cateta: a = √(c² − b²).','В прямоугольном треугольнике: c² = a² + b² (c — гипотенуза). Катет: a = √(c² − b²).','In a right triangle: c² = a² + b² (c — hypotenuse). A leg: a = √(c² − b²).'],
+   g:(r,L)=>{const[a,b,c]=trip(r);if(L===0)return{q:T(`Catetele unui triunghi dreptunghic au ${a} cm și ${b} cm. Află ipotenuza.`,`Катеты прямоугольного треугольника ${a} см и ${b} см. Найдите гипотенузу.`,`A right triangle has legs ${a} cm and ${b} cm. Find the hypotenuse.`),a:`${c} ${u('cm')}`};
+    if(L===1)return{q:T(`Ipotenuza unui triunghi dreptunghic are ${c} cm, iar o catetă ${a} cm. Află cealaltă catetă.`,`Гипотенуза прямоугольного треугольника ${c} см, один катет ${a} см. Найдите другой катет.`,`A right triangle has hypotenuse ${c} cm and a leg of ${a} cm. Find the other leg.`),a:`${b} ${u('cm')}`};
+    return{q:T(`Un triunghi isoscel are baza de ${2*a} cm și laturile laterale de ${c} cm. Află înălțimea dusă pe bază și aria triunghiului.`,`Основание равнобедренного треугольника ${2*a} см, боковые стороны по ${c} см. Найдите высоту, проведённую к основанию, и площадь.`,`An isosceles triangle has base ${2*a} cm and legs ${c} cm. Find the height to the base and the area.`),a:`h = ${b} ${u('cm')}; ${a*b} ${u('cm')}²`}}},
+  {id:'arie8',n:['Arii ale patrulaterelor și triunghiului dreptunghic','Площади четырёхугольников и прямоугольного треугольника','Areas of quadrilaterals and right triangles'],t:['Romb: A = d₁ · d₂ : 2. Trapez: A = (B + b) · h : 2. În triunghiul dreptunghic, înălțimea pe ipotenuză h = a · b : c.','Ромб: S = d₁ · d₂ : 2. Трапеция: S = (B + b) · h : 2. В прямоугольном треугольнике высота к гипотенузе h = a · b : c.','Rhombus: A = d₁ · d₂ : 2. Trapezoid: A = (B + b) · h : 2. In a right triangle the height to the hypotenuse is h = a · b : c.'],
+   g:(r,L)=>{if(L===0){let d1,d2;do{d1=r.int(4,24);d2=r.int(4,24)}while(d1*d2%2);return{q:T(`Diagonalele unui romb au ${d1} cm și ${d2} cm. Află aria rombului.`,`Диагонали ромба ${d1} см и ${d2} см. Найдите площадь ромба.`,`A rhombus has diagonals ${d1} cm and ${d2} cm. Find its area.`),a:`${d1*d2/2} ${u('cm')}²`}}
+    const[a,b,c]=trip(r);if(L===1)return{q:T(`Diagonalele unui romb au ${2*a} cm și ${2*b} cm. Află latura rombului și aria lui.`,`Диагонали ромба ${2*a} см и ${2*b} см. Найдите сторону и площадь ромба.`,`A rhombus has diagonals ${2*a} cm and ${2*b} cm. Find its side and area.`),a:`l = ${c} ${u('cm')}; ${2*a*b} ${u('cm')}²`};
+    return{q:T(`Catetele unui triunghi dreptunghic au ${a} cm și ${b} cm. Află ipotenuza și înălțimea dusă pe ipotenuză.`,`Катеты прямоугольного треугольника ${a} см и ${b} см. Найдите гипотенузу и высоту, проведённую к ней.`,`A right triangle has legs ${a} cm and ${b} cm. Find the hypotenuse and the height to it.`),a:`c = ${c} ${u('cm')}; h = ${qh(Q(a*b,c))} ${u('cm')}`}}}]}]},
+9:{u:[
+ {id:'9.1',n:['Ecuații de gradul II','Квадратные уравнения','Quadratic equations'],tp:[
+  {id:'eq2',n:['Rezolvarea ecuațiilor de gradul II','Решение квадратных уравнений','Solving quadratic equations'],t:['ax² + bx + c = 0: Δ = b² − 4ac; x₁,₂ = (−b ± √Δ) : 2a. Ecuațiile incomplete se rezolvă prin descompunere.','ax² + bx + c = 0: D = b² − 4ac; x₁,₂ = (−b ± √D) : 2a. Неполные уравнения решаем разложением на множители.','ax² + bx + c = 0: Δ = b² − 4ac; x₁,₂ = (−b ± √Δ) : 2a. Incomplete equations are solved by factoring.'],
+   g:(r,L)=>{if(L===0){if(r.f()<.5){const a=r.int(1,12);return{q:`${SO()} ${poly([1,0,-a*a])} = 0`,a:setH([N(-a),N(a)])}}const k=r.nz(-9,9);return{q:`${SO()} ${poly([1,k,0])} = 0`,a:rootsH([Q(0),Q(-k)])}}
+    if(L===1){const x=r.nz(-9,9);let y;do y=r.nz(-9,9);while(y===x);return{q:`${SO()} ${poly([1,-(x+y),x*y])} = 0`,a:rootsH([Q(x),Q(y)])}}
+    const p=r.int(2,3);let q;do q=r.nz(-7,7);while(gcd(q,p)>1);const s=r.nz(-6,6);return{q:`${SO()} ${poly([p,-(q+p*s),q*s])} = 0`,a:rootsH([Q(q,p),Q(s)])}}},
+  {id:'disc',n:['Discriminantul. Numărul soluțiilor','Дискриминант. Число корней','The discriminant'],t:['Δ > 0 — două soluții reale distincte; Δ = 0 — o soluție (dublă) x = −b : 2a; Δ < 0 — nicio soluție reală.','D > 0 — два различных корня; D = 0 — один (двойной) корень x = −b : 2a; D < 0 — действительных корней нет.','Δ > 0 — two distinct real roots; Δ = 0 — one double root x = −b : 2a; Δ < 0 — no real roots.'],
+   g:(r,L)=>{if(L===0){const a=r.nz(-5,5),b=r.nz(-9,9),c=r.nz(-9,9);return{q:T(`Calculează discriminantul ecuației ${poly([a,b,c])} = 0.`,`Вычислите дискриминант уравнения ${poly([a,b,c])} = 0.`,`Find the discriminant of ${poly([a,b,c])} = 0.`),a:`Δ = ${N(b*b-4*a*c)}`}}
+    if(L===1){const t=r.int(0,2);let a,b,c;if(t===0){a=r.int(1,3);b=r.nz(-6,6);c=Math.floor(b*b/(4*a))+r.int(1,5)}else if(t===1){a=r.int(1,3);const x=r.nz(-5,5);b=-2*a*x;c=a*x*x}else{const x=r.nz(-6,6),y=r.nz(-6,6);a=1;b=-(x+y);c=x*y;if(x===y)c-=1}
+     const D=b*b-4*a*c;return{q:T(`Câte soluții reale are ecuația ${poly([a,b,c])} = 0?`,`Сколько действительных корней имеет уравнение ${poly([a,b,c])} = 0?`,`How many real roots does ${poly([a,b,c])} = 0 have?`),a:`Δ = ${N(D)} ⇒ ${D>0?T('două soluții','два корня','two roots'):D===0?T('o soluție','один корень','one root'):T('nicio soluție reală','нет действительных корней','no real roots')}`}}
+    const b=2*r.nz(-6,6);return{q:T(`Pentru ce valoare a lui m ecuația ${poly([1,b,0])} + m = 0 are o singură soluție (dublă)? Află această soluție.`,`При каком значении m уравнение ${poly([1,b,0])} + m = 0 имеет единственный (двойной) корень? Найдите этот корень.`,`For which m does ${poly([1,b,0])} + m = 0 have a single (double) root? Find it.`),a:`m = ${N(b*b/4)}; x = ${N(-b/2)}`}}},
+  {id:'viete',n:['Relațiile lui Viète','Теорема Виета','Vieta’s formulas'],t:['Pentru ax² + bx + c = 0: x₁ + x₂ = −b/a, x₁ · x₂ = c/a. x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂.','Для ax² + bx + c = 0: x₁ + x₂ = −b/a, x₁ · x₂ = c/a. x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂.','For ax² + bx + c = 0: x₁ + x₂ = −b/a, x₁ · x₂ = c/a. x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂.'],
+   g:(r,L)=>{let a,b,c;do{a=L===1?r.int(2,5):1;b=r.nz(-9,9);c=r.nz(-12,12)}while(b*b-4*a*c<0);
+    if(L<2)return{q:T(`Fără a rezolva ecuația ${poly([a,b,c])} = 0, află x₁ + x₂ și x₁ · x₂.`,`Не решая уравнения ${poly([a,b,c])} = 0, найдите x₁ + x₂ и x₁ · x₂.`,`Without solving ${poly([a,b,c])} = 0, find x₁ + x₂ and x₁ · x₂.`),a:`x₁ + x₂ = ${qh(Q(-b,a))}; x₁ · x₂ = ${qh(Q(c,a))}`};
+    return{q:T(`Fără a rezolva ecuația ${poly([1,b,c])} = 0, calculează x₁² + x₂².`,`Не решая уравнения ${poly([1,b,c])} = 0, вычислите x₁² + x₂².`,`Without solving ${poly([1,b,c])} = 0, find x₁² + x₂².`),a:N(b*b-2*c)}}}]},
+ {id:'9.2',n:['Funcția de gradul II','Квадратичная функция','Quadratic functions'],tp:[
+  {id:'fq',n:['Funcția f(x) = ax² + bx + c','Функция f(x) = ax² + bx + c','The function f(x) = ax² + bx + c'],t:['Vârful parabolei: xᵥ = −b : 2a, yᵥ = f(xᵥ). Dacă a > 0, ramurile sunt în sus și yᵥ este valoarea minimă.','Вершина параболы: xᵥ = −b : 2a, yᵥ = f(xᵥ). При a > 0 ветви направлены вверх, yᵥ — наименьшее значение.','Vertex: xᵥ = −b : 2a, yᵥ = f(xᵥ). If a > 0 the parabola opens upward and yᵥ is the minimum.'],
+   g:(r,L)=>{if(L===0){const cs=[r.nz(-3,3),r.nz(-6,6),r.nz(-9,9)],k=r.nz(-3,3);return{q:T(`Fie f(x) = ${poly(cs)}. Calculează f(${N(k)}).`,`Дана функция f(x) = ${poly(cs)}. Вычислите f(${N(k)}).`,`Let f(x) = ${poly(cs)}. Find f(${N(k)}).`),a:`f(${N(k)}) = ${N(cs[0]*k*k+cs[1]*k+cs[2])}`}}
+    if(L===1){const a=r.nz(-3,3),xv=r.nz(-5,5),yv=r.nz(-10,10),f=poly([a,-2*a*xv,a*xv*xv+yv]);return{q:T(`Află coordonatele vârfului parabolei f(x) = ${f}.`,`Найдите координаты вершины параболы f(x) = ${f}.`,`Find the vertex of the parabola f(x) = ${f}.`),a:`V(${N(xv)}; ${N(yv)})`}}
+    const a=r.pick([-2,-1,1,2]);let x1,x2;do{x1=r.int(-7,6);x2=r.int(x1+1,8)}while((x1+x2)%2);const xv=(x1+x2)/2,yv=a*(xv-x1)*(xv-x2),f=poly([a,-a*(x1+x2),a*x1*x2]);
+    return{q:T(`Pentru f(x) = ${f} află zerourile, vârful parabolei și mulțimea valorilor funcției.`,`Для f(x) = ${f} найдите нули функции, вершину параболы и множество значений.`,`For f(x) = ${f} find the zeros, the vertex and the range.`),a:`x = ${N(x1)}, x = ${N(x2)}; V(${N(xv)}; ${N(yv)}); E(f) = ${a>0?`[${N(yv)}; +∞)`:`(−∞; ${N(yv)}]`}`}}}]},
+ {id:'9.3',n:['Sisteme de inecuații','Системы неравенств','Systems of inequalities'],tp:[
+  {id:'sin',n:['Sisteme de inecuații de gradul I','Системы линейных неравенств','Systems of linear inequalities'],t:['Rezolvăm fiecare inecuație, apoi intersectăm mulțimile soluțiilor (pe axă).','Решаем каждое неравенство, затем находим пересечение множеств решений (на оси).','Solve each inequality, then intersect the solution sets on the number line.'],
+   g:(r,L)=>{const lo=r.int(-8,3),hi=lo+r.int(2,9),r1=r.pick(['&gt;','≥']),r2=r.pick(['&lt;','≤']);
+    const mk=(k,rel)=>{const a=L===0?r.int(1,6):r.nz(-6,6),b=r.nz(-15,15);return`${poly([a,b])} ${a<0?FLIP[rel]:rel} ${N(a*k+b)}`};
+    const iv=`x ∈ ${r1==='≥'?'[':'('}${N(lo)}; ${N(hi)}${r2==='≤'?']':')'}`;const cnt=(hi-(r2==='≤'?0:1))-(lo+(r1==='≥'?0:1))+1;
+    return{q:`${T('Rezolvă sistemul:','Решите систему:','Solve the system:')} <span class="sys"><span>${mk(lo,r1)}</span><span>${mk(hi,r2)}</span></span>${L===2?T(' Câte soluții întregi are?',' Сколько целых решений она имеет?',' How many integer solutions are there?'):''}`,a:iv+(L===2?`; ${cnt} ${T('soluții întregi','целых решений','integer solutions')}`:'')}}}]},
+ {id:'9.4',n:['Geometrie: trigonometrie și corpuri','Геометрия: тригонометрия и тела','Geometry: trigonometry and solids'],tp:[
+  {id:'trig',n:['Relații metrice în triunghiul dreptunghic','Соотношения в прямоугольном треугольнике','Right-triangle trigonometry'],t:['sin A = cateta opusă : ipotenuză; cos A = cateta alăturată : ipotenuză; tg A = cateta opusă : cateta alăturată. Aria = a · b · sin C : 2.','sin A = противолежащий катет : гипотенуза; cos A = прилежащий катет : гипотенуза; tg A = противолежащий : прилежащий. Площадь = a · b · sin C : 2.','sin A = opposite : hypotenuse; cos A = adjacent : hypotenuse; tan A = opposite : adjacent. Area = a · b · sin C : 2.'],
+   g:(r,L)=>{const tg=T('tg','tg','tan');if(L<2){const[a,b,c]=trip(r);if(L===0)return{q:T(`În triunghiul ABC, ∠C = 90°, BC = ${a} cm, AC = ${b} cm, AB = ${c} cm. Află sin A, cos A și tg A.`,`В треугольнике ABC ∠C = 90°, BC = ${a} см, AC = ${b} см, AB = ${c} см. Найдите sin A, cos A и tg A.`,`In triangle ABC, ∠C = 90°, BC = ${a} cm, AC = ${b} cm, AB = ${c} cm. Find sin A, cos A and tan A.`),a:`sin A = ${qh(Q(a,c))}; cos A = ${qh(Q(b,c))}; ${tg} A = ${qh(Q(a,b))}`};
+     return{q:T(`În triunghiul ABC, ∠C = 90°, AB = ${c} cm și sin A = ${qh(Q(a,c))}. Află BC și AC.`,`В треугольнике ABC ∠C = 90°, AB = ${c} см и sin A = ${qh(Q(a,c))}. Найдите BC и AC.`,`In triangle ABC, ∠C = 90°, AB = ${c} cm and sin A = ${qh(Q(a,c))}. Find BC and AC.`),a:`BC = ${a} ${u('cm')}; AC = ${b} ${u('cm')}`}}
+    const p=r.int(2,16),q=r.int(2,16),ang=r.pick([30,150,45,60]),k=qh(Q(p*q,4)),rd=ang===45?sq(2):ang===60?sq(3):'';return{q:T(`Două laturi ale unui triunghi au ${p} cm și ${q} cm, iar unghiul dintre ele are ${ang}°. Află aria triunghiului.`,`Две стороны треугольника ${p} см и ${q} см, угол между ними ${ang}°. Найдите площадь треугольника.`,`Two sides of a triangle are ${p} cm and ${q} cm with a ${ang}° angle between them. Find the area.`),a:`${k}${rd} ${u('cm')}²`}}},
+  {id:'corp',n:['Corpuri de rotație','Тела вращения','Solids of revolution'],t:['Cilindru: V = πR²h. Con: V = πR²h : 3. Sferă: V = 4πR³ : 3, A = 4πR². Răspunsul se poate lăsa în funcție de π.','Цилиндр: V = πR²h. Конус: V = πR²h : 3. Шар: V = 4πR³ : 3, S = 4πR². Ответ можно оставить через π.','Cylinder: V = πR²h. Cone: V = πR²h : 3. Sphere: V = 4πR³ : 3, A = 4πR². Leave answers in terms of π.'],
+   g:(r,L)=>{if(L===0){const R=r.int(2,9),h=r.int(2,15);return{q:T(`Află volumul cilindrului cu raza bazei ${R} cm și înălțimea ${h} cm.`,`Найдите объём цилиндра с радиусом основания ${R} см и высотой ${h} см.`,`Find the volume of a cylinder with base radius ${R} cm and height ${h} cm.`),a:`V = ${N(R*R*h)}π ${u('cm')}³`}}
+    if(L===1){const R=r.int(2,9),h=3*r.int(1,6);return{q:T(`Află volumul conului cu raza bazei ${R} cm și înălțimea ${h} cm.`,`Найдите объём конуса с радиусом основания ${R} см и высотой ${h} см.`,`Find the volume of a cone with base radius ${R} cm and height ${h} cm.`),a:`V = ${N(R*R*h/3)}π ${u('cm')}³`}}
+    const R=3*r.int(1,3);return{q:T(`Află aria suprafeței și volumul sferei cu raza ${R} cm.`,`Найдите площадь поверхности и объём шара радиусом ${R} см.`,`Find the surface area and volume of a sphere with radius ${R} cm.`),a:`${N(4*R*R)}π ${u('cm')}²; V = ${N(4*R**3/3)}π ${u('cm')}³`}}}]},
+ {id:'9.5',n:['Statistică și probabilități','Статистика и вероятность','Statistics and probability'],tp:[
+  {id:'stat',n:['Media, mediana, modul','Среднее, медиана, мода','Mean, median, mode'],t:['Media aritmetică = suma valorilor : numărul lor. Mediana — valoarea din mijloc a șirului ordonat. Modul — valoarea care apare cel mai des.','Среднее арифметическое = сумма значений : их количество. Медиана — среднее значение упорядоченного ряда. Мода — наиболее частое значение.','Mean = sum of values : number of values. Median — middle value of the ordered list. Mode — most frequent value.'],
+   g:(r,L)=>{if(L===0){const v=[...Array(5)].map(()=>r.int(4,10));return{q:T(`Notele unui elev sunt: ${v.join(', ')}. Află media aritmetică.`,`Оценки ученика: ${v.join(', ')}. Найдите среднее арифметическое.`,`A student's marks are ${v.join(', ')}. Find the mean.`),a:N(+(v.reduce((s,x)=>s+x,0)/5).toFixed(2))}}
+    if(L===1){const n=r.pick([6,7]),v=[...Array(n)].map(()=>r.int(10,60)),s=[...v].sort((a,b)=>a-b),md=n%2?s[3]:(s[2]+s[3])/2;return{q:T(`Află mediana șirului de date: ${v.join(', ')}.`,`Найдите медиану ряда: ${v.join(', ')}.`,`Find the median of ${v.join(', ')}.`),a:`${s.join(', ')}; Me = ${N(md)}`}}
+    const m=r.int(2,15),o=r.sh([...Array(20).keys()].map(x=>x+1).filter(x=>x!==m)).slice(0,5),v=r.sh([...o,m,m,m]),sm=v.reduce((s,x)=>s+x,0);
+    return{q:T(`Pentru datele ${v.join(', ')} află modul, amplitudinea și media aritmetică.`,`Для ряда ${v.join(', ')} найдите моду, размах и среднее арифметическое.`,`For the data ${v.join(', ')} find the mode, range and mean.`),a:`Mo = ${m}; ${T('amplitudinea','размах','range')} = ${Math.max(...v)-Math.min(...v)}; ${T('media','среднее','mean')} = ${N(+(sm/8).toFixed(3))}`}}},
+  {...TP.prob,id:'prob9'}]}]}
+};
+const RO_TOTAL={u:Object.values(G).reduce((s,g)=>s+g.u.length,0),t:new Set(Object.entries(G).flatMap(([g,x])=>x.u.flatMap(u=>u.tp.map(t=>g+t.id)))).size};
+
+/* ---------- texte interfață ---------- */
+const D={
+ navHome:['Acasă','Главная','Home'],navGen:['Generator','Генератор','Generator'],
+ heroT:['Fișe de matematică pentru clasele <mark>V–IX</mark>, gata în câteva secunde','Карточки по математике для <mark>5–9</mark> классов за несколько секунд','Math worksheets for grades <mark>5–9</mark>, ready in seconds'],
+ heroP:['Alegi clasa, unitățile și temele parcurse. Exercițiile apar pe niveluri A, B și C, iar baremul se deschide doar cu codul profesorului.','Выберите класс, разделы и пройденные темы. Задания распределяются по уровням A, B и C, а ключ ответов открывается только кодом учителя.','Pick the grade, units and topics you have covered. Exercises come in levels A, B and C, and the answer key opens only with the teacher’s code.'],
+ cta:['Deschide generatorul','Открыть генератор','Open the generator'],
+ stepsH:['Patru pași de la temă la fișa tipărită','Четыре шага от темы до готовой карточки','Four steps from topic to printed worksheet'],
+ stepsL:['Fiecare exercițiu e generat din reguli, cu numere alese astfel încât rezultatele să iasă frumos: rădăcini întregi, fracții care se simplifică, triunghiuri pitagoreice.','Каждое задание создаётся по правилам, а числа подобраны так, чтобы ответы получались красивыми: целые корни, сокращаемые дроби, пифагоровы треугольники.','Every exercise is built from rules, with numbers chosen so answers come out clean: whole roots, fractions that simplify, Pythagorean triangles.'],
+ s1b:['Alegi clasa și temele','Выберите класс и темы','Pick grade and topics'],s1p:['Bifezi una sau mai multe unități, apoi debifezi temele încă neparcurse.','Отметьте один или несколько разделов и снимите отметки с ещё не пройденных тем.','Tick one or more units, then untick topics you have not covered yet.'],
+ s2b:['Fișa apare instant','Карточка появляется сразу','The worksheet appears instantly'],s2p:['Exercițiile sunt grupate pe niveluri A, B și C, cu spațiu de lucru pe caroiaj.','Задания сгруппированы по уровням A, B и C, с местом для решения в клетку.','Exercises are grouped into levels A, B and C, with squared space for working.'],
+ s3b:['Baremul cu cod','Ключ с кодом','Answer key with a code'],s3p:['Răspunsurile și punctajul se văd doar după introducerea codului profesorului.','Ответы и баллы видны только после ввода кода учителя.','Answers and points show only after the teacher’s code is entered.'],
+ s4b:['Tipărești sau salvezi PDF','Печать или PDF','Print or save as PDF'],s4p:['Codul variantei reface aceeași fișă și același barem, în română, rusă sau engleză.','Код варианта воспроизводит ту же карточку и тот же ключ на румынском, русском или английском.','The variant code rebuilds the same worksheet and key in Romanian, Russian or English.'],
+ grH:['Toate clasele, de la numere naturale la ecuații de gradul II','Все классы — от натуральных чисел до квадратных уравнений','Every grade, from natural numbers to quadratic equations'],
+ grL:['Unitățile urmează programa de gimnaziu; clasa a VI-a urmează capitolele manualului din 2020. Apasă pe o clasă pentru a începe direct cu ea.','Разделы соответствуют программе гимназии; 6 класс следует главам учебника 2020 года. Нажмите на класс, чтобы сразу начать.','Units follow the lower-secondary curriculum; grade 6 follows the chapters of the 2020 textbook. Tap a grade to start with it.'],
+ foot:['Exercițiile sunt generate automat; verificați fișa înainte de a o distribui elevilor.','Задания создаются автоматически; проверьте карточку перед тем, как раздать её ученикам.','Exercises are generated automatically; check the worksheet before handing it out.'],
+ pGrade:['Clasa','Класс','Grade'],pUnits:['Unități de conținut','Разделы','Units'],all:['Toate','Все','All'],none:['Niciuna','Ничего','None'],pTopics:['Teme din unități','Темы разделов','Topics'],pNum:['Număr de exerciții','Количество заданий','Number of exercises'],pLv:['Niveluri','Уровни','Levels'],pCode:['Cod variantă','Код варианта','Variant code'],newv:['Altă','Другой','New'],
+ hint:['Același cod și aceleași teme dau aceeași fișă și același barem, în oricare limbă.','Один и тот же код и темы дают ту же карточку и тот же ключ на любом языке.','The same code and topics give the same worksheet and key in any language.'],
+ incTh:['Adaugă reperele teoretice la tipărire','Добавить теорию при печати','Include theory notes when printing'],pSheet:['Tipărește fișa / PDF','Печать карточки / PDF','Print worksheet / PDF'],pKey:['Tipărește baremul','Печать ключа','Print answer key'],copy:['Copiază textul fișei','Копировать текст карточки','Copy worksheet text'],
+ tRep:['Repere','Теория','Theory'],tSheet:['Fișa de lucru','Карточка','Worksheet'],tKey:['Barem','Ключ','Answer key'],sEx:['exerciții','заданий','exercises'],sPt:['puncte','баллов','points'],sTp:['teme','тем','topics'],
+ mT:['Codul profesorului','Код учителя','Teacher code'],mP:['Introdu codul pentru a deschide baremul.','Введите код, чтобы открыть ключ ответов.','Enter the code to open the answer key.'],mL:['Cod','Код','Code'],mX:['Renunță','Отмена','Cancel'],mOk:['Deblochează','Открыть','Unlock'],
+ err:['Cod greșit. Încearcă din nou.','Неверный код. Попробуйте ещё раз.','Wrong code. Try again.'],unl:['Baremul este deblocat pentru această sesiune.','Ключ открыт на этот сеанс.','The answer key is unlocked for this session.'],
+ minU:['Trebuie să rămână cel puțin o unitate.','Должен остаться хотя бы один раздел.','At least one unit must stay selected.'],noSheet:['Nu există fișă de tipărit.','Нет карточки для печати.','There is no worksheet to print.'],
+ prHint:['Dacă fereastra de tipărire nu apare, deschide pagina separat și apasă Ctrl+P.','Если окно печати не появилось, откройте страницу отдельно и нажмите Ctrl+P.','If the print dialog does not appear, open the page on its own and press Ctrl+P.'],
+ copied:['Textul fișei a fost copiat.','Текст карточки скопирован.','Worksheet text copied.'],noCopy:['Copierea nu este permisă aici.','Копирование здесь недоступно.','Copying is not allowed here.'],
+ empty:['Bifează cel puțin o temă și un nivel pentru a genera fișa.','Отметьте хотя бы одну тему и один уровень, чтобы создать карточку.','Tick at least one topic and one level to build a worksheet.'],
+ wsT:['Fișă de lucru · Matematică','Карточка · Математика','Worksheet · Mathematics'],name:['Numele, prenumele:','Фамилия, имя:','Name:'],date:['Data:','Дата:','Date:'],variant:['Varianta','Вариант','Variant'],total:['Total','Всего','Total'],pts:['puncte','баллов','points'],p:['p','б','pt'],
+ thT:['Repere teoretice','Теоретическая справка','Theory notes'],egT:['Exemple asemănătoare cu cele din fișă','Примеры, похожие на задания карточки','Examples similar to the worksheet'],ans:['Răspuns:','Ответ:','Answer:'],thF:['Parcurge reperele înainte de a rezolva fișa.','Прочитайте теорию, прежде чем решать карточку.','Read the notes before solving the worksheet.'],
+ keyT:['Barem de corectare','Ключ для проверки','Answer key'],chk:['Cod de verificare','Проверочный код','Check code'],gen:['Generat','Создано','Generated'],prof:['Profesor','Учитель','Teacher'],
+ thNo:['Nr.','№','No.'],thLv:['Nivel','Уровень','Level'],thAns:['Răspuns','Ответ','Answer'],thPt:['Puncte','Баллы','Points'],part:['Răspunsurile parțial corecte pot primi punctaj parțial.','За частично верные ответы можно ставить часть баллов.','Partly correct answers may earn partial points.'],lock:['Blochează baremul','Закрыть ключ','Lock the key'],
+ lkT:['Baremul este protejat','Ключ защищён','The answer key is protected'],lkP:['Introdu codul profesorului pentru a vedea răspunsurile și punctajul pentru varianta','Введите код учителя, чтобы увидеть ответы и баллы для варианта','Enter the teacher code to see answers and points for variant'],lkB:['Introdu codul','Ввести код','Enter the code'],
+ lOn:['online','онлайн','online'],lToday:['azi','сегодня','today'],lYest:['ieri','вчера','yesterday'],
+ lvl:['Nivelul','Уровень','Level'],lvlS:['Nivel','Уровень','Level'],topicsN:['teme','тем','topics'],go:['Generează fișa →','Создать карточку →','Make a worksheet →'],newT:['nou','новое','new']
+};
+const d=k=>tx(D[k]);
+const TW=n=>`${n} ${T(DE(n)+'teme',RW(n,'тема','темы','тем'),n===1?'topic':'topics')}`;
+const gradeL=g=>T(`Clasa ${RO[g]}`,`${g} класс`,`Grade ${g}`);
+
+/* ---------- stare ---------- */
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const saved=store.get('fise.v2')||store.get('fise.v1')||{};
+const st={grade:saved.grade||5,units:saved.units||{},off:saved.off||[],n:saved.n||10,lv:saved.lv||[true,true,true],code:saved.code||String(1000+Math.floor(Math.random()*9000)),tab:'sheet',incTh:!!saved.incTh};
+LG=['ro','ru','en'].includes(saved.lang)?saved.lang:'ro';
+const unitsOf=g=>{const ok=(st.units[g]||[]).filter(id=>G[g].u.some(u=>u.id===id));return ok.length?ok:[G[g].u[0].id]};
+const save=()=>store.set('fise.v2',{grade:st.grade,units:st.units,off:st.off,n:st.n,lv:st.lv,code:st.code,incTh:st.incTh,lang:LG});
+const TEACH={xvn629:'Dumitru','183gh65':'Lucia'};
+let unlocked=null;
+
+/* ---------- generare ---------- */
+const LV=[{k:'A',nm:['cunoaștere și înțelegere','знание и понимание','knowledge and understanding'],p:1,h:44},{k:'B',nm:['aplicare','применение','application'],p:2,h:70},{k:'C',nm:['integrare și rezolvare de probleme','интеграция и решение задач','integration and problem solving'],p:3,h:110}];
+function selected(){const out=[];for(const u of G[st.grade].u)if(unitsOf(st.grade).includes(u.id))for(const t of u.tp)if(!st.off.includes(u.id+'/'+t.id))out.push({u,t});return out}
+function build(){
+  const sel=selected();if(!sel.length)return null;
+  const key=[st.grade,st.code,st.n,st.lv.join(''),sel.map(s=>s.u.id+s.t.id).join(',')].join('|');
+  const r=RNG(hashStr(key));const on=[0,1,2].filter(i=>st.lv[i]);if(!on.length)return null;
+  const w=[.4,.4,.2],ws=on.reduce((s,i)=>s+w[i],0);let cnt=on.map(i=>Math.max(1,Math.round(st.n*w[i]/ws)));
+  let diff=st.n-cnt.reduce((a,b)=>a+b,0);while(diff!==0){const j=diff>0?0:cnt.indexOf(Math.max(...cnt));cnt[j]+=Math.sign(diff);diff-=Math.sign(diff)}
+  const order=r.sh(sel),seen=new Set(),items=[];let idx=0;
+  on.forEach((L,j)=>{for(let i=0;i<cnt[j];i++){const s=order[idx++%order.length];let ex;for(let t=0;t<12;t++){ex=s.t.g(r,L);if(!seen.has(ex.q))break}seen.add(ex.q);items.push({L,...s,...ex})}});
+  const ver=(hashStr(key+'#k')%46656).toString(36).toUpperCase().padStart(3,'0');
+  const r2=RNG(hashStr(key+'#ex'));const eg=sel.slice(0,6).map(s=>({...s,...s.t.g(r2,r2.int(0,1))}));
+  return{items,sel,eg,ver,pts:items.reduce((s,x)=>s+LV[x.L].p,0)};
+}
+
+/* ---------- randare ---------- */
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const x=new Date();return`${String(x.getDate()).padStart(2,'0')}.${String(x.getMonth()+1).padStart(2,'0')}.${x.getFullYear()}`};
+const CHK='<span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span>';
+const unitTitle=x=>[...new Set(x.sel.map(s=>tx(s.u.n)))].join('; ');
+const head=(title,right)=>`<header class="ph"><div><b>${title}</b><span>${gradeL(st.grade)} · ${esc(unitTitle(data))}</span></div><div class="who">${right}</div></header>`;
+function sheetH(x){
+  if(!x)return`<div class="paper"><div class="empty">${d('empty')}</div></div>`;
+  let n=0;const parts=[0,1,2].map(L=>{const xs=x.items.filter(i=>i.L===L);if(!xs.length)return'';
+    return`<h4 class="lv"><i>${LV[L].k}</i>${d('lvl')} ${LV[L].k} · ${tx(LV[L].nm)}</h4>`+xs.map(i=>`<div class="ex"><span class="no">${++n}.</span><span class="q">${i.q}</span><span class="pt">${LV[L].p}${d('p')}</span><div class="ws" style="--h:${LV[L].h}px"></div></div>`).join('')}).join('');
+  return`<article class="paper">${head(d('wsT'),`<span>${d('name')} ____________________</span><span>${d('date')} ____________ ${d('variant')} #${esc(st.code)}</span>`)}${parts}<div class="foot"><span>${d('total')}: ${x.pts} ${d('pts')}</span><span>${d('variant')} #${esc(st.code)} · ${gradeL(st.grade)}</span></div></article>`}
+function theoryH(x){
+  if(!x)return sheetH(x);
+  return`<article class="paper th">${head(d('thT'),`<span>${d('variant')} #${esc(st.code)}</span>`)}${x.sel.map(s=>`<h4>${tx(s.t.n)}</h4><p>${tx(s.t.t)}</p>`).join('')}
+  <div class="eg"><h4>${d('egT')}</h4><ol>${x.eg.map(e=>`<li>${e.q} <em>${d('ans')}</em> ${e.a}</li>`).join('')}</ol></div><div class="foot"><span>${d('thF')}</span><span>${gradeL(st.grade)}</span></div></article>`}
+function keyH(x,force){
+  if(!x)return sheetH(x);
+  if(!unlocked&&!force)return`<div class="paper"><div class="lockv"><svg viewBox="0 0 84 84" aria-hidden="true"><rect x="14" y="36" width="56" height="40" rx="10" fill="#2541b2"/><path id="shk" d="M26 36V26a16 16 0 0 1 32 0v10" fill="none" stroke="#2541b2" stroke-width="8" stroke-linecap="round"/><circle cx="42" cy="54" r="6" fill="#ffd23f"/><rect x="39" y="56" width="6" height="11" rx="3" fill="#ffd23f"/></svg><h3 style="font-size:20px;color:#141414">${d('lkT')}</h3><p>${d('lkP')} #${esc(st.code)}.</p><button class="btn pri" id="unlockBtn">${d('lkB')}</button></div></div>`;
+  let n=0;const rows=x.items.map(i=>`<tr><td>${++n}</td><td><span class="badge ${LV[i.L].k}">${LV[i.L].k}</span></td><td>${i.a}</td><td>${LV[i.L].p}${d('p')}</td></tr>`).join('');
+  return`<article class="paper">${head(d('keyT'),`<span>${d('chk')}: ${x.ver}</span><span>${d('prof')}: ${esc(unlocked||'')}</span><span>${d('gen')}: ${today()}</span>`)}
+  <table class="key"><thead><tr><th>${d('thNo')}</th><th>${d('thLv')}</th><th>${d('thAns')}</th><th>${d('thPt')}</th></tr></thead><tbody>${rows}<tr class="tot"><td colspan="3">${d('total')}</td><td>${x.pts}${d('p')}</td></tr></tbody></table>
+  <div class="foot"><span>${d('part')}</span>${force?'':`<button class="btn" id="lockBtn" style="min-height:36px;padding:4px 12px">${d('lock')}</button>`}</div></article>`}
+
+/* ---------- animații ---------- */
+const hasG=typeof gsap!=='undefined';
+const mm=matchMedia('(prefers-reduced-motion: reduce)');
+const motion=()=>hasG&&!mm.matches;
+if(hasG){const pl=[window.ScrollTrigger,window.Flip].filter(Boolean);if(pl.length)gsap.registerPlugin(...pl)}
+let lenis=null;
+if(motion()&&window.Lenis&&window.ScrollTrigger){try{lenis=new Lenis({lerp:.1,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}catch{lenis=null}}
+const toTop=()=>{if(lenis)lenis.scrollTo(0,{immediate:true});else window.scrollTo(0,0)};
+function scramble(el,final){if(!motion()){el.value=final;return}const chars='0123456789#%+=√π∑';const o={p:0};
+  gsap.to(o,{p:1,duration:.55,ease:'none',onUpdate(){const k=Math.floor(o.p*final.length);el.value=final.slice(0,k)+[...final.slice(k)].map(()=>chars[Math.floor(Math.random()*chars.length)]).join('')},onComplete(){el.value=final}})}
+function countTo(el,v){const from=+el.textContent||0;if(!motion()){el.textContent=v;return}const o={v:from};gsap.to(o,{v,duration:.6,ease:'power2.out',onUpdate(){el.textContent=Math.round(o.v)}})}
+function moveInd(ind,target,anim=true){if(!target)return;const place=()=>{ind.style.left=target.offsetLeft+'px';ind.style.width=target.offsetWidth+'px'};
+  if(anim&&motion()&&window.Flip){const s=Flip.getState(ind);place();Flip.from(s,{duration:.45,ease:'power3.inOut'})}else place()}
+function shake(el){if(motion())gsap.fromTo(el,{x:-10},{x:0,duration:.5,ease:'elastic.out(1,.3)'})}
+function splitTitle(){const ht=$('#ht');ht.innerHTML=d('heroT').split(/(<mark>.*?<\/mark>)/).map(seg=>{const isM=seg.startsWith('<mark>');const t=isM?seg.slice(6,-7):seg;const w=t.split(' ').map(word=>word?`<span class="w">${[...word].map(c=>`<span class="c">${c}</span>`).join('')}</span>`:'').join(' ');return isM?`<mark>${w}</mark>`:w}).join('')}
+
+function heroIntro(){
+  const par=$('#par');let p='';for(let i=0;i<=60;i++){const x=-2+i*.1,px=150+30*x,py=300-30*((x-1)**2-3);p+=(i?'L':'M')+px.toFixed(1)+' '+py.toFixed(1)}par.setAttribute('d',p);
+  if(!motion())return;
+  const paths=$$('.draw path');paths.forEach(q=>{const L=q.getTotalLength();q.style.strokeDasharray=L;q.style.strokeDashoffset=L});
+  const tl=gsap.timeline({defaults:{ease:'power3.out'}});
+  tl.from('.hero h1 .c',{yPercent:110,duration:.7,stagger:.012})
+    .from('.hero p,.cta,.pills li',{y:24,opacity:0,duration:.6,stagger:.07},'-=.45')
+    .from('#sheet',{y:60,rotate:-6,opacity:0,duration:1,transformOrigin:'50% 50%'},'<-.2')
+    .to(paths,{strokeDashoffset:0,duration:1.1,stagger:.12,ease:'power2.inOut'},'-=.5')
+    .from('#hl',{scaleX:0,transformOrigin:'left center',duration:.5},'-=.9')
+    .from('.hw',{opacity:0,y:8,duration:.4,stagger:.08},'-=.6')
+    .from('.pt',{scale:0,transformOrigin:'center',duration:.4,stagger:.1,ease:'back.out(3)'},'-=.6')
+    .from('#dot',{scale:0,transformOrigin:'center',duration:.4,ease:'back.out(3)'},'-=.3');
+  const L=par.getTotalLength(),dot=$('#dot'),o={t:0};
+  tl.add(gsap.to(o,{t:1,duration:4,ease:'sine.inOut',repeat:-1,yoyo:true,onUpdate(){const q=par.getPointAtLength(o.t*L);dot.setAttribute('cx',q.x);dot.setAttribute('cy',q.y)}}),'-=.2');
+  $$('.sym').forEach(s=>gsap.to(s,{y:gsap.utils.random(-30,30),x:gsap.utils.random(-20,20),rotate:gsap.utils.random(-25,25),duration:gsap.utils.random(3,6),repeat:-1,yoyo:true,ease:'sine.inOut'}));
+  const art=$('#art'),qx=gsap.quickTo('#sheet','x',{duration:.8,ease:'power3'}),qy=gsap.quickTo('#sheet','y',{duration:.8,ease:'power3'});
+  $('.hero').addEventListener('pointermove',e=>{const b=art.getBoundingClientRect();qx((e.clientX-b.left-b.width/2)/b.width*-18);qy((e.clientY-b.top-b.height/2)/b.height*-14)});
+  const cta=$('#cta'),cx=gsap.quickTo(cta,'x',{duration:.4,ease:'power3'}),cy=gsap.quickTo(cta,'y',{duration:.4,ease:'power3'});
+  cta.addEventListener('pointermove',e=>{const b=cta.getBoundingClientRect();cx((e.clientX-b.left-b.width/2)*.25);cy((e.clientY-b.top-b.height/2)*.35)});
+  cta.addEventListener('pointerleave',()=>{cx(0);cy(0)});
+}
+function scrollFx(){
+  if(!motion()||!window.ScrollTrigger)return;
+  gsap.from('#steps li',{y:50,opacity:0,duration:.7,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'#steps',start:'top 82%'}});
+  gsap.to('#progbar',{scaleX:1,ease:'none',scrollTrigger:{trigger:'#steps',start:'top 80%',end:'bottom 35%',scrub:true}});
+  gsap.fromTo('#rib',{xPercent:0},{xPercent:-35,ease:'none',scrollTrigger:{trigger:'.ribbon',start:'top bottom',end:'bottom top',scrub:.6}});
+  gsap.from('#grades',{y:60,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'#grades',start:'top 88%'}});
+  gsap.to('.hero .art',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+}
+
+/* ---------- limbă: aplicare ---------- */
+function renderGrades(){$('#grades').innerHTML=[5,6,7,8,9].map(g=>`<button class="gc" data-go="generator" data-grade="${g}"><span class="rn">${['V','VI','VII','VIII','IX'][g-5]}</span><small>${gradeL(g)} · ${TW(G[g].u.reduce((s,u)=>s+u.tp.length,0))}</small><ul>${G[g].u.map(u=>`<li>${tx(u.n)}</li>`).join('')}</ul><span class="go">${d('go')}</span></button>`).join('')}
+function renderPills(){$('#pills').innerHTML=[T(`5 clase, ${RO_TOTAL.u} ${DE(RO_TOTAL.u)}unități`,`5 классов, ${RO_TOTAL.u} разделов`,`5 grades, ${RO_TOTAL.u} units`),T(`${RO_TOTAL.t} ${DE(RO_TOTAL.t)}teme pe 3 niveluri`,`${RO_TOTAL.t} ${RW(RO_TOTAL.t,'тема','темы','тем')} на 3 уровнях`,`${RO_TOTAL.t} topics on 3 levels`),T('Probleme rezolvate prin ecuații','Задачи на составление уравнений','Word problems with equations'),T('Română · русский · English','Română · русский · English','Română · русский · English')].map(x=>`<li>${x}</li>`).join('')}
+function applyLang(anim){
+  document.documentElement.lang=LG;
+  $$('[data-i]').forEach(el=>{const k=el.dataset.i;if(D[k])el.textContent=d(k)});
+  $$('#lang [data-l]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===LG)));
+  moveInd($('#langpill'),$(`#lang [data-l="${LG}"]`),anim);
+  splitTitle();renderPills();renderGrades();
+  if(anim&&motion()&&view==='home'){gsap.from('.hero h1 .c',{yPercent:110,duration:.5,stagger:.008,ease:'power3.out'});gsap.from('.pills li,.gc',{y:14,opacity:0,duration:.35,stagger:.03,ease:'power2.out'})}
+  if(view==='gen'){renderControls();render(anim)}
+  requestAnimationFrame(()=>{moveInd($('#tabs .ind'),$(`#tabs [data-tab="${st.tab}"]`),false)});
+}
+$('#lang').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b||b.dataset.l===LG)return;LG=b.dataset.l;save();applyLang(true)});
+
+/* ---------- vederi ---------- */
+let view='home',busy=false;
+function setView(v,anim=true){
+  if(v===view||busy)return;
+  const swap=()=>{$('#home').hidden=v!=='home';$('#gen').hidden=v!=='gen';view=v;$$('.nav button').forEach(b=>b.setAttribute('aria-current',String((b.dataset.go==='home'?'home':'gen')===v)));toTop();
+    if(v==='gen'){renderControls();render(false);requestAnimationFrame(()=>moveInd($('#ind'),$(`#tabs [data-tab="${st.tab}"]`),false))}if(window.ScrollTrigger)ScrollTrigger.refresh();
+    const h=v==='gen'?'#generator':'';if(location.hash!==h)history.replaceState(null,'',h||location.pathname+location.search)};
+  if(!anim||!motion()){swap();return}
+  busy=true;const bars=$$('#wipe i');
+  gsap.timeline({onComplete:()=>{busy=false}})
+   .set(bars,{transformOrigin:'bottom'}).to(bars,{scaleY:1,duration:.42,stagger:.05,ease:'power3.in'})
+   .add(swap)
+   .set(bars,{transformOrigin:'top'}).to(bars,{scaleY:0,duration:.5,stagger:.05,ease:'power3.out'})
+   .from(v==='gen'?'#panel,.view-h,#stage':'.hero h1,.hero p,.cta',{y:30,opacity:0,duration:.5,stagger:.08,ease:'power3.out'},'-=.35');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;const g=b.dataset.grade;if(g){st.grade=+g;save()}setView(b.dataset.go==='home'?'home':'gen')});
+window.addEventListener('hashchange',()=>setView(location.hash==='#generator'?'gen':'home'));
+
+/* ---------- panou ---------- */
+const unitsH=()=>{const us=unitsOf(st.grade);return G[st.grade].u.map(u=>`<label class="ck unit"><input type="checkbox" data-u="${u.id}" ${us.includes(u.id)?'checked':''}>${CHK}<span><em>${u.id}</em>${tx(u.n)}</span></label>`).join('')};
+function renderControls(){
+  const seg=$('#seg');$$('button',seg).forEach(b=>b.remove());
+  seg.insertAdjacentHTML('beforeend',[5,6,7,8,9].map(g=>`<button role="radio" aria-checked="${g===st.grade}" aria-label="${gradeL(g)}" data-g="${g}">${['V','VI','VII','VIII','IX'][g-5]}</button>`).join(''));
+  requestAnimationFrame(()=>moveInd($('#segpill'),$(`[data-g="${st.grade}"]`,seg),false));
+  $('#units').innerHTML=unitsH();renderTopics(false);
+  $('#num').value=st.n;$('#numo').textContent=st.n;$('#code').value=st.code;$('#incTh').checked=st.incTh;
+  $('#lvls').innerHTML=LV.map((l,i)=>`<label class="ck"><input type="checkbox" data-lv="${i}" ${st.lv[i]?'checked':''}>${CHK}${d('lvlS')} ${l.k}</label>`).join('');
+}
+const tgHead=(u,on,tot)=>`<span>${u} · ${on}/${tot} ${T('teme',RW(tot,'тема','темы','тем'),'topics')}</span><button data-all="${u}">${on===tot?d('none'):d('all')}</button>`;
+function renderTopics(anim=true){
+  const us=unitsOf(st.grade);
+  $('#topics').innerHTML=G[st.grade].u.filter(u=>us.includes(u.id)).map(u=>{const on=u.tp.filter(t=>!st.off.includes(u.id+'/'+t.id)).length;
+    return`<div class="tg"><div>${tgHead(u.id,on,u.tp.length)}</div>${u.tp.map(t=>`<label class="ck"><input type="checkbox" data-t="${u.id}/${t.id}" ${st.off.includes(u.id+'/'+t.id)?'':'checked'}>${CHK}<span>${tx(t.n)}${t.nw?`<span class="new">${d('newT')}</span>`:''}</span></label>`).join('')}</div>`}).join('');
+  if(anim&&motion())gsap.from('#topics .tg',{opacity:0,y:10,duration:.35,stagger:.05,ease:'power2.out'});
+}
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;st.grade=+b.dataset.g;save();
+  $$('#seg [data-g]').forEach(x=>x.setAttribute('aria-checked',String(x===b)));moveInd($('#segpill'),b);
+  $('#units').innerHTML=unitsH();if(motion())gsap.from('#units .ck',{x:-14,opacity:0,duration:.35,stagger:.05,ease:'power2.out'});renderTopics();sched()});
+$('#allU').addEventListener('click',()=>{const all=G[st.grade].u.map(u=>u.id);st.units[st.grade]=unitsOf(st.grade).length===all.length?[all[0]]:all;save();
+  $$('#units input').forEach(i=>i.checked=st.units[st.grade].includes(i.dataset.u));renderTopics();sched()});
+$('#panel').addEventListener('change',e=>{const i=e.target;
+  if(i.dataset.u){const us=new Set(unitsOf(st.grade));i.checked?us.add(i.dataset.u):us.delete(i.dataset.u);if(!us.size){i.checked=true;toast(d('minU'));return}st.units[st.grade]=G[st.grade].u.map(u=>u.id).filter(id=>us.has(id));renderTopics()}
+  else if(i.dataset.t){const k=i.dataset.t;st.off=st.off.filter(x=>x!==k);if(!i.checked)st.off.push(k);const tg=i.closest('.tg'),uid=k.split('/')[0];tg.firstElementChild.innerHTML=tgHead(uid,$$('input:checked',tg).length,$$('input',tg).length)}
+  else if(i.dataset.lv){st.lv[+i.dataset.lv]=i.checked}
+  else if(i.id==='incTh')st.incTh=i.checked;
+  else return;save();sched()});
+$('#topics').addEventListener('click',e=>{const b=e.target.closest('[data-all]');if(!b)return;const un=G[st.grade].u.find(x=>x.id===b.dataset.all),keys=un.tp.map(t=>un.id+'/'+t.id),allOn=keys.every(k=>!st.off.includes(k));
+  st.off=st.off.filter(k=>!keys.includes(k));if(allOn)st.off.push(...keys);save();renderTopics();sched()});
+$('#num').addEventListener('input',e=>{st.n=+e.target.value;$('#numo').textContent=st.n;if(motion())gsap.fromTo('#numo',{scale:1.35},{scale:1,duration:.3,ease:'back.out(3)'});save();sched()});
+$('#code').addEventListener('input',e=>{const v=e.target.value.replace(/\D/g,'').slice(0,6);e.target.value=v;if(v.length>=3){st.code=v;save();sched()}});
+$('#newv').addEventListener('click',()=>{st.code=String(1000+Math.floor(Math.random()*9000));save();scramble($('#code'),st.code);
+  if(motion())gsap.fromTo('#newv svg',{rotate:0},{rotate:360,duration:.6,ease:'back.out(1.6)'});sched(true)});
+
+/* ---------- previzualizare ---------- */
+let data=null,timer=0;
+function sched(strong){clearTimeout(timer);timer=setTimeout(()=>render(true,strong),140)}
+function render(anim=true,strong){
+  data=build();const stg=$('#stage');
+  const html=st.tab==='rep'?theoryH(data):st.tab==='key'?keyH(data):sheetH(data);
+  const put=()=>{stg.innerHTML=html;bindStage();
+    countTo($('#sEx'),data?data.items.length:0);countTo($('#sPt'),data?data.pts:0);countTo($('#sTp'),data?data.sel.length:0);
+    if(LI()===1){const L3=(id,n,f)=>{const el=$(`[data-i=${id}]`);if(el)el.textContent=RW(n,...f)};const x=data||{items:[],pts:0,sel:[]};L3('sEx',x.items.length,['задание','задания','заданий']);L3('sPt',x.pts,['балл','балла','баллов']);L3('sTp',x.sel.length,['тема','темы','тем'])}
+    if(anim&&motion()){const paper=$('.paper',stg);gsap.from(paper,{y:strong?30:12,opacity:0,duration:.45,ease:'power3.out'});gsap.from($$('.ex,.lv,.th h4,.th p,.key tr',stg),{y:14,opacity:0,duration:.4,stagger:.022,ease:'power2.out',delay:.08,clearProps:'all'})}};
+  if(anim&&motion()&&stg.firstElementChild){gsap.killTweensOf(stg.firstElementChild);gsap.to(stg.firstElementChild,{y:-10,opacity:0,duration:.18,ease:'power2.in',onComplete:put})}else put();
+}
+function bindStage(){
+  const ub=$('#unlockBtn');if(ub)ub.addEventListener('click',()=>openLock());
+  const lb=$('#lockBtn');if(lb)lb.addEventListener('click',()=>{unlocked=null;lockIcon();render()});
+  const shk=$('#shk');if(shk&&motion())gsap.fromTo(shk,{y:0},{y:-5,duration:.5,repeat:3,yoyo:true,ease:'sine.inOut',delay:.4});
+}
+function setTab(t){if(t===st.tab)return;st.tab=t;$$('#tabs [role=tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===t)));moveInd($('#ind'),$(`#tabs [data-tab="${t}"]`));render();if(t==='key'&&!unlocked)setTimeout(()=>openLock(),350)}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b)setTab(b.dataset.tab)});
+$('#tabs').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;const ts=['rep','sheet','key'],i=ts.indexOf(st.tab),n=ts[(i+(e.key==='ArrowRight'?1:2))%3];setTab(n);$(`#tabs [data-tab="${n}"]`).focus()});
+function lockIcon(){const s=$('#tabShackle');if(!s)return;const p=unlocked?'M8 11V7a4 4 0 0 1 8 0':'M8 11V7a4 4 0 0 1 8 0v4';if(motion())gsap.fromTo(s,{y:unlocked?0:-3},{y:unlocked?-3:0,duration:.35,ease:'back.out(3)',onStart(){s.setAttribute('d',p)}});else s.setAttribute('d',p)}
+
+/* ---------- cod profesor ---------- */
+const H=s=>hashStr('fise-salt::'+s.trim().toLowerCase()).toString(36);
+let after=null;
+function openLock(cb){after=typeof cb==='function'?cb:null;$('#m1').value='';$('#mE').textContent='';$('#modal').classList.add('on');
+  if(motion())gsap.fromTo('#dlg',{y:30,scale:.94,opacity:0},{y:0,scale:1,opacity:1,duration:.45,ease:'back.out(1.7)'});setTimeout(()=>$('#m1').focus(),60)}
+function closeLock(){const done=()=>$('#modal').classList.remove('on');if(motion())gsap.to('#dlg',{y:20,opacity:0,duration:.2,onComplete:done});else done()}
+$('#mX').addEventListener('click',()=>{closeLock();if(st.tab==='key'&&!unlocked)setTab('sheet')});
+$('#modal').addEventListener('keydown',e=>{if(e.key==='Escape'){closeLock();if(st.tab==='key'&&!unlocked)setTab('sheet')}});
+$('#mF').addEventListener('submit',e=>{e.preventDefault();const who=TEACH[H($('#m1').value)];
+  if(!who){$('#mE').textContent=d('err');shake($('#dlg'));$('#m1').select();return}
+  unlocked=who;closeLock();lockIcon();toast(d('unl'));if(after){const f=after;after=null;f()}else render()});
+
+/* ---------- tipărire, copiere, toast ---------- */
+let tt=0;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3200)}
+function doPrint(html){if(!data){toast(d('noSheet'));return}$('#print').innerHTML=html;const framed=window.self!==window.top;try{window.print()}catch{}if(framed)toast(d('prHint'))}
+$('#pSheet').addEventListener('click',()=>{data=build();doPrint(sheetH(data)+(st.incTh&&data?`<div class="pb">${theoryH(data)}</div>`:''))});
+$('#pKey').addEventListener('click',()=>{const go=()=>{data=build();doPrint(keyH(data,true))};if(unlocked)go();else openLock(go)});
+$('#copy').addEventListener('click',async e=>{data=build();if(!data)return;const tmp=document.createElement('div');tmp.innerHTML=sheetH(data);
+  $$('.fr',tmp).forEach(f=>{f.textContent=`(${f.children[0].textContent})/(${f.children[1].textContent})`});$$('sup',tmp).forEach(s=>s.textContent='^'+s.textContent);
+  $$('.ex',tmp).forEach(x=>x.append('\n'));$$('.lv,.ph',tmp).forEach(x=>x.append('\n'));
+  const txt=tmp.textContent.replace(/[ \t]+/g,' ').replace(/\n\s*/g,'\n').trim();const btn=e.currentTarget;
+  try{await navigator.clipboard.writeText(txt);toast(d('copied'));if(motion())gsap.fromTo(btn,{scale:.92},{scale:1,duration:.4,ease:'back.out(3)'})}catch{toast(d('noCopy'))}});
+window.addEventListener('afterprint',()=>{$('#print').innerHTML=''});
+
+/* ---------- vizitatori: online, azi, ieri ---------- */
+function setLive(id,v){const el=$('#'+id);if(!el||el.textContent===String(v))return;el.textContent=v;if(motion())gsap.fromTo(el,{y:-6,opacity:0},{y:0,opacity:1,duration:.35,ease:'back.out(2)'})}
+const dayKey=t=>{try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Chisinau',year:'numeric',month:'2-digit',day:'2-digit'}).format(t)}catch{return new Date(t).toISOString().slice(0,10)}};
+async function startLive(){
+  const C=window.claude;if(!C||typeof C.use!=='function')return;
+  const get=n=>C.use(n).then(x=>x,()=>null);
+  const [room,db,user]=await Promise.all([get('room'),get('db'),get('user')]);
+  if(!room&&!db)return;
+  const box=$('#live');box.hidden=false;if(motion())gsap.from(box,{y:-10,opacity:0,duration:.5,ease:'power3.out'});
+  if(!room)$('.live .on').hidden=true;
+  let me=null;try{me=user?await user.id():null}catch{}
+  const H=id=>'u'+hashStr('fise-visit::'+id).toString(36);
+  const want=new Set();if(me)want.add(H(me));
+  let canWrite=!!db,today=null,known=null,busy=false,unsubs=[];
+  const flush=async()=>{
+    if(!canWrite||busy||!known||!today)return;
+    const miss=[...want].filter(x=>!known.has(x));if(!miss.length)return;
+    busy=true;const patch={};miss.forEach(x=>patch[x]=1);const ref=db.doc('stats/'+today);
+    try{if(known.size)await ref.update({ids:patch});else{try{await ref.update({ids:patch})}catch(e){if(e&&e.code==='invalid_argument'){await ref.set({ids:patch});db.doc('stats/'+dayKey(Date.now()-2*864e5)).delete().catch(()=>{})}else throw e}}miss.forEach(x=>known.add(x))}
+    catch(e){if(e&&(e.code==='invalid_argument'||e.code==='revoked'||e.code==='not_granted'))canWrite=false}
+    busy=false;
+  };
+  if(room){room.onPeers(()=>{const ps=room.peers().filter(p=>p.kind==='viewer'),s=new Set(ps.map(p=>p.by||p.peer));setLive('lvOn',Math.max(1,s.size));ps.forEach(p=>{if(p.by)want.add(H(p.by))});flush()},()=>{})}
+  if(!db)return;
+  try{if(user&&typeof user.can==='function'&&await user.can('data.write')===false)canWrite=false}catch{}
+  const watch=()=>{unsubs.forEach(u=>u());unsubs=[];today=dayKey(Date.now());const yest=dayKey(Date.now()-864e5);known=null;
+    $('#lvDays').hidden=false;$('#lvDays2').hidden=false;
+    const cnt=s=>s.exists?Object.keys((s.data()||{}).ids||{}).length:0;
+    unsubs.push(db.doc('stats/'+today).onSnapshot(s=>{setLive('lvT',cnt(s));if(!s.metadata.fromCache){known=new Set(s.exists?Object.keys((s.data()||{}).ids||{}):[]);flush()}},()=>{}));
+    unsubs.push(db.doc('stats/'+yest).onSnapshot(s=>setLive('lvY',cnt(s)),()=>{}));};
+  watch();setInterval(()=>{if(dayKey(Date.now())!==today)watch()},60000);
+}
+
+/* ---------- pornire ---------- */
+applyLang(false);heroIntro();scrollFx();
+if(location.hash==='#generator')setView('gen',false);
+window.addEventListener('resize',()=>{moveInd($('#langpill'),$(`#lang [data-l="${LG}"]`),false);if(view==='gen'){moveInd($('#segpill'),$(`#seg [data-g="${st.grade}"]`),false);moveInd($('#ind'),$(`#tabs [data-tab="${st.tab}"]`),false)}});
+mm.addEventListener?.('change',()=>location.reload());
+startLive().catch(()=>{});
+}
+</script>
+</body>
+</html>
